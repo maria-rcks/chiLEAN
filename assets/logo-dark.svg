@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 148" width="480" height="148" role="img" aria-label="chiLEAN: the constitution of Chile, type-checked" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs><clipPath id="f"><rect x="210" y="8" width="60" height="40" rx="6"/></clipPath></defs>
+  <g clip-path="url(#f)">
+    <rect x="210" y="8" width="60" height="20" fill="#ffffff"/>
+    <rect x="210" y="28" width="60" height="20" fill="#d52b1e"/>
+    <rect x="210" y="8" width="20" height="20" fill="#0039a6"/>
+    <path d="M0,-6.2 1.46,-2.01 5.9,-1.92 2.36,0.77 3.64,5.02 0,2.48 -3.64,5.02 -2.36,0.77 -5.9,-1.92 -1.46,-2.01Z" transform="translate(220 18.4)" fill="#ffffff"/>
+  </g>
+  <rect x="210.5" y="8.5" width="59" height="39" rx="5.5" fill="none" stroke="#3d444d"/>
+  <text x="240" y="106" text-anchor="middle" font-size="56" letter-spacing="-1.5" fill="#f0f6fc"><tspan font-weight="300">chi</tspan><tspan font-weight="800">LEAN</tspan></text>
+  <text x="240" y="134" text-anchor="middle" font-size="15" fill="#9198a1">the constitution of chile, type-checked</text>
+</svg>

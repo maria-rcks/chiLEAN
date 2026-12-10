@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 336" width="840" height="336" role="img" aria-label="Share of the constitution's words that are spent, and which reform era wrote the words in force" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <text x="0" y="16" font-size="15" font-weight="600" fill="#f0f6fc">The 55,985 words in force today, by status</text>
+  <defs><clipPath id="bar"><rect x="0" y="30" width="840" height="26" rx="4"/></clipPath></defs>
+  <g clip-path="url(#bar)">
+    <rect x="1.0" y="30" width="434.4" height="26" fill="#338ced"><title>Everything else: 29,087 words (52.0%)</title></rect>
+    <rect x="437.4" y="30" width="167.8" height="26" fill="#e76624"><title>Arts. 130–161, spent: 11,316 words (20.2%)</title></rect>
+    <rect x="607.2" y="30" width="231.8" height="26" fill="#00a888"><title>Transitory provisions, spent: 15,582 words (27.8%)</title></rect>
+  </g>
+  <rect x="1.0" y="67" width="10" height="10" rx="2" fill="#338ced"/>
+  <text x="17.0" y="76" font-size="13" fill="#f0f6fc">Everything else</text>
+  <text x="17.0" y="94" font-size="13" fill="#9198a1">52.0% · 29,087 words</text>
+  <rect x="437.4" y="67" width="10" height="10" rx="2" fill="#e76624"/>
+  <text x="453.4" y="76" font-size="13" fill="#f0f6fc">Arts. 130–161, spent</text>
+  <text x="453.4" y="94" font-size="13" fill="#9198a1">20.2% · 11,316 words</text>
+  <rect x="607.2" y="67" width="10" height="10" rx="2" fill="#00a888"/>
+  <text x="623.2" y="76" font-size="13" fill="#f0f6fc">Transitory provisions, spent</text>
+  <text x="623.2" y="94" font-size="13" fill="#9198a1">27.8% · 15,582 words</text>
+  <text x="0" y="136" font-size="15" font-weight="600" fill="#f0f6fc">The same words, by the reform era that wrote them</text>
+  <text x="0" y="164" font-size="13" fill="#f0f6fc">1980 original</text>
+  <rect x="112" y="152" width="336.9" height="16" rx="4" fill="#338ced"><title>1980 original: 15,361 words (27.4%)</title></rect>
+  <text x="456.9" y="164" font-size="13" fill="#9198a1">27.4% · 15,361</text>
+  <text x="0" y="190" font-size="13" fill="#f0f6fc">1989–2003</text>
+  <rect x="112" y="178" width="71.0" height="16" rx="4" fill="#338ced"><title>1989–2003: 3,237 words (5.8%)</title></rect>
+  <text x="191.0" y="190" font-size="13" fill="#9198a1">5.8% · 3,237</text>
+  <text x="0" y="216" font-size="13" fill="#f0f6fc">2005 reform</text>
+  <rect x="112" y="204" width="136.3" height="16" rx="4" fill="#338ced"><title>2005 reform: 6,214 words (11.1%)</title></rect>
+  <text x="256.3" y="216" font-size="13" fill="#9198a1">11.1% · 6,214</text>
+  <text x="0" y="242" font-size="13" fill="#f0f6fc">2007–2018</text>
+  <rect x="112" y="230" width="83.6" height="16" rx="4" fill="#338ced"><title>2007–2018: 3,811 words (6.8%)</title></rect>
+  <text x="203.6" y="242" font-size="13" fill="#9198a1">6.8% · 3,811</text>
+  <text x="0" y="268" font-size="13" fill="#f0f6fc">2019–2023</text>
+  <rect x="112" y="256" width="578.0" height="16" rx="4" fill="#338ced"><title>2019–2023: 26,354 words (47.1%)</title></rect>
+  <text x="698.0" y="268" font-size="13" fill="#9198a1">47.1% · 26,354</text>
+  <text x="0" y="294" font-size="13" fill="#f0f6fc">2024–2026</text>
+  <rect x="112" y="282" width="22.1" height="16" rx="4" fill="#338ced"><title>2024–2026: 1,008 words (1.8%)</title></rect>
+  <text x="142.1" y="294" font-size="13" fill="#9198a1">1.8% · 1,008</text>
+  <line x1="111.5" y1="148" x2="111.5" y2="308" stroke="#3d444d"/>
+  <text x="0" y="328" font-size="12" fill="#9198a1">Source: BCN LeyChile, edition of 2026-04-16. Spent = expired or superseded. Counts from data/summary.json and data/weave.json.</text>
+</svg>

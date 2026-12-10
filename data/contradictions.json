@@ -1,0 +1,495 @@
+{
+ "edition": "2026-04-16",
+ "note": "Every quote is a verbatim substring of the cited provision in the edition above; tools/readme_assets.py refuses to run otherwise. grade 'lean' = proved by Lean's kernel (see theorem). grade 'read' = found by reading the text, not formalized.",
+ "findings": [
+  {
+   "id": 1,
+   "kind": "contradiction",
+   "grade": "lean",
+   "where": "Art. 25 vs T12",
+   "title": "Four-year or six-year president",
+   "why": "Art. 25 sets a four-year term. Transitory 12, written for the 2005 incumbent with no name or date, still says six.",
+   "quotes": [
+    {
+     "provision": "25",
+     "text": "cuatro años"
+    },
+    {
+     "provision": "T12",
+     "text": "El mandato del Presidente de la República en ejercicio será de seis años"
+    }
+   ],
+   "theorem": "Carta.Findings.term_four_vs_six"
+  },
+  {
+   "id": 2,
+   "kind": "contradiction",
+   "grade": "lean",
+   "where": "Art. 15 vs T23",
+   "title": "Compulsory vote, voluntary vote",
+   "why": "Art. 15 made voting compulsory again in 2023. Transitory 23 still phases in the 2009 voluntary vote.",
+   "quotes": [
+    {
+     "provision": "15",
+     "text": "El sufragio será obligatorio en todas las elecciones y plebiscitos"
+    },
+    {
+     "provision": "T23",
+     "text": "voluntariedad del voto"
+    }
+   ],
+   "theorem": "Carta.Findings.compulsory_vs_voluntary_t23"
+  },
+  {
+   "id": 3,
+   "kind": "contradiction",
+   "grade": "read",
+   "where": "Art. 87",
+   "title": "Majority shortlist, plurality vote",
+   "why": "Shortlists must be agreed by an absolute majority, yet are filled in one vote where the top three or five pluralities win. In a court of 4 picking 3 names with 2 votes each, three majorities need 9 votes and only 8 exist.",
+   "quotes": [
+    {
+     "provision": "87",
+     "text": "acordadas por la mayoría absoluta de sus miembros en ejercicio"
+    },
+    {
+     "provision": "87",
+     "text": "Resultarán elegidos quienes obtengan las cinco o las tres primeras mayorías"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "kind": "contradiction",
+   "grade": "read",
+   "where": "Art. 95 vs Art. 58",
+   "title": "Electoral court disqualifies its own judges",
+   "why": "Four of the five members must be sitting Supreme Court justices. The same article applies Art. 58, which makes the seat incompatible with any job paid by the Treasury.",
+   "quotes": [
+    {
+     "provision": "95",
+     "text": "Cuatro ministros de la Corte Suprema"
+    },
+    {
+     "provision": "95",
+     "text": "les serán aplicables las disposiciones de los artículos 58 y 59"
+    },
+    {
+     "provision": "58",
+     "text": "incompatibles entre sí y con todo empleo o comisión retribuidos con fondos del Fisco"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "kind": "contradiction",
+   "grade": "read",
+   "where": "Art. 107 vs Art. 109",
+   "title": "A council that cannot decide must decide",
+   "why": "The National Security Council may adopt no resolution except its own rules. It also votes to seal its minutes, and Art. 109 needs it to declare a danger of war before the Central Bank can lend to the State.",
+   "quotes": [
+    {
+     "provision": "107",
+     "text": "El Consejo no adoptará acuerdos sino para dictar el reglamento"
+    },
+    {
+     "provision": "107",
+     "text": "a menos que la mayoría de sus miembros determine lo contrario"
+    },
+    {
+     "provision": "109",
+     "text": "que calificará el Consejo de Seguridad Nacional"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "kind": "contradiction",
+   "grade": "read",
+   "where": "Art. 78",
+   "title": "Reserved seat, open vote",
+   "why": "One place on each judicial shortlist is reserved for the most senior judge. The vote that follows fills all five or all three places with the top vote-getters.",
+   "quotes": [
+    {
+     "provision": "78",
+     "text": "deberá ocupar un lugar en ella el ministro más antiguo de Corte de Apelaciones"
+    },
+    {
+     "provision": "78",
+     "text": "Resultarán elegidos quienes obtengan las cinco o las tres primeras mayorías"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "kind": "contradiction",
+   "grade": "read",
+   "where": "Art. 124",
+   "title": "Governors may teach, and lose the teaching job",
+   "why": "Teaching posts are exempt from the incompatibility. The next paragraph ends every other post on proclamation and drops the word 'incompatible' that Art. 58 has.",
+   "quotes": [
+    {
+     "provision": "124",
+     "text": "Se exceptúan los empleos docentes"
+    },
+    {
+     "provision": "124",
+     "text": "cesará en todo otro cargo, empleo o comisión que desempeñe"
+    },
+    {
+     "provision": "58",
+     "text": "cesará en el otro cargo, empleo o comisión incompatible que desempeñe"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "kind": "contradiction",
+   "grade": "read",
+   "where": "T28 vs Art. 127",
+   "title": "A statute harder to change than the constitution",
+   "why": "Transitory 28 demands 3/5 (93 deputies, 30 senators) to adjust one organic law. Amending the constitution takes 4/7 (89 and 29).",
+   "quotes": [
+    {
+     "provision": "T28",
+     "text": "del voto favorable de las tres quintas partes de los diputados y senadores en ejercicio"
+    },
+    {
+     "provision": "127",
+     "text": "las cuatro séptimas partes de los diputados y senadores en ejercicio"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "kind": "contradiction",
+   "grade": "read",
+   "where": "T13 vs Art. 66",
+   "title": "Two quorums for the same organic law",
+   "why": "Art. 66 says organic laws change by absolute majority. Transitory 13 keeps 4/7 for the electoral system parts of one of them.",
+   "quotes": [
+    {
+     "provision": "T13",
+     "text": "requerirán del voto conforme de las cuatro séptimas partes"
+    },
+    {
+     "provision": "66",
+     "text": "se establecerán, modificarán o derogarán por la mayoría absoluta de los diputados y senadores en ejercicio"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "kind": "contradiction",
+   "grade": "read",
+   "where": "T54 vs Art. 15",
+   "title": "Fines by ordinary law or organic law",
+   "why": "Art. 15 reserves voting fines to an organic constitutional law. Transitory 54, added in 2025, hands them to 'a law'.",
+   "quotes": [
+    {
+     "provision": "T54",
+     "text": "una ley establecerá multas para ciudadanos"
+    },
+    {
+     "provision": "15",
+     "text": "Una ley orgánica constitucional fijará las multas o sanciones"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "kind": "contradiction",
+   "grade": "read",
+   "where": "T50",
+   "title": "Who splits the pension withdrawal",
+   "why": "When alimony orders exceed the funds, one paragraph sends the split to the court with the oldest case. A later one lets the judge of each case order it.",
+   "quotes": [
+    {
+     "provision": "T50",
+     "text": "el tribunal que conozca de la causa más antigua vigente en la cual se decretó retención deberá prorratear"
+    },
+    {
+     "provision": "T50",
+     "text": "el juez de cada causa podrá ordenar indistintamente el pago de cada acreencia"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "kind": "contradiction",
+   "grade": "read",
+   "where": "T43",
+   "title": "A parity loop with no exit",
+   "why": "The Mapuche seats are 7. Substitution starts when one sex leads by more than one seat and repeats until neither leads by one seat. With an odd total someone always leads.",
+   "quotes": [
+    {
+     "provision": "T43",
+     "text": "superan al otro en más de un escaño"
+    },
+    {
+     "provision": "T43",
+     "text": "hasta que ningún sexo supere al otro en un escaño"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "kind": "contradiction",
+   "grade": "read",
+   "where": "Art. 149 vs Art. 51",
+   "title": "Replace the vacancy, never replace it",
+   "why": "Art. 149 imports the vacancy rules of Art. 51, then says a member who leaves is not replaced.",
+   "quotes": [
+    {
+     "provision": "149",
+     "text": "les será aplicable lo establecido en los artículos 51, con excepción de los incisos primero a tercero"
+    },
+    {
+     "provision": "51",
+     "text": "Las vacantes de diputados y las de senadores se proveerán"
+    },
+    {
+     "provision": "149",
+     "text": "no será reemplazado"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "kind": "contradiction",
+   "grade": "read",
+   "where": "Art. 147 vs Art. 149",
+   "title": "Unpaid leave from a job you already lost",
+   "why": "Art. 147 puts public employees on unpaid leave while they serve. Art. 149 applies Art. 58, which ends their job on proclamation. Art. 134 had the carve-out; Art. 149 does not.",
+   "quotes": [
+    {
+     "provision": "147",
+     "text": "deberán hacer uso de un permiso sin goce de remuneraciones"
+    },
+    {
+     "provision": "149",
+     "text": "58, 59, 60 y 61"
+    },
+    {
+     "provision": "58",
+     "text": "cesará en el otro cargo, empleo o comisión incompatible que desempeñe"
+    },
+    {
+     "provision": "134",
+     "text": "no les serán aplicables lo señalado en el inciso primero del artículo 58"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "kind": "contradiction",
+   "grade": "read",
+   "where": "Art. 155",
+   "title": "'Only' two outcomes, then a third",
+   "why": "The committee may only declare a norm consistent or not. Two sentences later it can also order a new proposal drafted.",
+   "quotes": [
+    {
+     "provision": "155",
+     "text": "sólo podrá declarar la correspondencia o contradicción"
+    },
+    {
+     "provision": "155",
+     "text": "instruirá a la Comisión Experta a redactar una propuesta"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "kind": "broken reference",
+   "grade": "read",
+   "where": "Arts. 52 and 53",
+   "title": "Impeachment quorum for an office that cannot be impeached",
+   "why": "Both articles set a special quorum to accuse 'a regional governor'. The closed list of impeachable offices in Art. 52 has no regional governor.",
+   "quotes": [
+    {
+     "provision": "52",
+     "text": "en contra del Presidente de la República o de un gobernador regional"
+    },
+    {
+     "provision": "53",
+     "text": "en contra del Presidente de la República o de un gobernador regional"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "kind": "broken reference",
+   "grade": "read",
+   "where": "Art. 28",
+   "title": "'That law' with no law",
+   "why": "The 1980 text named the Elections Law. A later reform removed the name and left the pointer.",
+   "quotes": [
+    {
+     "provision": "28",
+     "text": "en la oportunidad que señale esa ley"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "kind": "broken reference",
+   "grade": "read",
+   "where": "Art. 161 to Art. 159",
+   "title": "A date that is not there",
+   "why": "Art. 161 cites the date in the final paragraph of Art. 159. That paragraph has no date.",
+   "quotes": [
+    {
+     "provision": "161",
+     "text": "la fecha indicada en el inciso final del artículo 159"
+    },
+    {
+     "provision": "159",
+     "text": "Este plebiscito se celebrará el 17 de diciembre de 2023"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "kind": "broken reference",
+   "grade": "read",
+   "where": "T33 to Art. 130",
+   "title": "Off by one",
+   "why": "Transitory 33 cites the sixth paragraph of Art. 130 for the TV council agreement and its appeals. They are in the fifth.",
+   "quotes": [
+    {
+     "provision": "T33",
+     "text": "a que se refiere el inciso sexto del artículo 130"
+    },
+    {
+     "provision": "130",
+     "text": "conforme a un acuerdo que adoptará el Consejo Nacional de Televisión"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "kind": "broken reference",
+   "grade": "read",
+   "where": "Art. 134 to Art. 51",
+   "title": "A reference that drifted",
+   "why": "Art. 134 excludes paragraphs one and two of Art. 51. A 2020 reform inserted re-election limits as paragraph three, so they now apply to a one-term convention.",
+   "quotes": [
+    {
+     "provision": "134",
+     "text": "con excepción de los incisos primero y segundo"
+    },
+    {
+     "provision": "51",
+     "text": "Los diputados podrán ser reelegidos sucesivamente en el cargo hasta por dos períodos"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "kind": "broken reference",
+   "grade": "read",
+   "where": "Art. 160",
+   "title": "Excuses that forgot the election",
+   "why": "Voting is compulsory in the council election and the plebiscite. The excuses only mention the plebiscite.",
+   "quotes": [
+    {
+     "provision": "160",
+     "text": "tanto en la elección de miembros del Consejo Constitucional como en el plebiscito"
+    },
+    {
+     "provision": "160",
+     "text": "encontrarse el día del plebiscito en un lugar situado a más de doscientos kilómetros"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "kind": "broken reference",
+   "grade": "read",
+   "where": "T28 to Art. 111",
+   "title": "Two paragraphs cited, one fits",
+   "why": "Transitory 28 cites the organic law named in paragraphs four and five of Art. 111. Only paragraph four names one.",
+   "quotes": [
+    {
+     "provision": "T28",
+     "text": "la ley orgánica constitucional señalada en los incisos cuarto y quinto del artículo 111"
+    },
+    {
+     "provision": "111",
+     "text": "Esta nueva votación se verificará en la forma que determine la ley."
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "kind": "broken reference",
+   "grade": "lean",
+   "where": "Art. 132, T11, T28, T38",
+   "title": "An abolished office",
+   "why": "The intendente was replaced in 2021 and is still named in four provisions in force.",
+   "quotes": [
+    {
+     "provision": "132",
+     "text": "los intendentes, los gobernadores"
+    },
+    {
+     "provision": "T11",
+     "text": "intendente, gobernador o alcalde"
+    },
+    {
+     "provision": "T28",
+     "text": "al intendente"
+    },
+    {
+     "provision": "T38",
+     "text": "intendentes y gobernadores"
+    }
+   ],
+   "theorem": "Carta.Findings.intendente_in_four_active_provisions"
+  },
+  {
+   "id": 24,
+   "kind": "typo",
+   "grade": "lean",
+   "where": "T31",
+   "title": "'equilibro'",
+   "why": "The heading misspells 'equilibrio'.",
+   "quotes": [
+    {
+     "provision": "T31",
+     "text": "Del equilibro entre mujeres y hombres"
+    }
+   ],
+   "theorem": "Carta.Findings.typo_equilibro_t31"
+  },
+  {
+   "id": 25,
+   "kind": "typo",
+   "grade": "lean",
+   "where": "T34",
+   "title": "Missing space",
+   "why": "No space after the comma.",
+   "quotes": [
+    {
+     "provision": "T34",
+     "text": "18.695,orgánica"
+    }
+   ],
+   "theorem": "Carta.Findings.typo_comma_t34"
+  },
+  {
+   "id": 26,
+   "kind": "typo",
+   "grade": "read",
+   "where": "Art. 77",
+   "title": "'cuatros años'",
+   "why": "A plural that does not exist.",
+   "quotes": [
+    {
+     "provision": "77",
+     "text": "no podrá ser superior a cuatros años"
+    }
+   ]
+  }
+ ]
+}
