@@ -1,0 +1,134 @@
+{
+ "id": "27",
+ "title": "Artículo 27",
+ "chapter_key": "CapIV",
+ "chapter_title": "Capítulo IV — GOBIERNO",
+ "sub_title": "Presidente de la República",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "27",
+ "adopted": "Artículo 27.- El proceso de calificación de la elección presidencial deberá quedar concluido dentro de los cuarenta días siguientes a la primera elección o de los veinticinco días siguientes a la segunda.\nEl Tribunal Calificador de Elecciones comunicará de inmediato al Presidente del Senado la proclamación de Presidente electo que haya efectuado.\nEl Congreso Pleno, reunido en sesión pública noventa días después de la primera o única elección y con los miembros que asistan, tomará conocimiento de la resolución en virtud de la cual el Tribunal Calificador proclama al Presidente electo.\nEn este mismo acto, el Presidente electo prestará ante el Presidente del Senado, juramento o promesa de desempeñar fielmente el cargo de Presidente de la República, conservar la independencia de la Nación, guardar y hacer guardar la Constitución y las leyes, y de inmediato asumirá sus funciones.",
+ "today": "Artículo 27.- El proceso de calificación de la elección presidencial deberá quedar concluido dentro de los quince días siguientes tratándose de la primera votación o dentro de los treinta días siguientes tratándose de la segunda votación.\nEl Tribunal Calificador de Elecciones comunicará de inmediato al Presidente del Senado la proclamación de Presidente electo que haya efectuado.\nEl Congreso Pleno, reunido en sesión pública el día en que deba cesar en su cargo el Presidente en funciones y con los miembros que asistan, tomará conocimiento de la resolución en virtud de la cual el Tribunal Calificador de Elecciones proclama al Presidente electo.\nEn este mismo acto, el Presidente electo prestará ante el Presidente del Senado, juramento o promesa de desempeñar fielmente el cargo de Presidente de la República, conservar la independencia de la Nación, guardar y hacer guardar la Constitución y las leyes, y de inmediato asumirá sus funciones.",
+ "edit_count": 8,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19643,
+    "label": "Ley 19643",
+    "sec": ""
+   },
+   "date": "1999-11-05",
+   "day": 19991105,
+   "op": "splice",
+   "pos": 111,
+   "old": "cuarenta",
+   "new": "quince"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19643,
+    "label": "Ley 19643",
+    "sec": ""
+   },
+   "date": "1999-11-05",
+   "day": 19991105,
+   "op": "splice",
+   "pos": 148,
+   "old": "elección o de los veinticinco días siguientes a la segu",
+   "new": "o segunda votación, según correspo"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19643,
+    "label": "Ley 19643",
+    "sec": ""
+   },
+   "date": "1999-11-05",
+   "day": 19991105,
+   "op": "splice",
+   "pos": 428,
+   "old": "elec",
+   "new": "vota"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20354,
+    "label": "Ley 20354",
+    "sec": ""
+   },
+   "date": "2009-06-12",
+   "day": 20090612,
+   "op": "splice",
+   "pos": 382,
+   "old": "noventa días después de la primera o única votación",
+   "new": "el día en que deba cesar en su cargo el Presidente en funciones"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20354,
+    "label": "Ley 20354",
+    "sec": ""
+   },
+   "date": "2009-06-12",
+   "day": 20090612,
+   "op": "splice",
+   "pos": 563,
+   "old": "",
+   "new": "de Elecciones "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20354,
+    "label": "Ley 20354",
+    "sec": ""
+   },
+   "date": "2009-06-12",
+   "day": 20090612,
+   "op": "splice",
+   "pos": 720,
+   "old": "ñ",
+   "new": "�"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20515,
+    "label": "Ley 20515",
+    "sec": ""
+   },
+   "date": "2011-07-04",
+   "day": 20110704,
+   "op": "splice",
+   "pos": 135,
+   "old": "a la primera o segunda votación, según corresponda",
+   "new": "tratándose de la primera votación o dentro de los treinta días siguientes tratándose de la segunda votación"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20515,
+    "label": "Ley 20515",
+    "sec": ""
+   },
+   "date": "2011-07-04",
+   "day": 20110704,
+   "op": "splice",
+   "pos": 780,
+   "old": "�",
+   "new": "ñ"
+  }
+ ],
+ "notes_today": [
+  "Ley 20515 | Art. ÚNICO Nº 3 | D.O. 04.07.2011",
+  "CPR Art. 27° D.O. | 24.10.1980",
+  "Ley 20354 | Art. UNICO b) | D.O. 12.06.2009",
+  "CPR Art. 27° D.O. | 24.10.1980"
+ ],
+ "footnotes_today": []
+}

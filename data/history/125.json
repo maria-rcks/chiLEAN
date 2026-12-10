@@ -1,0 +1,107 @@
+{
+ "id": "125",
+ "title": "Artículo 125",
+ "chapter_key": "CapXIV",
+ "chapter_title": "Capítulo XIV — GOBIERNO Y ADMINISTRACIÓN INTERIOR DEL ESTADO",
+ "sub_title": "Disposiciones Generales",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "114",
+ "adopted": "Artículo 114.- La ley establecera las causales de cesación en el cargo respecto de los alcaldes designados por los consejos regionales y de los miembros integrantes de éstos consejos y de los comunales.",
+ "today": "Artículo 125.- Las leyes orgánicas constitucionales respectivas establecerán las causales de cesación en los cargos de gobernador regional, de alcalde, consejero regional y concejal.\nCon todo, cesarán en sus cargos las autoridades mencionadas que hayan infringido gravemente las normas sobre transparencia, límites y control del gasto electoral, desde la fecha que lo declare por sentencia firme el Tribunal Calificador de Elecciones, a requerimiento del Consejo Directivo del Servicio Electoral. Una ley orgánica constitucional señalará los casos en que existe una infracción grave.\nAsimismo, quien perdiere el cargo de gobernador regional, de alcalde, consejero regional o concejal, de acuerdo a lo establecido en el inciso anterior, no podrá optar a ninguna función o empleo público por el término de tres años, ni podrá ser candidato a cargos de elección popular en los dos actos electorales inmediatamente siguientes a su cesación.",
+ "edit_count": 6,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 18,
+   "old": " ley establecera las causales de cesación en el cargo respecto de los alcaldes designados por los consejos regionales y de los miembros integrantes de éstos consejos y de los comunales.",
+   "new": "s leyes orgánicas constitucionales respectivas establecerán las causales de cesación en los cargos de alcaldes, de miembro del consejo regional y de concejal.\n"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 11,
+   "old": "14",
+   "new": "25"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20390,
+    "label": "Ley 20390",
+    "sec": ""
+   },
+   "date": "2009-10-28",
+   "day": 20091028,
+   "op": "splice",
+   "pos": 130,
+   "old": "s, de miembro del consejo regional y de ",
+   "new": ", consejero regional y "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20870,
+    "label": "Ley 20870",
+    "sec": ""
+   },
+   "date": "2015-11-16",
+   "day": 20151116,
+   "op": "splice",
+   "pos": 163,
+   "old": "",
+   "new": "Con todo, cesarán en sus cargos las autoridades mencionadas que hayan infringido gravemente las normas sobre transparencia, límites y control del gasto electoral, desde la fecha que lo declare por sentencia firme el Tribunal Calificador de Elecciones, a requerimiento del Consejo Directivo del Servicio Electoral. Una ley orgánica constitucional señalará los casos en que existe una infracción grave.\nAsimismo, quien perdiere el cargo de alcalde, consejero regional o concejal, de acuerdo a lo establecido en el inciso anterior, no podrá optar a ninguna función o empleo público por el término de tres años, ni podrá ser candidato a cargos de elección popular en los dos actos electorales inmediatamente siguientes a su cesación."
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20990,
+    "label": "Ley 20990",
+    "sec": ""
+   },
+   "date": "2017-01-05",
+   "day": 20170105,
+   "op": "splice",
+   "pos": 120,
+   "old": "",
+   "new": "de gobernador regional, "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20990,
+    "label": "Ley 20990",
+    "sec": ""
+   },
+   "date": "2017-01-05",
+   "day": 20170105,
+   "op": "splice",
+   "pos": 631,
+   "old": "",
+   "new": "gobernador regional, de "
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 114° D.O. | 24.10.1980 | LEY N° 19.097 Art. 12º | D.O. 12.11.1991",
+  "Ley 20990 | Art. ÚNICO N° 13 a) | D.O. 05.01.2017",
+  "Ley 20390 | Art. UNICO Nº 11 | D.O. 28.10.2009",
+  "Ley 20870 | Art. ÚNICO b) | D.O. 16.11.2015",
+  "Ley 20990 | Art. ÚNICO n° 13 b) | D.O. 05.01.2017"
+ ],
+ "footnotes_today": []
+}

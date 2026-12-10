@@ -1,0 +1,61 @@
+{
+ "id": "T5",
+ "title": "Disposición Transitoria 5ª",
+ "chapter_key": "Transitorias",
+ "chapter_title": "Disposiciones Transitorias",
+ "sub_title": "",
+ "is_trans": true,
+ "in_242302": true,
+ "pre2005_key": "T6",
+ "adopted": "SEXTA.- No obstante lo dispuesto en el número 8º. del artículo 32, mantendrán su vigencia los preceptos legales que a la fecha de promulgación de esta Constitución hubieren reglado materias no comprendidas en el artículo 60, mientras ellas no sean expresamente derogadas por ley.",
+ "today": "QUINTA.- No obstante lo dispuesto en el número 6º del artículo 32, mantendrán su vigencia los preceptos legales que a la fecha de promulgación de esta Constitución hubieren reglado materias no comprendidas en el artículo 63, mientras ellas no sean expresamente derogadas por ley.",
+ "edit_count": 3,
+ "edits": [
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 0,
+   "old": "SEX",
+   "new": "QUIN"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 48,
+   "old": "8º.",
+   "new": "6º"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 229,
+   "old": "0",
+   "new": "3"
+  }
+ ],
+ "notes_today": [
+  "CPR SEXTA DISPOSICION | TRANSITORIA D.O. 24.10.1980"
+ ],
+ "footnotes_today": []
+}

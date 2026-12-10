@@ -1,0 +1,28 @@
+{
+ "id": "P51",
+ "title": "Artículo 51 (1980–2005)",
+ "chapter_key": "Pre2005",
+ "chapter_title": "Disposiciones derogadas antes del Decreto 100 (2005)",
+ "sub_title": "Capítulo V — Congreso Nacional",
+ "is_trans": false,
+ "in_242302": false,
+ "pre2005_key": "51",
+ "adopted": "Artículo 51.- El Congreso abrirá sus sesiones ordinarias el día 21 de mayo de cada año, y las cerrará el 18 de septiembre.",
+ "today": null,
+ "edit_count": 1,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "omit"
+  }
+ ],
+ "notes_today": [],
+ "footnotes_today": []
+}

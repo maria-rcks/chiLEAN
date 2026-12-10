@@ -1,0 +1,33 @@
+{
+ "id": "T4",
+ "title": "Disposición Transitoria 4ª",
+ "chapter_key": "Transitorias",
+ "chapter_title": "Disposiciones Transitorias",
+ "sub_title": "",
+ "is_trans": true,
+ "in_242302": true,
+ "pre2005_key": "T5",
+ "adopted": "QUINTA.- Se entenderá que las leyes actualmente en vigor sobre materias que conforme a esta Constitución deben ser objeto de leyes orgánicas constitucionales o aprobadas con quórum calificado, cumplen estos requisitos y seguirán aplicándose en lo que no sean contrarias a la Constitución, mientras no se dicten los correspondientes cuerpos legales.",
+ "today": "CUARTA.- Se entenderá que las leyes actualmente en vigor sobre materias que conforme a esta Constitución deben ser objeto de leyes orgánicas constitucionales o aprobadas con quórum calificado, cumplen estos requisitos y seguirán aplicándose en lo que no sean contrarias a la Constitución, mientras no se dicten los correspondientes cuerpos legales.",
+ "edit_count": 1,
+ "edits": [
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 0,
+   "old": "QUIN",
+   "new": "CUAR"
+  }
+ ],
+ "notes_today": [
+  "CPR QUINTA DISPOSICION | TRANSITORIA D.O. 24.10.1980 | LEY N° 20.050 Art. 1° N° | 53 D.O. 26.08.2005"
+ ],
+ "footnotes_today": []
+}

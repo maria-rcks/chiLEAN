@@ -1,0 +1,33 @@
+{
+ "id": "72",
+ "title": "Artículo 72",
+ "chapter_key": "CapV",
+ "chapter_title": "Capítulo V — CONGRESO NACIONAL",
+ "sub_title": "Formación de la ley",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "69",
+ "adopted": "Artículo 69.- Aprobado un proyecto por ambas Cámaras será remitido al Presidente de la República, quien, si también lo aprueba, dispondrá su promulgación como ley.",
+ "today": "Artículo 72.- Aprobado un proyecto por ambas Cámaras será remitido al Presidente de la República, quien, si también lo aprueba, dispondrá su promulgación como ley.",
+ "edit_count": 1,
+ "edits": [
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 10,
+   "old": "69",
+   "new": "72"
+  }
+ ],
+ "notes_today": [
+  "CPR Art 69° D.O. 24.10.1980"
+ ],
+ "footnotes_today": []
+}

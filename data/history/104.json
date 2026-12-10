@@ -1,0 +1,90 @@
+{
+ "id": "104",
+ "title": "Artículo 104",
+ "chapter_key": "CapXI",
+ "chapter_title": "Capítulo XI — FUERZAS ARMADAS, DE ORDEN Y SEGURIDAD PÚBLICA",
+ "sub_title": "",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "93",
+ "adopted": "Artículo 93.- Los Comandantes en Jefe del Ejército, de la Armada y de la Fuerza Aérea, y el General Director de Carabineros serán designados por el Presidente de la República de entre los cinco oficiales generales de mayor antigüedad, que reúnan las calidades que los respectivos estatutos institucionales exijan para tales cargos; durarán cuatro años en sus funciones, no podrán ser nombrados para un nuevo período y gozarán de inamovilidad en su cargo.\nEn casos calificados, El Presidente de la República con acuerdo del Consejo de Seguridad Nacional, podrá llamar a retiro a los Comandantes en Jefe del Ejército, de la Armada, de la Fuerza Aérea o al General Director de Carabineros, en su caso.",
+ "today": "Artículo 104.- Los Comandantes en Jefe del Ejército, de la Armada y de la Fuerza Aérea, y el General Director de Carabineros serán designados por el Presidente de la República de entre los cinco oficiales generales de mayor antigüedad, que reúnan las calidades que los respectivos estatutos institucionales exijan para tales cargos; durarán cuatro años en sus funciones, no podrán ser nombrados para un nuevo período y gozarán de inamovilidad en su cargo.\nEl Presidente de la República, mediante decreto fundado e informando previamente a la Cámara de Diputados y al Senado, podrá llamar a retiro a los Comandantes en Jefe del Ejército, de la Armada y de la Fuerza Aérea y al General Director de Carabineros, en su caso, antes de completar su respectivo período.",
+ "edit_count": 5,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 467,
+   "old": "En casos calificados, ",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 497,
+   "old": " con acuerdo del Consejo de Seguridad Nacional",
+   "new": ", mediante decreto fundado e informando previamente a la Cámara de Diputados y al Senado"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 664,
+   "old": ", de la Fuerza Aérea o",
+   "new": " y de la Fuerza Aérea y"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 735,
+   "old": "",
+   "new": ", antes de completar su respectivo período"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 10,
+   "old": "93",
+   "new": "104"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 93° D.O. 24.10.1980",
+  "LEY N° 20.050 Art. 1° N° | 46 D.O. 26.08.2005"
+ ],
+ "footnotes_today": []
+}

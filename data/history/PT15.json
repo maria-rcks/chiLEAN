@@ -1,0 +1,28 @@
+{
+ "id": "PT15",
+ "title": "Disposición Transitoria 15ª (1980–2005)",
+ "chapter_key": "Pre2005",
+ "chapter_title": "Disposiciones derogadas antes del Decreto 100 (2005)",
+ "sub_title": "Disposiciones Transitorias",
+ "is_trans": true,
+ "in_242302": false,
+ "pre2005_key": "T15",
+ "adopted": "DECIMOQUINTA.- El Presidente de la República tendrá las atribuciones y obligaciones que establecen los preceptos de esta Constitución, con las siguientes modificaciones y salvedades:\nA.- Podrá:\n1) Decretar por sí mismo los estados de emergencia y de catástrofe, en su caso, y\n2) Designar y remover libremente a los alcaldes de todo el país, sin perjuicio de que pueda disponer la plena o gradual aplicación de lo previsto en el artículo 108.\nB.- Requerirá el acuerdo de la Junta para:\n1) Designar a los Comandantes en Jefe de las Fuerzas Armadas y al General Director de Carabineros cuando sea necesario reemplazarlos, por muerte, renuncia o cualquier clase de imposibilidad absoluta;\n2) Designar al Contralor General de la República;\n3) Declarar la guerra;\n4) Decretar los estados de asamblea y de sitio;\n5) Decidir si ha o no lugar a la admisión de las acusaciones que cualquier individuo particular presentare contra los Ministros de Estado con motivo de los perjuicios que pueda haber sufrido injustamente por algún acto cometido por éstos en el ejercicio de sus funciones, y\n6) Ausentarse del país por más de treinta días o en los últimos noventa días de su período.",
+ "today": null,
+ "edit_count": 1,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "omit"
+  }
+ ],
+ "notes_today": [],
+ "footnotes_today": []
+}

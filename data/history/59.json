@@ -1,0 +1,62 @@
+{
+ "id": "59",
+ "title": "Artículo 59",
+ "chapter_key": "CapV",
+ "chapter_title": "Capítulo V — CONGRESO NACIONAL",
+ "sub_title": "Normas comunes para los diputados y senadores",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "56",
+ "adopted": "Artículo 56.- Ningún diputado o senador, desde su incorporación en el caso de la letra a) del artículo 45, desde su proclamación como electo por el Tribunal Calificador o desde el día de su designación, según el caso, y hasta seis meses después de terminar su cargo, puede ser nombrado para un empleo, función o comisión de los referidos en el artículo anterior.\nEsta disposición no rige en caso de guerra exterior; ni se aplica a los cargos de Presidente de la República, Ministro de Estado y agente diplomático; pero sólo los cargos conferidos en estado de guerra son compatibles con las funciones de diputado o senador.",
+ "today": "Artículo 59.- Ningún diputado o senador, desde el momento de su proclamación por el Tribunal Calificador de Elecciones puede ser nombrado para un empleo, función o comisión de los referidos en el artículo anterior.\nEsta disposición no rige en caso de guerra exterior; ni se aplica a los cargos de Presidente de la República, Ministro de Estado y agente diplomático; pero sólo los cargos conferidos en estado de guerra son compatibles con las funciones de diputado o senador.",
+ "edit_count": 3,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 49,
+   "old": "su incorporación en el caso de la letra a) del artículo 45, desde su proclamación como electo ",
+   "new": "el momento de su proclamación "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 108,
+   "old": "o desde el día de su designación, según el caso, y hasta seis meses después de terminar su cargo,",
+   "new": "de Elecciones"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 11,
+   "old": "6",
+   "new": "9"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 56° D.O. 24.10.1980 | LEY N° 20.050 Art. 1° | N° 31 D.O. 26.08.2005",
+  "CPR Art. 56° D.O. 24.10.1980"
+ ],
+ "footnotes_today": []
+}

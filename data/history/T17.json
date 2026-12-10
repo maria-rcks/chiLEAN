@@ -1,0 +1,45 @@
+{
+ "id": "T17",
+ "title": "Disposición Transitoria 17ª",
+ "chapter_key": "Transitorias",
+ "chapter_title": "Disposiciones Transitorias",
+ "sub_title": "",
+ "is_trans": true,
+ "in_242302": true,
+ "pre2005_key": "T46",
+ "adopted": null,
+ "today": "DECIMOSEPTIMA.- Las Fuerzas de Orden y Seguridad Pública seguirán siendo dependientes del Ministerio encargado de la Defensa Nacional hasta que se dicte la nueva ley que cree el Ministerio encargado de la Seguridad Pública.",
+ "edit_count": 2,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "create",
+   "new": "Cuadragésimasexta. Las Fuerzas de Orden y Seguridad Pública seguirán siendo dependientes del Ministerio encargado de la Defensa Nacional hasta que se dicte la nueva ley que cree el Ministerio encargado de la Seguridad Pública."
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 0,
+   "old": "Cuadragésimasexta.",
+   "new": "DECIMOSEPTIMA.-"
+  }
+ ],
+ "notes_today": [
+  "CPR CUADRAGESIMO SEXTA | DISPOSICION TRANSITORIA. | LEY N° 20.050 Art. 1° N° | 54 D.O. 26.08.2005"
+ ],
+ "footnotes_today": []
+}

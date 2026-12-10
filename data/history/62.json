@@ -1,0 +1,47 @@
+{
+ "id": "62",
+ "title": "Artículo 62",
+ "chapter_key": "CapV",
+ "chapter_title": "Capítulo V — CONGRESO NACIONAL",
+ "sub_title": "Normas comunes para los diputados y senadores",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "59",
+ "adopted": "Artículo 59.- Los diputados y senadores percibirán como única renta una dieta equivalente a la remuneración de un Ministro de Estado incluidas todas las asignaciones que a éstos correspondan.",
+ "today": "Artículo 62.- Los diputados y senadores percibirán como única renta una dieta equivalente a la remuneración de un Ministro de Estado.",
+ "edit_count": 2,
+ "edits": [
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 10,
+   "old": "59",
+   "new": "62"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21233,
+    "label": "Ley 21233",
+    "sec": ""
+   },
+   "date": "2020-05-28",
+   "day": 20200528,
+   "op": "splice",
+   "pos": 136,
+   "old": " incluidas todas las asignaciones que a éstos correspondan",
+   "new": ""
+  }
+ ],
+ "notes_today": [
+  "Ley 21233 | Art. ÚNICO N° 2 | D.O. 28.05.2020"
+ ],
+ "footnotes_today": []
+}

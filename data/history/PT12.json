@@ -1,0 +1,28 @@
+{
+ "id": "PT12",
+ "title": "Disposición Transitoria 12ª (1980–2005)",
+ "chapter_key": "Pre2005",
+ "chapter_title": "Disposiciones derogadas antes del Decreto 100 (2005)",
+ "sub_title": "Disposiciones Transitorias",
+ "is_trans": true,
+ "in_242302": false,
+ "pre2005_key": "T12",
+ "adopted": "DECIMOSEGUNDA.- Mientras no proceda constituir el Tribunal Calificador de Elecciones, la designación de los miembros de los tribunales electorales regionales, cuyo nombramiento le corresponde, será hecho por la Corte de Apelaciones respectiva.",
+ "today": null,
+ "edit_count": 1,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "omit"
+  }
+ ],
+ "notes_today": [],
+ "footnotes_today": []
+}

@@ -1,0 +1,222 @@
+{
+ "id": "26",
+ "title": "Artículo 26",
+ "chapter_key": "CapIV",
+ "chapter_title": "Capítulo IV — GOBIERNO",
+ "sub_title": "Presidente de la República",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "26",
+ "adopted": "Artículo 26.- El Presidente será elegido en votación directa y por mayoría absoluta de los sufragios válidamente emitidos. La elección se realizará, en la forma que determine la ley, noventa días antes de aquel en que deba cesar en el cargo el que esté en funciones.\nSi a la elección de Presidente se presentaren más de dos candidatos y ninguno de ellos obtuviere más de la mitad de los sufragios válidamente emitidos, se procederá a una nueva elección que se verificará, en la forma que determine la ley, quince días después de que el Tribunal Calificador, dentro del plazo señalado en el artículo siguiente, haga la correspondiente declaración. Esta elección se circunscribirá a los dos candidatos que hubieren obtenido las más altas mayorías relativas.\nPara los efectos de lo dispuesto en los dos incisos precedentes, los votos en blanco y los nulos se considerarán como no emitidos.\n",
+ "today": "Artículo 26.- El Presidente de la República será elegido en votación directa y por mayoría absoluta de los sufragios válidamente emitidos. La elección se efectuará conjuntamente con la de parlamentarios, en la forma que determine la ley orgánica constitucional respectiva, el tercer domingo de noviembre del año anterior a aquel en que deba cesar en el cargo el que esté en funciones.\nSi a la elección de Presidente de la República se presentaren más de dos candidatos y ninguno de ellos obtuviere más de la mitad de los sufragios válidamente emitidos, se procederá a una segunda votación que se circunscribirá a los candidatos que hayan obtenido las dos más altas mayorías relativas y en ella resultará electo aquél de los candidatos que obtenga el mayor número de sufragios. Esta nueva votación se verificará, en la forma que determine la ley, el cuarto domingo después de efectuada la primera.\nPara los efectos de lo dispuesto en los dos incisos precedentes, los votos en blanco y los nulos se considerarán como no emitidos.\nEn caso de muerte de uno o de ambos candidatos a que se refiere el inciso segundo, el Presidente de la República convocará a una nueva elección dentro del plazo de diez días, contado desde la fecha del deceso. La elección se celebrará noventa días después de la convocatoria si ese día correspondiere a un domingo. Si así no fuere, ella se realizará el domingo inmediatamente siguiente.\nSi expirase el mandato del Presidente de la República en ejercicio antes de la fecha de asunción del Presidente que se elija en conformidad al inciso anterior, se aplicará, en lo pertinente, la norma contenida en el inciso primero del artículo 28.",
+ "edit_count": 14,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19643,
+    "label": "Ley 19643",
+    "sec": ""
+   },
+   "date": "1999-11-04",
+   "day": 19991104,
+   "op": "splice",
+   "pos": 29,
+   "old": "",
+   "new": "de la República "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19643,
+    "label": "Ley 19643",
+    "sec": ""
+   },
+   "date": "1999-11-04",
+   "day": 19991104,
+   "op": "splice",
+   "pos": 325,
+   "old": "",
+   "new": "de la República "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19643,
+    "label": "Ley 19643",
+    "sec": ""
+   },
+   "date": "1999-11-04",
+   "day": 19991104,
+   "op": "splice",
+   "pos": 486,
+   "old": "nueva elección que",
+   "new": "segunda votación que se circunscribirá a los candidatos que hayan obtenido las dos más altas mayorías relativas y en ella resultará electo aquél de los candidatos que obtenga el mayor número de sufragios. Esta nueva votación"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19643,
+    "label": "Ley 19643",
+    "sec": ""
+   },
+   "date": "1999-11-04",
+   "day": 19991104,
+   "op": "splice",
+   "pos": 769,
+   "old": "quince días después de que el Tribunal Calificador, dentro del plazo señalado en el artículo siguiente, haga la correspondiente declaración. Esta elección se circunscribirá a los dos candidatos que hubieren obtenido las más altas mayorías relativas",
+   "new": "el trigésimo día después de efectuada la primera, si ese día correspondiere a un domingo. Si así no fuere, ella se realizará el domingo inmediatamente siguiente al referido trigésimo día"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 161,
+   "old": "realizará",
+   "new": "efectuará conjuntamente con la de parlamentarios"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 244,
+   "old": "",
+   "new": " orgánica constitucional respectiva"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 1172,
+   "old": "",
+   "new": "En caso de muerte de uno o de ambos candidatos a que se refiere el inciso segundo, el Presidente de la República convocará a una nueva elección dentro del plazo de treinta días, contado desde la fecha del deceso. La elección se celebrará el domingo más cercano al nonagésimo día posterior a la convocatoria.\nSi expirase el mandato del Presidente de la República en ejercicio antes de la fecha de asunción del Presidente que se elija en conformidad al inciso anterior, se aplicará, en lo pertinente, la norma contenida en el inciso primero del artículo 28."
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20354,
+    "label": "Ley 20354",
+    "sec": ""
+   },
+   "date": "2009-06-12",
+   "day": 20090612,
+   "op": "splice",
+   "pos": 366,
+   "old": "",
+   "new": ", si ese día correspondiere a un domingo. Si así no fuere, ella se realizará el domingo inmediatamente siguiente"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20515,
+    "label": "Ley 20515",
+    "sec": ""
+   },
+   "date": "2011-07-04",
+   "day": 20110704,
+   "op": "splice",
+   "pos": 282,
+   "old": "noventa días antes de ",
+   "new": "el tercer domingo de noviembre del año anterior a "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20515,
+    "label": "Ley 20515",
+    "sec": ""
+   },
+   "date": "2011-07-04",
+   "day": 20110704,
+   "op": "splice",
+   "pos": 394,
+   "old": ", si ese día correspondiere a un domingo. Si así no fuere, ella se realizará el domingo inmediatamente siguiente",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20515,
+    "label": "Ley 20515",
+    "sec": ""
+   },
+   "date": "2011-07-04",
+   "day": 20110704,
+   "op": "splice",
+   "pos": 875,
+   "old": "trigésimo día",
+   "new": "cuarto domingo"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20515,
+    "label": "Ley 20515",
+    "sec": ""
+   },
+   "date": "2011-07-04",
+   "day": 20110704,
+   "op": "splice",
+   "pos": 922,
+   "old": ", si ese día correspondiere a un domingo. Si así no fuere, ella se realizará el domingo inmediatamente siguiente al referido trigésimo día",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20515,
+    "label": "Ley 20515",
+    "sec": ""
+   },
+   "date": "2011-07-04",
+   "day": 20110704,
+   "op": "splice",
+   "pos": 1223,
+   "old": "treinta",
+   "new": "diez"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20515,
+    "label": "Ley 20515",
+    "sec": ""
+   },
+   "date": "2011-07-04",
+   "day": 20110704,
+   "op": "splice",
+   "pos": 1297,
+   "old": "el domingo más cercano al nonagésimo día posterior a la convocatoria",
+   "new": "noventa días después de la convocatoria si ese día correspondiere a un domingo. Si así no fuere, ella se realizará el domingo inmediatamente siguiente"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 26° D.O. | 24.10.1980 | LEY N° 19.643 | Art. único | Nº 1 D.O. 05.11.1999 | LEY N° 20.050 Art. 1° | N° 14 letra a) | D.O. 26.08.2005",
+  "Ley 20515 | Art. ÚNICO Nº 2 i) | D.O. 04.07.2011",
+  "Ley 20354 | Art. UNICO a) | D.O. 12.06.2009",
+  "LEY N° 19.643 Art. único | N° 1 D.O. 05.11.1999",
+  "CPR Art. 26° | D.O. 24.10.1980",
+  "Ley 20515 | Art. ÚNICO Nº 2 ii) | D.O. 04.07.2011",
+  "LEY N° 20.050 Art. 1 | N° 14 letra b) | D.O. 26.08.2005",
+  "Ley 20515 | Art. ÚNICO Nº 2 iii) | D.O. 04.07.2011"
+ ],
+ "footnotes_today": []
+}

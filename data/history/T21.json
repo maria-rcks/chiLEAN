@@ -1,0 +1,73 @@
+{
+ "id": "T21",
+ "title": "Disposición Transitoria 21ª",
+ "chapter_key": "Transitorias",
+ "chapter_title": "Disposiciones Transitorias",
+ "sub_title": "",
+ "is_trans": true,
+ "in_242302": true,
+ "pre2005_key": null,
+ "adopted": null,
+ "today": "VIGESIMA PRIMERA.- La reforma introducida en el numeral 10º del artículo 19, que establece la obligatoriedad del segundo nivel de transición y el deber del Estado de financiar un sistema gratuito a partir del nivel medio menor, destinado a asegurar el acceso a éste y sus niveles superiores, entrará en vigencia gradualmente, en la forma que disponga la ley.",
+ "edit_count": 4,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20162,
+    "label": "Ley 20162",
+    "sec": ""
+   },
+   "date": "2007-02-16",
+   "day": 20070216,
+   "op": "create",
+   "new": "VIGESIMA PRIMERA.- La reforma introducida al numeral 10º del artículo 19 en relación al segundo nivel de transición de la educación parvularia, entrará en vigencia gradualmente, en la forma que disponga la ley."
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20710,
+    "label": "Ley 20710",
+    "sec": ""
+   },
+   "date": "2013-12-11",
+   "day": 20131211,
+   "op": "splice",
+   "pos": 42,
+   "old": "a",
+   "new": "en e"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20710,
+    "label": "Ley 20710",
+    "sec": ""
+   },
+   "date": "2013-12-11",
+   "day": 20131211,
+   "op": "splice",
+   "pos": 77,
+   "old": " en relación a",
+   "new": ", que establece la obligatoriedad de"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20710,
+    "label": "Ley 20710",
+    "sec": ""
+   },
+   "date": "2013-12-11",
+   "day": 20131211,
+   "op": "splice",
+   "pos": 144,
+   "old": "de la educación parvularia",
+   "new": "y el deber del Estado de financiar un sistema gratuito a partir del nivel medio menor, destinado a asegurar el acceso a éste y sus niveles superiores"
+  }
+ ],
+ "notes_today": [
+  "Ley 20710 | Art. ÚNICO Nº 2 | D.O. 11.12.2013"
+ ],
+ "footnotes_today": []
+}

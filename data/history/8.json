@@ -1,0 +1,57 @@
+{
+ "id": "8",
+ "title": "Artículo 8",
+ "chapter_key": "CapI",
+ "chapter_title": "Capítulo I — BASES DE LA INSTITUCIONALIDAD",
+ "sub_title": "",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "8",
+ "adopted": "Artículo 8°.- Todo acto de persona o grupo destinado a propagar doctrinas que atenten contra la familia, propugnen la violencia o una concepción de la sociedad, del Estado o del orden jurídico, de carácter totalitario o fundada en la lucha de clases, es ilícito y contrario al ordenamiento institucional de la República.\nLas organizaciones y los movimientos o partidos políticos que por sus fines o por la actividad de sus adherentes tiendan a esos objetivos, son inconstitucionales.\nCorresponderá al Tribunal Constitucional conocer de las infracciones a lo dispuesto en los incisos anteriores. Sin perjuicio de las demás sanciones establecidas en la Constitución o en la ley, las personas que incurran o hayan incurrido en las contravenciones señaladas precedentemente no podrán optar a funciones o cargos públicos, sean o no de elección popular, por el término de diez años contado desde la fecha de la resolución del Tribunal. Tampoco podrán ser rectores o directores de establecimientos de educación ni ejercer en ellos funciones de enseñanza, ni explotar un medio de comunicación social o ser directores o administradores del mismo, ni desempeñar en él funciones relacionadas con la emisión o difusión de opiniones o informaciones; ni podrán ser dirigentes de organizaciones políticas o relacionadas con la educación o de carácter vecinal, profesional, empresarial, sindical, estudiantil o gremial en general, durante dicho plazo.\nSi las personas referidas anteriormente estuvieren a la fecha de la declaración del Tribunal, en posesión de un empleo o cargo público, sea o no de elección popular, lo perderán, además, de pleno derecho.\nLas personas sancionadas en virtud de este precepto, no podrán ser objeto de rehabilitación durante el plazo señalado en el inciso cuarto.\nLa duración de las inhabilidades contempladas en este artículo se elevará al doble en caso de reincidencia.",
+ "today": "Artículo 8º.- El ejercicio de las funciones públicas obliga a sus titulares a dar estricto cumplimiento al principio de probidad en todas sus actuaciones.\nSon públicos los actos y resoluciones de los órganos del Estado, así como sus fundamentos y los procedimientos que utilicen. Sin embargo, sólo una ley de quórum calificado podrá establecer la reserva o secreto de aquéllos o de éstos, cuando la publicidad afectare el debido cumplimiento de las funciones de dichos órganos, los derechos de las personas, la seguridad de la Nación o el interés nacional.\nEl Presidente de la República, los Ministros de Estado, los diputados y senadores, y las demás autoridades y funcionarios que una ley orgánica constitucional señale, deberán declarar sus intereses y patrimonio en forma pública.\nDicha ley determinará los casos y las condiciones en que esas autoridades delegarán a terceros la administración de aquellos bienes y obligaciones que supongan conflicto de interés en el ejercicio de su función pública. Asimismo, podrá considerar otras medidas apropiadas para resolverlos y, en situaciones calificadas, disponer la enajenación de todo o parte de esos bienes.",
+ "edit_count": 3,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "omit"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "create",
+   "new": "Artículo 8º.- El ejercicio de las funciones públicas obliga a sus titulares a dar estricto cumplimiento al principio de probidad en todas sus actuaciones.\nSon públicos los actos y resoluciones de los órganos del Estado, así como sus fundamentos y los procedimientos que utilicen. Sin embargo, sólo una ley de quórum calificado podrá establecer la reserva o secreto de aquéllos o de éstos, cuando la publicidad afectare el debido cumplimiento de las funciones de dichos órganos, los derechos de las personas, la seguridad de la Nación o el interés nacional.\n"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20414,
+    "label": "Ley 20414",
+    "sec": ""
+   },
+   "date": "2010-01-04",
+   "day": 20100104,
+   "op": "splice",
+   "pos": 571,
+   "old": "",
+   "new": "El Presidente de la República, los Ministros de Estado, los diputados y senadores, y las demás autoridades y funcionarios que una ley orgánica constitucional señale, deberán declarar sus intereses y patrimonio en forma pública.\nDicha ley determinará los casos y las condiciones en que esas autoridades delegarán a terceros la administración de aquellos bienes y obligaciones que supongan conflicto de interés en el ejercicio de su función pública. Asimismo, podrá considerar otras medidas apropiadas para resolverlos y, en situaciones calificadas, disponer la enajenación de todo o parte de esos bienes."
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 8° D.O. 24.10.1980 | LEY N° 18.825 Art. | único Nº 2 | D.O. 17.08.1989 | LEY Nº 20.050 Art. 1º Nº 3 | D.O. 26.08.2005",
+  "Ley 20414 | Art. UNICO Nº 1 | D.O. 04.01.2010"
+ ],
+ "footnotes_today": []
+}

@@ -1,0 +1,43 @@
+{
+  "project": "LeanCarta",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "first_version": "1980-08-11",
+  "latest_version": "2026-04-16",
+  "total_versions": 78,
+  "total_reforms": 74,
+  "total_proyectos": 1173,
+  "total_provisions": 257,
+  "in_force_today": 224,
+  "existed_1980": 149,
+  "unchanged_since_1980": 13,
+  "total_edits": 1009,
+  "mutants_total": 4471,
+  "mutants_rejected": 4456,
+  "mutants_survived_in_force": 0,
+  "mutants_survived_omitted": 15,
+  "charter_tests": 36,
+  "internal_refs_today": 186,
+  "faults_total": 12,
+  "dead_law_summary": {
+    "total_words": 55985,
+    "ch15_expired_words": 11316,
+    "transitories_expired_words": 15582,
+    "combined_dead_words": 26898,
+    "combined_dead_pct": 48.0
+  },
+  "transitories_status": {
+    "lingering": 3,
+    "expired": 42,
+    "active": 9,
+    "contradicted": 2
+  },
+  "lean_files": 47,
+  "lean_lines": 7397,
+  "lean_hand_lines": 3876,
+  "lean_generated_lines": 3521,
+  "theorem_decls": 225,
+  "cite_decls": 92,
+  "test_decls": 36,
+  "bill_fits_decls": 8,
+  "total_checked_statements": 361
+}

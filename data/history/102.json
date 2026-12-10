@@ -1,0 +1,48 @@
+{
+ "id": "102",
+ "title": "Artículo 102",
+ "chapter_key": "CapXI",
+ "chapter_title": "Capítulo XI — FUERZAS ARMADAS, DE ORDEN Y SEGURIDAD PÚBLICA",
+ "sub_title": "",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "91",
+ "adopted": "Artículo 91.- La incorporación a las plantas y dotaciones de las Fuerzas Armadas y de Carabineros sólo podrá hacerse a través de sus propias Escuelas, con excepción de los escalafones profesionales y de empleados civiles que determine la ley.",
+ "today": "Artículo 102.- La incorporación a las plantas y dotaciones de las Fuerzas Armadas, de Carabineros y de Gendarmería de Chile sólo podrá hacerse a través de sus propias Escuelas, con excepción de los escalafones profesionales y de empleados civiles que determine la ley.",
+ "edit_count": 2,
+ "edits": [
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 10,
+   "old": "91",
+   "new": "102"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21810,
+    "label": "Ley 21810",
+    "sec": ""
+   },
+   "date": "2026-04-16",
+   "day": 20260416,
+   "op": "splice",
+   "pos": 83,
+   "old": " y de Carabineros",
+   "new": ", de Carabineros y de Gendarmería de Chile"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 91° D.O. 24.10.1980",
+  "Ley 21810 | Art. único N° 3 a) y b) | D.O. 16.04.2026"
+ ],
+ "footnotes_today": []
+}

@@ -1,0 +1,147 @@
+{
+ "id": "18",
+ "title": "Artículo 18",
+ "chapter_key": "CapII",
+ "chapter_title": "Capítulo II — NACIONALIDAD Y CIUDADANIA",
+ "sub_title": "",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "18",
+ "adopted": "Artículo 18.- Habrá un sistema electoral público. Una ley orgánica constitucional determinará su organización y funcionamiento, regulará la forma en que se realizarán los procesos electorales y plebiscitarios, en todo lo no previsto por esta Constitución y garantizará siempre la plena igualdad entre los independientes y los miembros de partidos políticos tanto en la presentación de candidaturas como en su participación en los señalados procesos. El resguardo del orden público durante los actos electorales y plebiscitarios corresponderá a las Fuerzas Armadas y Carabineros del modo que indique la ley.",
+ "today": "Artículo 18.- Habrá un sistema electoral público. Una ley orgánica constitucional determinará su organización y funcionamiento, regulará la forma en que se realizarán los procesos electorales y plebiscitarios, en todo lo no previsto por esta Constitución y garantizará siempre la plena igualdad entre los independientes y los miembros de partidos políticos tanto en la presentación de candidaturas como en su participación en los señalados procesos. Dicha ley establecerá también un sistema de financiamiento, transparencia, límite y control del gasto electoral.\nUna ley orgánica constitucional contemplará, además, un sistema de registro electoral, bajo la dirección del Servicio Electoral, al que se incorporarán, por el solo ministerio de la ley, quienes cumplan los requisitos establecidos por esta Constitución.\nEl resguardo del orden público durante los actos electorales y plebiscitarios corresponderá a las Fuerzas Armadas y Carabineros del modo que indique la ley.",
+ "edit_count": 9,
+ "edits": [
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 88,
+   "old": "",
+   "new": "\n"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 117,
+   "old": "y ",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 199,
+   "old": "y ",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 577,
+   "old": "y ",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20337,
+    "label": "Ley 20337",
+    "sec": ""
+   },
+   "date": "2009-04-04",
+   "day": 20090404,
+   "op": "splice",
+   "pos": 88,
+   "old": "\n",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20337,
+    "label": "Ley 20337",
+    "sec": ""
+   },
+   "date": "2009-04-04",
+   "day": 20090404,
+   "op": "splice",
+   "pos": 116,
+   "old": "",
+   "new": "y "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20337,
+    "label": "Ley 20337",
+    "sec": ""
+   },
+   "date": "2009-04-04",
+   "day": 20090404,
+   "op": "splice",
+   "pos": 200,
+   "old": "",
+   "new": "y "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20337,
+    "label": "Ley 20337",
+    "sec": ""
+   },
+   "date": "2009-04-04",
+   "day": 20090404,
+   "op": "splice",
+   "pos": 464,
+   "old": "",
+   "new": "Dicha ley establecerá también un sistema de financiamiento, transparencia, límite y control del gasto electoral.\nUna ley orgánica constitucional contemplará, además, un sistema de registro electoral, bajo la dirección del Servicio Electoral, al que se incorporarán, por el solo ministerio de la ley, quienes cumplan los requisitos establecidos por esta Constitución.\n"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20337,
+    "label": "Ley 20337",
+    "sec": ""
+   },
+   "date": "2009-04-04",
+   "day": 20090404,
+   "op": "splice",
+   "pos": 956,
+   "old": "",
+   "new": "y "
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 18° D.O. | 24.10.1980",
+  "Ley 20337 | Art. UNICO N° 2 a) | D.O. 04.04.2009",
+  "Ley 20337 | Art. UNICO N° 2 b) | D.O. 04.04.2009"
+ ],
+ "footnotes_today": []
+}

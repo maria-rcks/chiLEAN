@@ -1,0 +1,73 @@
+{
+ "id": "T15",
+ "title": "Disposición Transitoria 15ª",
+ "chapter_key": "Transitorias",
+ "chapter_title": "Disposiciones Transitorias",
+ "sub_title": "",
+ "is_trans": true,
+ "in_242302": true,
+ "pre2005_key": "T44",
+ "adopted": null,
+ "today": "DECIMOQUINTA.- Los tratados internacionales aprobados por el Congreso Nacional con anterioridad a la entrada en vigor de la presente reforma constitucional, que versen sobre materias que conforme a la Constitución deben ser aprobadas por la mayoría absoluta o las cuatro séptimas partes de los diputados y senadores en ejercicio, se entenderá que han cumplido con estos requisitos.\nLas contiendas de competencia actualmente trabadas ante la Corte Suprema y las que lo sean hasta la entrada en vigor de las modificaciones al Capítulo VIII, continuarán radicadas en dicho órgano hasta su total tramitación.\nLos procesos iniciados, de oficio o a petición de parte, o que se iniciaren en la Corte Suprema para declarar la inaplicabilidad de un precepto legal por ser contrario a la Constitución, con anterioridad a la aplicación de las reformas al Capítulo VIII, seguirán siendo de conocimiento y resolución de esa Corte hasta su completo término.",
+ "edit_count": 4,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "create",
+   "new": "Cuadragésimacuarta. Los tratados internacionales aprobados por el Congreso Nacional con anterioridad a la entrada en vigor de la presente reforma constitucional, que versen sobre materias que conforme a la Constitución deben ser aprobadas por la mayoría absoluta o las cuatro séptimas partes de los diputados y senadores en ejercicio, se entenderá que han cumplido con estos requisitos.\nLas contiendas de competencia actualmente trabadas ante la Corte Suprema y las que lo sean hasta la entrada en vigor de las modificaciones al Capítulo VII, continuarán radicadas en dicho órgano hasta su total tramitación.\nLos procesos iniciados, de oficio o a petición de parte, o que se iniciaren en la Corte Suprema para declarar la inaplicabilidad de un precepto legal por ser contrario a la Constitución, con anterioridad a la aplicación de las reformas al Capítulo VII, seguirán siendo de conocimiento y resolución de esa Corte hasta su completo término."
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 0,
+   "old": "Cuadragésimacuarta.",
+   "new": "DECIMOQUINTA.-"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 541,
+   "old": "",
+   "new": "I"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 868,
+   "old": "",
+   "new": "I"
+  }
+ ],
+ "notes_today": [
+  "CPR CUADRAGESIMO CUARTA | DISPOSICION TRANSITORIA | LEY N° 20.050 Art. 1° | N°54 D.O. 26.08.2005"
+ ],
+ "footnotes_today": []
+}

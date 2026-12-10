@@ -1,0 +1,47 @@
+{
+ "id": "97",
+ "title": "Artículo 97",
+ "chapter_key": "CapIX",
+ "chapter_title": "Capítulo IX — SERVICIO ELECTORAL Y JUSTICIA ELECTORAL",
+ "sub_title": "",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "86",
+ "adopted": "Artículo 86.- Anualmente, se destinarán en la Ley de Presupuesto de la Nación los fondos necesarios para la organización y funcionamiento de estos tribunales, cuyas plantas, remuneraciones y estatuto del personal serán establecidos por ley.",
+ "today": "Artículo 97.- Anualmente, se destinarán en la Ley de Presupuestos de la Nación los fondos necesarios para la organización y funcionamiento de estos tribunales, cuyas plantas, remuneraciones y estatuto del personal serán establecidos por ley.",
+ "edit_count": 2,
+ "edits": [
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 10,
+   "old": "86",
+   "new": "97"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 66,
+   "old": "",
+   "new": "s"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 86° D.O. 24.10.1980"
+ ],
+ "footnotes_today": []
+}

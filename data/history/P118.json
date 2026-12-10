@@ -1,0 +1,28 @@
+{
+ "id": "P118",
+ "title": "Artículo 118 (1980–2005)",
+ "chapter_key": "Pre2005",
+ "chapter_title": "Disposiciones derogadas antes del Decreto 100 (2005)",
+ "sub_title": "Capítulo XIV — Reforma de la Constitución",
+ "is_trans": false,
+ "in_242302": false,
+ "pre2005_key": "118",
+ "adopted": "Artículo 118.- Las reformás constitucionales que tengan por objeto modificar las normás sobre plebiscito prescritas en el artículo anterior, disminuir las facultades del Presidente de la República, otorgar mayores atribuciones al Congreso o nuevas prerrogativas a los parlamentarios, requerirán, en todo caso, la concurrencia de voluntades del Presidente de la República y de los dos tercios de los miembros en ejercicio de cada Cámara, y no procedera a su respecto el plebiscito.\nLos proyectos de reforma que recaigan sobre los capítulos I, VII, X y XI de esta Constitución deberán, para ser aprobados, cumplir con los requisitos señalados en el inciso anterior. Sin embargo, el proyecto así despachado no se promulgara y se guardara hasta la proxima renovación conjunta de las Cámaras, y en la primera sesión que éstas celebren deliberaran y votaran sobre el texto que se hubiera aprobado, sin que pueda ser objeto de modificación alguna. Sólo si la reforma fuere ratificada por los dos tercios de los miembros en ejercicio de cada rama del nuevo Congreso se devolvera al Presidente de la República para su promulgación. Con todo, si éste ultimo estuviera en desacuerdo, podra consultar a la ciudadanía para que se pronuncie mediante un plebiscito.",
+ "today": null,
+ "edit_count": 1,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "omit"
+  }
+ ],
+ "notes_today": [],
+ "footnotes_today": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "1",
+ "title": "Artículo 1",
+ "chapter_key": "CapI",
+ "chapter_title": "Capítulo I — BASES DE LA INSTITUCIONALIDAD",
+ "sub_title": "",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "1",
+ "adopted": "Artículo 1°.- Los hombres nacen libres e iguales en dignidad y derechos.\nLa familia es el núcleo fundamental de la sociedad.\nEl Estado reconoce y ampara a los grupos intermedios a través de los cuales se organiza y estructura la sociedad y les garantiza la adecuada autonomía para cumplir sus propios fines específicos.\nEl Estado está al servicio de la persona humana y su finalidad es promover el bien común, para lo cual debe contribuir a crear las condiciones sociales que permitan a todos y a cada uno de los integrantes de la comunidad nacional su mayor realización espiritual y material posible, con pleno respeto a los derechos y garantías que esta Constitución establece.\nEs deber del Estado resguardar la seguridad nacional, dar protección a la población y a la familia, propender al fortalecimiento de ésta, promover la integración armónica de todos los sectores de la Nación y asegurar el derecho de las personas a participar con igualdad de oportunidades en la vida nacional.",
+ "today": "Artículo 1°.- Las personas nacen libres e iguales en dignidad y derechos.\nLa familia es el núcleo fundamental de la sociedad.\nEl Estado reconoce y ampara a los grupos intermedios a través de los cuales se organiza y estructura la sociedad y les garantiza la adecuada autonomía para cumplir sus propios fines específicos.\nEl Estado está al servicio de la persona humana y su finalidad es promover el bien común, para lo cual debe contribuir a crear las condiciones sociales que permitan a todos y a cada uno de los integrantes de la comunidad nacional su mayor realización espiritual y material posible, con pleno respeto a los derechos y garantías que esta Constitución establece.\nEs deber del Estado resguardar la seguridad nacional, dar protección a la población y a la familia, propender al fortalecimiento de ésta, promover la integración armónica de todos los sectores de la Nación y asegurar el derecho de las personas a participar con igualdad de oportunidades en la vida nacional.",
+ "edit_count": 1,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19611,
+    "label": "Ley 19611",
+    "sec": ""
+   },
+   "date": "1999-06-16",
+   "day": 19990616,
+   "op": "splice",
+   "pos": 17,
+   "old": "os hombre",
+   "new": "as persona"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 1° D.O. 24.10.1980 | LEY N° 19.611 Art. único | Nº1 D.O. 16.06.1999"
+ ],
+ "footnotes_today": []
+}

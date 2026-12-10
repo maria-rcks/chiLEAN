@@ -1,0 +1,48 @@
+{
+ "id": "75",
+ "title": "Artículo 75",
+ "chapter_key": "CapV",
+ "chapter_title": "Capítulo V — CONGRESO NACIONAL",
+ "sub_title": "Formación de la ley",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "72",
+ "adopted": "Artículo 72.- Si el Presidente de la República no devolviere el proyecto dentro de treinta días, contados desde la fecha de su remisión, se entenderá que lo aprueba y se promulgará como ley.\nSi el Congreso cerrare sus sesiones antes de cumplirse los treinta días en que ha de verificarse la devolución, el Presidente lo hará dentro de los diez primeros días de la legislatura ordinaria o extraordinaria siguiente.\nLa promulgación deberá hacerse siempre dentro del plazo de diez días, contados desde que ella sea procedente.\nLa publicación se hará dentro de los cinco días hábiles siguientes a la fecha en que quede totalmente tramitado el decreto promulgatorio.",
+ "today": "Artículo 75.- Si el Presidente de la República no devolviere el proyecto dentro de treinta días, contados desde la fecha de su remisión, se entenderá que lo aprueba y se promulgará como ley.\nLa promulgación deberá hacerse siempre dentro del plazo de diez días, contados desde que ella sea procedente.\nLa publicación se hará dentro de los cinco días hábiles siguientes a la fecha en que quede totalmente tramitado el decreto promulgatorio.",
+ "edit_count": 2,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 197,
+   "old": "Si el Congreso cerrare sus sesiones antes de cumplirse los treinta días en que ha de verificarse la devolución, el Presidente lo hará dentro de los diez primeros días de la legislatura ordinaria o extraordinaria siguiente.\n",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 11,
+   "old": "2",
+   "new": "5"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 72° D.O. 24.10.1980 | LEY N° 20.050 Art. 1° N° | 35 D.O. 26.08.2005",
+  "CPR Art. 72° D.O. 24.10.1980"
+ ],
+ "footnotes_today": []
+}

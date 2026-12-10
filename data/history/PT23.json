@@ -1,0 +1,28 @@
+{
+ "id": "PT23",
+ "title": "Disposición Transitoria 23ª (1980–2005)",
+ "chapter_key": "Pre2005",
+ "chapter_title": "Disposiciones derogadas antes del Decreto 100 (2005)",
+ "sub_title": "Disposiciones Transitorias",
+ "is_trans": true,
+ "in_242302": false,
+ "pre2005_key": "T23",
+ "adopted": "VIGESIMATERCERA.- Si entre la fecha de aprobación mediante plebiscito de la presente Constitución y la de su vigencia, el Presidente de la República a que se refiere la disposición decimocuarta transitoria quedare, por cualquier causa, impedido absolutamente de asumir sus funciones, la Junta de Gobierno, por la unanimidad de sus miembros, designará a la persona que asumirá el cargo de Presidente de la República para el período a que se refiere la disposición decimotercera transitoria.\nPara este efecto, la Junta de Gobierno se integrará por los Comandantes en Jefe de la Armada, de la Fuerza Aérea, por el General Director de Carabineros y, como miembro titular, por el Oficial General de Armas más antiguo del Ejército.\nSi constituida la Junta de Gobierno en la forma indicada en el inciso precedente, no hubiere, dentro de las cuarenta y ocho horas de reunida, unanimidad para elegir Presidente de la República, se integrarán a ella, para este sólo efecto, el Presidente de la Corte Suprema, el Contralor General de la República y el Presidente del Consejo de Estado y, así constituida, designará, por la mayoría absoluta de sus miembros, al Presidente de la República y a éste se entenderá referida la disposición decimocuarta transitoria, en su inciso primero.",
+ "today": null,
+ "edit_count": 1,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "omit"
+  }
+ ],
+ "notes_today": [],
+ "footnotes_today": []
+}

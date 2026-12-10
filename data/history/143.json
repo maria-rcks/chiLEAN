@@ -1,0 +1,46 @@
+{
+ "id": "143",
+ "title": "Artículo 143",
+ "chapter_key": "CapXV",
+ "chapter_title": "Capítulo XV — REFORMA DE LA CONSTITUCIÓN Y DEL PROCEDIMIENTO PARA ELABORAR UNA NUEVA CONSTITUCIÓN DE LA REPÚBLICA",
+ "sub_title": "Del procedimiento para elaborar una Nueva Constitución Política de la República",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": null,
+ "adopted": null,
+ "today": "Artículo 143. Remisión.\nAl plebiscito constitucional le será aplicable lo dispuesto en los incisos cuarto a sexto del artículo 130.\nSólo para efecto de ejecutar las acciones en materia de padrones y propaganda electoral establecidas en las leyes que el inciso anterior hace aplicables al plebiscito constitucional, el Servicio Electoral deberá considerar como fecha de celebración del plebiscito el día 4 de septiembre de 2022. Sólo para efectos de lo dispuesto en este inciso, el plazo de ciento cuarenta días establecido en los artículos 29, 31 bis y 32 de la ley N° 18.556, orgánica constitucional sobre Sistema de Inscripciones Electorales y Servicio Electoral, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto con fuerza de ley Nº 5, del año 2017, del Ministerio Secretaría General de la Presidencia, será de ciento veinticinco días.",
+ "edit_count": 2,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21200,
+    "label": "Ley 21200",
+    "sec": ""
+   },
+   "date": "2019-12-24",
+   "day": 20191224,
+   "op": "create",
+   "new": "Artículo 143. Remisión.\nAl plebiscito constitucional le será aplicable lo dispuesto en los incisos cuarto a sexto del artículo 130.\n"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21448,
+    "label": "Ley 21448",
+    "sec": ""
+   },
+   "date": "2022-04-29",
+   "day": 20220429,
+   "op": "splice",
+   "pos": 136,
+   "old": "",
+   "new": "Sólo para efecto de ejecutar las acciones en materia de padrones y propaganda electoral establecidas en las leyes que el inciso anterior hace aplicables al plebiscito constitucional, el Servicio Electoral deberá considerar como fecha de celebración del plebiscito el día 4 de septiembre de 2022. Sólo para efectos de lo dispuesto en este inciso, el plazo de ciento cuarenta días establecido en los artículos 29, 31 bis y 32 de la ley N° 18.556, orgánica constitucional sobre Sistema de Inscripciones Electorales y Servicio Electoral, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto con fuerza de ley Nº 5, del año 2017, del Ministerio Secretaría General de la Presidencia, será de ciento veinticinco días."
+  }
+ ],
+ "notes_today": [
+  "Ley 21200 | Art. ÚNICO N° 3 | D.O. 24.12.2019",
+  "Ley 21448 | Art. ÚNICO N° 2 | D.O. 29.04.2022"
+ ],
+ "footnotes_today": []
+}

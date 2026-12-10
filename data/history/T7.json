@@ -1,0 +1,45 @@
+{
+ "id": "T7",
+ "title": "Disposición Transitoria 7ª",
+ "chapter_key": "Transitorias",
+ "chapter_title": "Disposiciones Transitorias",
+ "sub_title": "",
+ "is_trans": true,
+ "in_242302": true,
+ "pre2005_key": "T31",
+ "adopted": null,
+ "today": "SEPTIMA.- El indulto particular será siempre procedente respecto de los delitos a que se refiere el artículo 9º cometidos antes del 11 de marzo de 1990. Una copia del Decreto respectivo se remitirá, en carácter reservado, al Senado.",
+ "edit_count": 2,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19055,
+    "label": "Ley 19055",
+    "sec": ""
+   },
+   "date": "1991-04-01",
+   "day": 19910401,
+   "op": "create",
+   "new": "Trigésimaprimera.- El indulto particular será siempre procedente respecto de los delitos a que se refiere el artículo 9º cometidos antes del 11 de marzo de 1990. Una copia del Decreto respectivo se remitirá, en carácter reservado, al Senado."
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 0,
+   "old": "Trigésimaprimera",
+   "new": "SEPTIMA"
+  }
+ ],
+ "notes_today": [
+  "CPR TRIGESIMO PRIMERA | DISPOSICION TRANSITORIA. | LEY N° 19.055 Art. único | Nº4 D.O. 01.04.1991 | LEY N° 19.097 Art. | transitorio D.O. 12.11.1991. | LEY Nº19.448 Art. único | D.O. 20.02.1996. | LEY N° 20.050 Art. 1° N° 53 | D.O. 26.08.2005."
+ ],
+ "footnotes_today": []
+}

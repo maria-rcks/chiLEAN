@@ -1,0 +1,35 @@
+{
+ "id": "23",
+ "title": "Artículo 23",
+ "chapter_key": "CapIII",
+ "chapter_title": "Capítulo III — DE LOS DERECHOS Y DEBERES CONSTITUCIONALES",
+ "sub_title": "",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "23",
+ "adopted": "Artículo 23.- Los grupos intermedios de la comunidad y sus dirigentes que hagan mal uso de la autonomía que la Constitución les reconoce, interviniendo indebidamente en actividades ajenas a sus fines específicos, serán sancionados en conformidad a la ley. El cargo de dirigente gremial será incompatible con la militancia en un partido político.\nLa ley establecerá las sanciones que corresponda aplicar a los dirigentes gremiales que intervengan en actividades político partidistas y a los dirigentes de los partidos políticos, que interfieran en el funcionamiento de las organizaciones gremiales y demás grupos intermedios que la propia ley señale.",
+ "today": "Artículo 23.- Los grupos intermedios de la comunidad y sus dirigentes que hagan mal uso de la autonomía que la Constitución les reconoce, interviniendo indebidamente en actividades ajenas a sus fines específicos, serán sancionados en conformidad a la ley. Son incompatibles los cargos directivos superiores de las organizaciones gremiales con los cargos directivos superiores, nacionales y regionales, de los partidos políticos.\nLa ley establecerá las sanciones que corresponda aplicar a los dirigentes gremiales que intervengan en actividades político partidistas y a los dirigentes de los partidos políticos, que interfieran en el funcionamiento de las organizaciones gremiales y demás grupos intermedios que la propia ley señale.",
+ "edit_count": 1,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 261,
+   "old": "El cargo de dirigente gremial será incompatible con la militancia en un partido político",
+   "new": "Son incompatibles los cargos directivos superiores de las organizaciones gremiales con los cargos directivos superiores, nacionales y regionales, de los partidos políticos"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 23° | D.O. 24.10.1980.",
+  "LEY N° 18.825 Art. único | Nº11 D.O. 17.08.1989",
+  "CPR Art. 23° | D.O. 24.10.1980"
+ ],
+ "footnotes_today": []
+}

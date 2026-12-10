@@ -1,0 +1,63 @@
+{
+ "id": "13",
+ "title": "Artículo 13",
+ "chapter_key": "CapII",
+ "chapter_title": "Capítulo II — NACIONALIDAD Y CIUDADANIA",
+ "sub_title": "",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "13",
+ "adopted": "Artículo 13.- Son ciudadanos los chilenos que hayan cumplido dieciocho años de edad y que no hayan sido condenados a pena aflictiva.\nLa calidad de ciudadano otorga los derechos de sufragio, de optar a cargos de elección popular y los demás que la Constitución o la ley confieran.\n",
+ "today": "Artículo 13.- Son ciudadanos los chilenos que hayan cumplido dieciocho años de edad y que no hayan sido condenados a pena aflictiva.\nLa calidad de ciudadano otorga los derechos de sufragio, de optar a cargos de elección popular y los demás que la Constitución o la ley confieran.\nLos ciudadanos con derecho a sufragio que se encuentren fuera del país podrán sufragar desde el extranjero en las elecciones primarias presidenciales, en las elecciones de Presidente de la República y en los plebiscitos nacionales. Una ley orgánica constitucional establecerá el procedimiento para materializar la inscripción en el registro electoral y regulará la manera en que se realizarán los procesos electorales y plebiscitarios en el extranjero, en conformidad con lo dispuesto en los incisos primero y segundo del artículo 18.\nTratándose de los chilenos a que se refieren los números 2º y 4º del artículo 10, el ejercicio de los derechos que les confiere la ciudadanía estará sujeto a que hubieren estado avecindados en Chile por más de un año.",
+ "edit_count": 3,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 285,
+   "old": "",
+   "new": "Tratándose de los chilenos a que se refieren los números 3.º y 5.º del artículo 10, el ejercicio de los derechos que les confiere la ciudadanía estará sujeto a que hubieren estado avecindados en Chile por más de un año."
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 344,
+   "old": "3.º y 5.",
+   "new": "2º y 4"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20748,
+    "label": "Ley 20748",
+    "sec": ""
+   },
+   "date": "2014-05-03",
+   "day": 20140503,
+   "op": "splice",
+   "pos": 285,
+   "old": "",
+   "new": "Los ciudadanos con derecho a sufragio que se encuentren fuera del país podrán sufragar desde el extranjero en las elecciones primarias presidenciales, en las elecciones de Presidente de la República y en los plebiscitos nacionales. Una ley orgánica constitucional establecerá el procedimiento para materializar la inscripción en el registro electoral y regulará la manera en que se realizarán los procesos electorales y plebiscitarios en el extranjero, en conformidad con lo dispuesto en los incisos primero y segundo del artículo 18.\n"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 13° D.O. | 24.10.1980",
+  "Ley 20748 | Art. ÚNICO | D.O. 03.05.2014",
+  "LEY N° 20.050 Art. 1° N° 6 | D.O. 26.08.2005"
+ ],
+ "footnotes_today": []
+}

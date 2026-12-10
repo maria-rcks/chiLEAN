@@ -1,0 +1,45 @@
+{
+ "id": "T19",
+ "title": "Disposición Transitoria 19ª",
+ "chapter_key": "Transitorias",
+ "chapter_title": "Disposiciones Transitorias",
+ "sub_title": "",
+ "is_trans": true,
+ "in_242302": true,
+ "pre2005_key": "T48",
+ "adopted": null,
+ "today": "DECIMONOVENA.- No obstante, la modificación al Artículo 16 N° 2 de esta Constitución, también se suspenderá el derecho de sufragio de las personas procesadas por hechos anteriores al 16 de Junio de 2005, por delitos que merezcan pena aflictiva o por delito que la ley califique como conducta terrorista.",
+ "edit_count": 2,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "create",
+   "new": "Cuadragésimaoctava. No obstante, la modificación al Artículo 16 N° 2 de esta Constitución, también se suspenderá el derecho de sufragio de las personas procesadas por hechos anteriores al 16 de Junio de 2005, por delitos que merezcan pena aflictiva o por delito que la ley califique como conducta terrorista."
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 0,
+   "old": "Cuadragésimaoctava.",
+   "new": "DECIMONOVENA.-"
+  }
+ ],
+ "notes_today": [
+  "CPR CUADRAGESIMO OCTAVA | DISPOSICION TRANSITORIA. | LEY N° 20.050 Art. 1° N° | 54 D.O. 26.08.2005"
+ ],
+ "footnotes_today": []
+}

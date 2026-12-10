@@ -1,0 +1,156 @@
+{
+  "total": 12,
+  "dead_law_summary": {
+    "total_words": 55985,
+    "ch15_expired_words": 11316,
+    "transitories_expired_words": 15582,
+    "combined_dead_words": 26898,
+    "combined_dead_pct": 48.0
+  },
+  "faults": [
+    {
+      "id": 1,
+      "family": "Logic",
+      "kind": "literal contradiction",
+      "grade": "proved",
+      "art": "T12",
+      "other_art": "25",
+      "since": "2006-03-11",
+      "head": "Four-year or six-year President?",
+      "why": "Art. 25 fixes the presidential term at 'cuatro años', yet active Disposición Transitoria 12ª (written for Ricardo Lagos in 2005 with no date or name) still reads verbatim: 'El mandato del Presidente de la República en ejercicio será de seis años'.",
+      "thm": "Carta.Findings.term_four_vs_six"
+    },
+    {
+      "id": 2,
+      "family": "Logic",
+      "kind": "stale contradiction",
+      "grade": "proved",
+      "art": "T23",
+      "other_art": "15",
+      "since": "2023-01-04",
+      "head": "Voluntary voting rule still in force after compulsory voting returned",
+      "why": "Ley 21.524 (2023) restored compulsory voting in Art. 15 ('El sufragio será obligatorio en todas las elecciones y plebiscitos'), but Disposición Transitoria 23ª (from 2009) still governs 'voluntariedad del voto' in the live Constitution.",
+      "thm": "Carta.Findings.compulsory_vs_voluntary_t23"
+    },
+    {
+      "id": 3,
+      "family": "Logic",
+      "kind": "rigidity collapse",
+      "grade": "proved",
+      "art": "127",
+      "other_art": "66",
+      "since": "2022-08-23",
+      "head": "Amending the Constitution takes the exact same quorum (4/7) as an Interpretive Law — and matched Organic Laws in 2022–2023",
+      "why": "Ley 21.481 (2022-08-23) lowered every Chapter XV constitutional amendment quorum in Art. 127 from 2/3 and 3/5 down to 'cuatro séptimas partes' (89 of 155 deputies, 29 of 50 senators), matching Art. 66 LOCs until Ley 21.535 (2023) lowered LOCs to absolute majority while keeping Interpretive Laws at 4/7.",
+      "thm": "Carta.Cases.QuorumParity.reform_equals_loc"
+    },
+    {
+      "id": 4,
+      "family": "Logic",
+      "kind": "unbounded exception",
+      "grade": "proved",
+      "art": "42",
+      "other_art": null,
+      "since": "1980-08-11",
+      "head": "State of Emergency has no cumulative ceiling",
+      "why": "Art. 42 caps each declaration of Estado de Emergencia at 15 days and each subsequent congressional extension at 30 days (post-Ley 21.565), but sets no maximum count of renewals: an emergency can be renewed for any number of years without violating Art. 42.",
+      "thm": "Carta.Cases.EmergencyLoop.unbounded_duration"
+    },
+    {
+      "id": 5,
+      "family": "Print",
+      "kind": "spelling error",
+      "grade": "proved",
+      "art": "T31",
+      "other_art": null,
+      "since": "2020-03-24",
+      "head": "Official text spells 'equilibrio' as 'equilibro'",
+      "why": "Disposición Transitoria 31ª (Ley 21.216) prints 'Del equilibro entre mujeres y hombres' in the official BCN Decreto 100 text — missing the 'i'.",
+      "thm": "Carta.Findings.typo_equilibro_t31"
+    },
+    {
+      "id": 6,
+      "family": "Print",
+      "kind": "spacing error",
+      "grade": "proved",
+      "art": "T34",
+      "other_art": null,
+      "since": "2020-03-26",
+      "head": "Missing space after comma in 'ley Nº 18.695,orgánica'",
+      "why": "Disposición Transitoria 34ª (Ley 21.221) fuses '18.695,orgánica' in the official BCN text.",
+      "thm": "Carta.Findings.typo_comma_t34"
+    },
+    {
+      "id": 7,
+      "family": "Status",
+      "kind": "expired dead law",
+      "grade": "proved",
+      "art": "130",
+      "other_art": "144",
+      "since": "2023-12-17",
+      "head": "32 permanent articles (20.2% of the Constitution) regulate two rejected constituent processes",
+      "why": "Articles 130–161 (11,316 words, 20.2% of the live text) still set dates for the October 2020 plebiscite and May 2023 Consejo Constitucional election even though both drafts were rejected.",
+      "thm": "Carta.Cases.ConstituentRemnants.thirty_two_expired_articles"
+    },
+    {
+      "id": 8,
+      "family": "Status",
+      "kind": "expired transitories",
+      "grade": "mechanical",
+      "art": "T2",
+      "other_art": "T53",
+      "since": "1983-10-14",
+      "head": "44 of 56 active Disposiciones Transitorias are expired or superseded",
+      "why": "Covering 15,582 words (27.8% of the live text), including T2 ('Mientras se dicta el nuevo Código de Minería', enacted 1983), T17 (police under Defense, transferred 2011/2025), and 2020–2023 COVID/AFP/constituent rules.",
+      "thm": "Carta.Findings.t2_mining_code_1983"
+    },
+    {
+      "id": 9,
+      "family": "Fossil",
+      "kind": "abolished office",
+      "grade": "proved",
+      "art": "132",
+      "other_art": "T11",
+      "since": "2021-07-14",
+      "head": "Abolished office of 'Intendente' still named in 4 active provisions",
+      "why": "Ley 20.990 and Ley 21.073 replaced regional Intendentes with elected Gobernadores Regionales and Delegados Presidenciales on 14 July 2021, yet Art. 132, T11, T28, and T38 still cite 'intendente'.",
+      "thm": "Carta.Findings.fossil_intendente_a132"
+    },
+    {
+      "id": 10,
+      "family": "Fossil",
+      "kind": "obsolete penalty",
+      "grade": "proved",
+      "art": "19",
+      "other_art": "9",
+      "since": "2001-06-05",
+      "head": "'Pena de muerte' still authorized in Arts. 9 and 19 N° 1",
+      "why": "Ordinary-law death penalty was abolished in 2001 (Ley 19.734), yet Art. 19 N° 1 still authorizes 'La pena de muerte' by qualified-quorum law and Art. 9 cites it.",
+      "thm": "Carta.Findings.death_penalty_a19"
+    },
+    {
+      "id": 11,
+      "family": "Apparatus",
+      "kind": "schema inconsistency",
+      "grade": "mechanical",
+      "art": "T51",
+      "other_art": "38bis",
+      "since": "2022-04-29",
+      "head": "Official BCN XML/JSON inconsistencies (empty NombreParte on T51, casing drift on '38 bis' & 'CAPITULO XII', 139 mid-word margin-note splices)",
+      "why": "BCN LeyChile leaves <NombreParte> blank on Transitory 51, spells '38 bis' lowercase while the other 7 bis articles are uppercase, and injects 139 <span class='n'> margin notes mid-word (e.g., 'fís<span>...</span>ica').",
+      "thm": null
+    },
+    {
+      "id": 12,
+      "family": "Apparatus",
+      "kind": "ghost snapshot",
+      "grade": "mechanical",
+      "art": "19",
+      "other_art": null,
+      "since": "2003-01-06",
+      "head": "BCN historical snapshot 2003-01-06 contains 79 formatting edits and 0 legal changes",
+      "why": "Across 78 dated snapshots, 33 article transitions changed only BCN typesetting (accents, newlines, 'o'→'º') with zero lexical amendment; 2003-01-06 has zero substantive edits anywhere in the Constitution.",
+      "thm": null
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "5",
+ "title": "Artículo 5",
+ "chapter_key": "CapI",
+ "chapter_title": "Capítulo I — BASES DE LA INSTITUCIONALIDAD",
+ "sub_title": "",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "5",
+ "adopted": "Artículo 5º.- La soberanía reside esencialmente en la Nación. Su ejercicio se realiza por el pueblo a través del plebiscito y de elecciones periódicas y, también, por las autoridades que esta Constitución establece. Ningún sector del pueblo ni individuo alguno puede atribuirse su ejercicio.\nEl ejercicio de la soberanía reconoce como limitación el respeto a los derechos esenciales que emanan de la naturaleza humana. ",
+ "today": "Artículo 5º.- La soberanía reside esencialmente en la Nación. Su ejercicio se realiza por el pueblo a través del plebiscito y de elecciones periódicas y, también, por las autoridades que esta Constitución establece. Ningún sector del pueblo ni individuo alguno puede atribuirse su ejercicio.\nEl ejercicio de la soberanía reconoce como limitación el respeto a los derechos esenciales que emanan de la naturaleza humana. Es deber de los órganos del Estado respetar y promover tales derechos, garantizados por esta Constitución, así como por los tratados internacionales ratificados por Chile y que se encuentren vigentes.",
+ "edit_count": 1,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 430,
+   "old": "",
+   "new": "Es deber de los órganos del Estado respetar y promover tales derechos, garantizados por esta Constitución, así como por los tratados internacionales ratificados por Chile y que se encuentren vigentes."
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 5° D.O. 24.10.1980",
+  "LEY N° 18.825 Art. único | Nº 1 D.O. 17.08.1989"
+ ],
+ "footnotes_today": []
+}

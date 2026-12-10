@@ -1,0 +1,62 @@
+{
+ "id": "80",
+ "title": "Artículo 80",
+ "chapter_key": "CapVI",
+ "chapter_title": "Capítulo VI — PODER JUDICIAL",
+ "sub_title": "",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "77",
+ "adopted": "Artículo 77.- Los jueces permanecerán en sus cargos durante su buen comportamiento; pero los inferiores desempeñarán su respectiva judicatura por el tiempo que determinen las leyes.\nNo obstante lo anterior, los jueces cesarán en sus funciones al cumplir 75 años de edad; o por renuncia o incapacidad legal sobreviniente o en caso de ser depuestos de sus destinos, por causa legalmente sentenciada. La norma relativa a la edad no regirá respecto al Presidente de la Corte Suprema, quien continuará en su cargo hasta el término de su período.\nEn todo caso, la Corte Suprema por requerimiento del Presidente de la República, a solicitud de parte interesada, o de oficio, podrá declarar que los jueces no han tenido buen comportamiento y, previo informe del inculpado y de la Corte de Apelaciones respectiva, en su caso, acordar su remoción por la mayoría del total de sus componentes. Estos acuerdos se comunicarán al Presidente de la República para su cumplimiento.\nEl Presidente de la República, a propuesta o con acuerdo de La Corte Suprema, podrá autorizar permutas u ordenar el traslado de los jueces o demás funcionarios y empleados del Poder Judicial a otro cargo de igual categoría.",
+ "today": "Artículo 80.- Los jueces permanecerán en sus cargos durante su buen comportamiento; pero los inferiores desempeñarán su respectiva judicatura por el tiempo que determinen las leyes.\nNo obstante lo anterior, los jueces cesarán en sus funciones al cumplir 75 años de edad; o por renuncia o incapacidad legal sobreviniente o en caso de ser depuestos de sus destinos, por causa legalmente sentenciada. La norma relativa a la edad no regirá respecto al Presidente de la Corte Suprema, quien continuará en su cargo hasta el término de su período.\nEn todo caso, la Corte Suprema por requerimiento del Presidente de la República, a solicitud de parte interesada, o de oficio, podrá declarar que los jueces no han tenido buen comportamiento y, previo informe del inculpado y de la Corte de Apelaciones respectiva, en su caso, acordar su remoción por la mayoría del total de sus componentes. Estos acuerdos se comunicarán al Presidente de la República para su cumplimiento.\nLa Corte Suprema, en pleno especialmente convocado al efecto y por la mayoría absoluta de sus miembros en ejercicio, podrá autorizar u ordenar, fundadamente, el traslado de los jueces y demás funcionarios y empleados del Poder Judicial a otro cargo de igual categoría.",
+ "edit_count": 3,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19541,
+    "label": "Ley 19541",
+    "sec": ""
+   },
+   "date": "1997-12-22",
+   "day": 19971222,
+   "op": "splice",
+   "pos": 980,
+   "old": "El Presidente de la República, a propuesta o con acuerdo de La Corte Suprema, podrá autorizar permutas u ordenar",
+   "new": "La Corte Suprema, en pleno especialmente convocado al efecto y por la mayoría absoluta de sus miembros en ejercicio, podrá autorizar u ordenar, fundadamente,"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19541,
+    "label": "Ley 19541",
+    "sec": ""
+   },
+   "date": "1997-12-22",
+   "day": 19971222,
+   "op": "splice",
+   "pos": 1166,
+   "old": "o",
+   "new": "y"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 10,
+   "old": "77",
+   "new": "80"
+  }
+ ],
+ "notes_today": [
+  "CPR Art.77° D.O. 24.10.1980",
+  "LEY N° 19.541 Art. único | Nº4 D.O. 22.12.1997"
+ ],
+ "footnotes_today": []
+}

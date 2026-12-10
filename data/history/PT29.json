@@ -1,0 +1,42 @@
+{
+ "id": "PT29",
+ "title": "Disposición Transitoria 29ª (1980–2005)",
+ "chapter_key": "Pre2005",
+ "chapter_title": "Disposiciones derogadas antes del Decreto 100 (2005)",
+ "sub_title": "Disposiciones Transitorias",
+ "is_trans": true,
+ "in_242302": false,
+ "pre2005_key": "T29",
+ "adopted": "VIGESIMANOVENA.- Si la ciudadanía no aprobare la proposición sometida a plebiscito a que se refiere la disposición vigesimaséptima transitoria, se entenderá prorrogado de pleno derecho el período presidencial a que se refiere la disposición decimotercera transitoria, continuando en funciones por un año más el Presidente de la República en ejercicio y la Junta de Gobierno, con arreglo a las disposiciones que los rigen. Vencido este plazo, tendrán plena vigencia todos los preceptos de la Constitución.\nPara este efecto, noventa días antes de la expiración de la prórroga indicada en el inciso anterior, el Presidente en ejercicio convocará a elección de Presidente de la República y de parlamentarios en conformidad a los preceptos permanentes de esta Constitución y de la ley.\n",
+ "today": null,
+ "edit_count": 2,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 800,
+   "old": "",
+   "new": "El Presidente de la República que resulte elegido por aplicación del inciso anterior durará en el ejercicio de sus funciones por el término de cuatro años, y no podrá ser reelegido para el período inmediatamente siguiente."
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "omit"
+  }
+ ],
+ "notes_today": [],
+ "footnotes_today": []
+}

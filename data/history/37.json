@@ -1,0 +1,34 @@
+{
+ "id": "37",
+ "title": "Artículo 37",
+ "chapter_key": "CapIV",
+ "chapter_title": "Capítulo IV — GOBIERNO",
+ "sub_title": "Ministros de Estado",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "37",
+ "adopted": "Artículo 37.- Los Ministros podrán, cuando lo estimaren conveniente, asistir a las sesiones de la Cámara de Diputados o del Senado, y tomar parte en sus debates, con preferencia para hacer uso de la palabra, pero sin derecho a voto. Durante la votación podrán, sin embargo, rectificar los conceptos emitidos por cualquier diputado o senador al fundamentar su voto.\n",
+ "today": "Artículo 37.- Los Ministros podrán, cuando lo estimaren conveniente, asistir a las sesiones de la Cámara de Diputados o del Senado, y tomar parte en sus debates, con preferencia para hacer uso de la palabra, pero sin derecho a voto. Durante la votación podrán, sin embargo, rectificar los conceptos emitidos por cualquier diputado o senador al fundamentar su voto.\nSin perjuicio de lo anterior, los Ministros deberán concurrir personalmente a las sesiones especiales que la Cámara de Diputados o el Senado convoquen para informarse sobre asuntos que, perteneciendo al ámbito de atribuciones de las correspondientes Secretarías de Estado, acuerden tratar.",
+ "edit_count": 1,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 370,
+   "old": "",
+   "new": "Sin perjuicio de lo anterior, los Ministros deberán concurrir personalmente a las sesiones especiales que la Cámara de Diputados o el Senado convoquen para informarse sobre asuntos que, perteneciendo al ámbito de atribuciones de las correspondientes Secretarías de Estado, acuerden tratar."
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 37° | D.O. 24.10.1980",
+  "LEY N° 20.050 Art. 1° | N° 19 D.O. 26.08.2005"
+ ],
+ "footnotes_today": []
+}

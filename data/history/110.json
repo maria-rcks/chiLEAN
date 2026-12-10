@@ -1,0 +1,76 @@
+{
+ "id": "110",
+ "title": "Artículo 110",
+ "chapter_key": "CapXIV",
+ "chapter_title": "Capítulo XIV — GOBIERNO Y ADMINISTRACIÓN INTERIOR DEL ESTADO",
+ "sub_title": "",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "99",
+ "adopted": "Artículo 99.- Para el gobierno y administración interior del Estado, el territorio de la República se divide en regiones y éstas en provincias. Para los efectos de la administración local, las provincias se dividirán en comunas.\nLa modificación de los límites de las regiones y la creación, modificación y supresión de las provincias y comunas, serán materia de ley, como asimismo, la fijación de las capitales de las regiones y provincias; todo ello a proposición del Presidente de la República.",
+ "today": "Artículo 110.- Para el gobierno y administración interior del Estado, el territorio de la República se divide en regiones y éstas en provincias. Para los efectos de la administración local, las provincias se dividirán en comunas.\nLa creación, supresión y denominación de regiones, provincias y comunas; la modificación de sus límites, así como la fijación de las capitales de las regiones y provincias, serán materia de ley orgánica constitucional.",
+ "edit_count": 4,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 377,
+   "old": "",
+   "new": " de quórum calificado"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 238,
+   "old": "modificación de los límites de las regiones y la creación, modificación y supresión de las provincias y comunas, serán materia de ley de quórum calificado, como asimismo, ",
+   "new": "creación, supresión y denominación de regiones, provincias y comunas; la modificación de sus límites, así como "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 413,
+   "old": "; todo ello a proposición del Presidente de la República",
+   "new": ", serán materia de ley orgánica constitucional"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 10,
+   "old": "99",
+   "new": "110"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 99° D.O. 24.10.1980",
+  "LEY N° 18.825 Art. único | Nº47 D.O. 17.08.1989 | LEY N° 20.050 Art. 1° N° | 49 D.O. 26.08.2005."
+ ],
+ "footnotes_today": []
+}

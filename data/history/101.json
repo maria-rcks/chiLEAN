@@ -1,0 +1,132 @@
+{
+ "id": "101",
+ "title": "Artículo 101",
+ "chapter_key": "CapXI",
+ "chapter_title": "Capítulo XI — FUERZAS ARMADAS, DE ORDEN Y SEGURIDAD PÚBLICA",
+ "sub_title": "",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "90",
+ "adopted": "Artículo 90. Las Fuerzas dependientes del Ministerio encargado de la Defensa Nacional están constituidas única y exclusivamente por las Fuerzas Armadas y por las Fuerzas de Orden y Seguridad Pública.\nLas Fuerzas Armadas están integradas sólo por el Ejército, la Armada y la Fuerza Aérea. Existen para la defensa de la patria, son esenciales para la seguridad nacional y garantizan el orden institucional de la República.\nLas Fuerzas de Orden y Seguridad Pública están integradas sólo por Carabineros e Investigaciones. Constituyen la fuerza pública y existen para dar eficacia al derecho, garantizar el orden público y la seguridad pública interior, en la forma que lo determinen sus respectivas leyes orgánicas. Carabineros se integrará, además, con las Fuerzas Armadas en la misión de garantizar el orden institucional de la República.\nLas Fuerzas Armadas y Carabineros, como cuerpos armados, son esencialmente obedientes y no deliberantes. Las fuerzas dependientes del Ministerio encargado de la Defensa Nacional son, además, profesionales, jerarquizadas y disciplinadas.",
+ "today": "Artículo 101.- Las Fuerzas Armadas dependientes del Ministerio encargado de la Defensa Nacional están constituidas única y exclusivamente por el Ejército, la Armada y la Fuerza Aérea. Existen para la defensa de la patria y son esenciales para la seguridad nacional.\nLas Fuerzas de Orden y Seguridad Pública están integradas sólo por Carabineros, Investigaciones y Gendarmería de Chile. Constituyen la fuerza pública y existen para dar eficacia al derecho, garantizar el orden público y la seguridad pública interior, en la forma que lo determinen sus respectivas leyes orgánicas. Dependen del Ministerio encargado de la Seguridad Pública.\nLas Fuerzas Armadas y Carabineros, como cuerpos armados, son esencialmente obedientes y no deliberantes. Las fuerzas dependientes de los Ministerios encargados de la Defensa Nacional y de la Seguridad Pública son, además, profesionales, jerarquizadas y disciplinadas.",
+ "edit_count": 8,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 26,
+   "old": "",
+   "new": "Armadas "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 139,
+   "old": "por las Fuerzas Armadas y por las Fuerzas de Orden y Seguridad Pública.\nLas Fuerzas Armadas están integradas sólo ",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 223,
+   "old": ",",
+   "new": " y"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 267,
+   "old": " y garantizan el orden institucional de la República",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 568,
+   "old": "Carabineros se integrará, además, con las Fuerzas Armadas en la misión de garantizar el orden institucional de la Rep",
+   "new": "Dependen del Ministerio encargado de la Seguridad P"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 760,
+   "old": "l Ministerio encargado de la Defensa Nacional ",
+   "new": " los Ministerios encargados de la Defensa Nacional y de la Seguridad Pública "
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 10,
+   "old": "90.",
+   "new": "101.-"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21810,
+    "label": "Ley 21810",
+    "sec": ""
+   },
+   "date": "2026-04-16",
+   "day": 20260416,
+   "op": "splice",
+   "pos": 352,
+   "old": " e Investigaciones",
+   "new": ", Investigaciones y Gendarmería de Chile"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 90° D.O. 24.10.1980 | LEY N° 20.050 Art. 1° N° | 45 D.O. 26.08.2005",
+  "Ley 21810 | Art. único N° 2 a) y b) | D.O. 16.04.2026"
+ ],
+ "footnotes_today": []
+}

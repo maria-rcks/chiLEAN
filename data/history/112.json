@@ -1,0 +1,72 @@
+{
+ "id": "112",
+ "title": "Artículo 112",
+ "chapter_key": "CapXIV",
+ "chapter_title": "Capítulo XIV — GOBIERNO Y ADMINISTRACIÓN INTERIOR DEL ESTADO",
+ "sub_title": "Gobierno y Administración Regional",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "101",
+ "adopted": "Artículo 101.- En cada región habra un consejo regional de desarrollo, presidido por el intendente e integrado por los gobernadores de las provincias respectivas, por un representante de cada una de las instituciones de las Fuerzas Armadas y de Carabineros que tengan asiento en la respectiva región, y por miembros designados por los principales organismos públicos y privados que ejerzan actividades en el área territorial de la región. El sector privado tendra representación mayoritaria en dicho consejo.\nUna ley orgánica constitucional determinara, atendidas las características de cada región, el número, forma de designación y duración en el cargo de los miembros del consejo, y lo relativo a su organización y funcionamiento y los casos en que los integrantes de éste, que sean funcionarios públicos, tendran derecho a voto.",
+ "today": null,
+ "edit_count": 4,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 17,
+   "old": "n cada región habra un consejo regional de desarrollo, presidido por el intendente e integrado por los gobernadores de las provincias respectivas, por un representante de cada una de las instituciones de las Fuerzas Armadas y de Carabineros que tengan asiento en la respectiva región, y por miembros designados por los principales organismos públicos y privados que ejerzan actividades en el área territorial de la región. El sector privado tendra representación mayoritaria en dicho consejo.\nUna ley orgánica constitucional determinara, atendidas las características de cada región, el número, forma de designación y duración en el cargo de los miembros del consejo, y lo relativo a su organización y funcionamiento y los casos en que los integrantes de éste, que sean funcionarios públicos, tendran derecho a voto",
+   "new": "l intendente presidirá el consejo regional y le corresponderá la coordinación, supervigilancia o fiscalización de los servicios públicos creados por ley para el cumplimiento de las funciones administrativas que operen en la región.\nLa ley determinará la forma en que el intendente ejercerá estas facultades, las demás atribuciones que le correspondan y los organismos que colaborarán en el cumplimiento de sus funciones"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 11,
+   "old": "01",
+   "new": "12"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20390,
+    "label": "Ley 20390",
+    "sec": ""
+   },
+   "date": "2009-10-28",
+   "day": 20091028,
+   "op": "splice",
+   "pos": 16,
+   "old": "El intendente presidirá el consejo regional y ",
+   "new": "Al intendente "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20990,
+    "label": "Ley 20990",
+    "sec": ""
+   },
+   "date": "2017-01-05",
+   "day": 20170105,
+   "op": "omit"
+  }
+ ],
+ "notes_today": [
+  "Ley 20990 | Art. ÚNICO N° 6 | D.O. 05.01.2017"
+ ],
+ "footnotes_today": []
+}

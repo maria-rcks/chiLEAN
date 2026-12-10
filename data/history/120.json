@@ -1,0 +1,61 @@
+{
+ "id": "120",
+ "title": "Artículo 120",
+ "chapter_key": "CapXIV",
+ "chapter_title": "Capítulo XIV — GOBIERNO Y ADMINISTRACIÓN INTERIOR DEL ESTADO",
+ "sub_title": "Administración Comunal",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "109",
+ "adopted": "Artículo 109.- en cada municipalidad habra un consejo de desarrollo comunal presidido por el alcalde e integrado por representantes de las organizaciones comunitarias de carácter territorial y funcional y de las actividades relevantes dentro de la comuna, con excepción de aquellas de naturaleza gremial o sindical y de la administración pública.\nLa ley orgánica constitucional relativa a las municipalidades determinara, según las características de cada comuna, el número, forma de designación y duración en el cargo de los miembros del consejo y lo relativo a su organización y funcionamiento.",
+ "today": "Artículo 120.- La ley orgánica constitucional respectiva regulará la administración transitoria de las comunas que se creen, el procedimiento de instalación de las nuevas municipalidades, de traspaso del personal municipal y de los servicios y los resguardos necesarios para cautelar el uso y disposición de los bienes que se encuentren situados en los territorios de las nuevas comunas.\nAsimismo, la ley orgánica constitucional de municipalidades establecerá los procedimientos que deberán observarse en caso de supresión o fusión de una o más comunas.",
+ "edit_count": 3,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 16,
+   "old": "en cada municipalidad habra un consejo de desarrollo comunal presidido por el alcalde e integrado por representantes de las organizaciones comunitarias de carácter territorial y funcional y de las actividades relevantes dentro de la comuna, con excepción de aquellas de naturaleza gremial o sindical y de la administración pública.\nLa ley orgánica constitucional relativa a las municipalidades determinara, según las características de cada comuna, el número, forma de designación y duración en el cargo de los miembros del consejo y lo relativo a su organización y funcionamiento",
+   "new": "Los alcaldes, en los casos y formas que determine La ley orgánica constitucional respectiva, podrán designar delegados para el ejercicio de sus facultades en una o más localidades"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19526,
+    "label": "Ley 19526",
+    "sec": ""
+   },
+   "date": "1997-11-17",
+   "day": 19971117,
+   "op": "splice",
+   "pos": 17,
+   "old": "os alcaldes, en los casos y formas que determine La ley orgánica constitucional respectiva, podrán designar delegados para el ejercicio de sus facultades en una o más localidade",
+   "new": "a ley orgánica constitucional respectiva regulará la administración transitoria de las comunas que se creen, el procedimiento de instalación de las nuevas municipalidades, de traspaso del personal municipal y de los servicios y los resguardos necesarios para cautelar el uso y disposición de los bienes que se encuentren situados en los territorios de las nuevas comunas.\nAsimismo, la ley orgánica constitucional de municipalidades establecerá los procedimientos que deberán observarse en caso de supresión o fusión de una o más comuna"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 11,
+   "old": "09",
+   "new": "20"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 109° D.O. | 24.10.1980 | LEY Nº19.097 Art. 10º | D.O. 12.11.1991 | LEY N° 19.526 Art. único | Nº3 D.O. 17.11.1997"
+ ],
+ "footnotes_today": []
+}

@@ -1,0 +1,62 @@
+{
+ "id": "115",
+ "title": "Artículo 115",
+ "chapter_key": "CapXIV",
+ "chapter_title": "Capítulo XIV — GOBIERNO Y ADMINISTRACIÓN INTERIOR DEL ESTADO",
+ "sub_title": "Gobierno y Administración Regional",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "104",
+ "adopted": "Artículo 104.- Sin perjuicio de los recursos que se destinen a las regiones en la Ley de Presupuestos de la Nación, ésta contemplará, con la denominación de fondo nacional de desarrollo regional, un porcentaje del total de los ingresos de dicho presupuesto para su distribución entre las regiones del país. La ley establecera la forma de distribución de éste fondo.",
+ "today": "Artículo 115.- Para el gobierno y administración interior del Estado a que se refiere el presente capítulo se observará como principio básico la búsqueda de un desarrollo territorial armónico y equitativo. Las leyes que se dicten al efecto deberán velar por el cumplimiento y aplicación de dicho principio, incorporando asimismo criterios de solidaridad entre las regiones, como al interior de ellas, en lo referente a la distribución de los recursos públicos.\nSin perjuicio de los recursos que para su funcionamiento se asignen a los gobiernos regionales en la Ley de Presupuestos de la Nación y de aquellos que provengan de lo dispuesto en el Nº 20º del artículo 19, dicha ley contemplará una proporción del total de los gastos de inversión pública que determine, con la denominación de fondo nacional de desarrollo regional.\nLa Ley de Presupuestos de la Nación contemplará, asimismo, gastos correspondientes a inversiones sectoriales de asignación regional cuya distribución entre regiones responderá a criterios de equidad y eficiencia, tomando en consideración los programas nacionales de inversión correspondientes. La asignación de tales gastos al interior de cada región corresponderá al gobierno regional.\nA iniciativa de los gobiernos regionales o de uno o más ministerios podrán celebrarse convenios anuales o plurianuales de programación de inversión pública entre gobiernos regionales, entre éstos y uno o más ministerios o entre gobiernos regionales y municipalidades, cuyo cumplimiento será obligatorio. La ley orgánica constitucional respectiva establecerá las normas generales que regularán la suscripción, ejecución y exigibilidad de los referidos convenios.\nLa ley podrá autorizar a los gobiernos regionales y a las empresas públicas para asociarse con personas naturales o jurídicas a fin de propiciar actividades e iniciativas sin fines de lucro que contribuyan al desarrollo regional. Las entidades que al efecto se constituyan se regularán por las normas comunes aplicables a los particulares.\nLo dispuesto en el inciso anterior se entenderá sin perjuicio de lo establecido en el número 21º del artículo 19.",
+ "edit_count": 3,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 16,
+   "old": "Sin perjuicio de los recursos que se destinen a las regiones en la Ley de Presupuestos de la Nación, ésta contemplará, con la denominación de fondo nacional de desarrollo regional, un porcentaje del total de los ingresos de dicho presupuesto para su distribución entre las regiones del país. La ley establecera la forma de distribución de éste fondo",
+   "new": "Para el gobierno y administración interior del Estado a que se refiere el presente capítulo se observará como principio básico la búsqueda de un desarrollo territorial armónico y equitativo. Las leyes que se dicten al efecto deberán velar por el cumplimiento y aplicación de dicho principio, incorporando asimismo criterios de solidaridad entre las regiones, como al interior de ellas, en lo referente a la distribución de los recursos públicos.\nSin perjuicio de los recursos que para su funcionamiento se asignen a los gobiernos regionales en la Ley de Presupuestos de la Nación y de aquellos que provengan de lo dispuesto en el Nº 20º del artículo 19, dicha ley contemplará una proporción del total de los gastos de inversión pública que determine, con la denominación de fondo nacional de desarrollo regional.\nLa Ley de Presupuestos de la Nación contemplará, asimismo, gastos correspondientes a inversiones sectoriales de asignación regional cuya distribución entre regiones responderá a criterios de equidad y eficiencia, tomando en consideración los programas nacionales de inversión correspondientes. La asignación de tales gastos al interior de cada región corresponderá al gobierno regional.\nA iniciativa de los gobiernos regionales o de uno o más ministerios podrán celebrarse convenios anuales o plurianuales de programación de inversión pública en La respectiva región o en el conjunto de regiones que convengan en asociarse con tal propósito.\nLa ley podrá autorizar a los gobiernos regionales y a las empresas públicas para asociarse con personas naturales o jurídicas a fin de propiciar actividades e iniciativas sin fines de lucro que contribuyan al desarrollo regional. Las entidades que al efecto se constituyan se regularán por las normas comunes aplicables a los particulares.\nLo dispuesto en el inciso anterior se entenderá sin perjuicio de lo establecido en el número 21º del artículo 19"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 11,
+   "old": "04",
+   "new": "15"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20390,
+    "label": "Ley 20390",
+    "sec": ""
+   },
+   "date": "2009-10-28",
+   "day": 20091028,
+   "op": "splice",
+   "pos": 1408,
+   "old": " La respectiva región o en el conjunto de regiones que convengan en asociarse con tal propósito",
+   "new": "tre gobiernos regionales, entre éstos y uno o más ministerios o entre gobiernos regionales y municipalidades, cuyo cumplimiento será obligatorio. La ley orgánica constitucional respectiva establecerá las normas generales que regularán la suscripción, ejecución y exigibilidad de los referidos convenios"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 104° D.O. | 24.10.1980 | LEY N° 19.097 Art. 7 | D.O. 12.11.1991",
+  "Ley 20390 | Art. UNICO Nº 7 | D.O. 28.10.2009"
+ ],
+ "footnotes_today": []
+}

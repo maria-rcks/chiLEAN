@@ -1,0 +1,46 @@
+{
+ "id": "T11",
+ "title": "Disposición Transitoria 11ª",
+ "chapter_key": "Transitorias",
+ "chapter_title": "Disposiciones Transitorias",
+ "sub_title": "",
+ "is_trans": true,
+ "in_242302": true,
+ "pre2005_key": "T39",
+ "adopted": null,
+ "today": "DECIMOPRIMERA.- En el año siguiente a la fecha de publicación de la presente ley de reforma constitucional no podrán figurar en las nóminas para integrar la Corte Suprema quienes hayan desempeñado los cargos de Presidente de la República, diputado, senador, Ministro de Estado, intendente, gobernador o alcalde.",
+ "edit_count": 2,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19541,
+    "label": "Ley 19541",
+    "sec": ""
+   },
+   "date": "1997-12-22",
+   "day": 19971222,
+   "op": "create",
+   "new": "Trigesimanovena.- En el año siguiente a la fecha de publicación de la presente ley de reforma constitucional no podrán figurar en las nóminas para integrar la Corte Suprema quienes hayan desempeñado los cargos de Presidente de la República, diputado, senador, Ministro de Estado, intendente, gobernador o alcalde."
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 0,
+   "old": "Trigesimanovena",
+   "new": "DECIMOPRIMERA"
+  }
+ ],
+ "notes_today": [
+  "CPR TRIGESIMO NOVENA | DISPOSICION TRANSITORIA. | LEY N° 19.541 Art. único | Nº8 D.O. 22.12.1997",
+  "CPR CUADRAGESIMA DISPOSICION | TRANSITORIA. | LEY N° 19.742 Art. único | letra c) D.O. 25.08.2001. | LEY N° 20.050 Art. 1º N° | 53 D.O. 26.08.2005"
+ ],
+ "footnotes_today": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "100",
+ "title": "Artículo 100",
+ "chapter_key": "CapX",
+ "chapter_title": "Capítulo X — CONTRALORÍA GENERAL DE LA REPÚBLICA",
+ "sub_title": "",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "89",
+ "adopted": "Artículo 89.- Las Tesorerías del Estado no podrán efectuar ningún pago sino en virtud de un decreto o resolución expedido por autoridad competente, en que se exprese la ley o la parte del presupuesto que autorice aquel gasto. Los pagos se efectuarán considerando, además, el orden cronológico establecido en ella y previa refrendación presupuestaria del documento que ordene el pago.",
+ "today": "Artículo 100.- Las Tesorerías del Estado no podrán efectuar ningún pago sino en virtud de un decreto o resolución expedido por autoridad competente, en que se exprese la ley o la parte del presupuesto que autorice aquel gasto. Los pagos se efectuarán considerando, además, el orden cronológico establecido en ella y previa refrendación presupuestaria del documento que ordene el pago.",
+ "edit_count": 1,
+ "edits": [
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 10,
+   "old": "89",
+   "new": "100"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 89° D.O. 24.10.1980"
+ ],
+ "footnotes_today": []
+}

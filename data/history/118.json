@@ -1,0 +1,343 @@
+{
+ "id": "118",
+ "title": "Artículo 118",
+ "chapter_key": "CapXIV",
+ "chapter_title": "Capítulo XIV — GOBIERNO Y ADMINISTRACIÓN INTERIOR DEL ESTADO",
+ "sub_title": "Administración Comunal",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "107",
+ "adopted": "Artículo 107.- La administración local de cada comuna o agrupación de comunas que determine la ley reside en una municipalidad, la que está constituida por el alcalde, que es su máxima autoridad, y por el consejo comunal respectivo.\nLas municipalidades son corporaciones de derecho público, con personalidad jurídica y patrimonio propios, cuya finalidad es satisfacer las necesidades de la comunidad local y asegurar su participación en el progreso económico, social y cultural de la comuna.\nUna ley orgánica constitucional determinará las atribuciones de las municipalidades y los plazos de duración en el cargo de los alcaldes. Los municipios y los demás servicios públicos existentes en la respectiva comuna deberán coordinar su acción en conformidad a la ley.\n",
+ "today": "Artículo 118.- La administración local de cada comuna o agrupación de comunas que determine la ley reside en una municipalidad, la que estará constituida por el alcalde, que es su máxima autoridad, y por el concejo. Los alcaldes serán elegidos por sufragio universal de conformidad a la ley orgánica constitucional de municipalidades, durarán cuatro años en sus cargos y podrán ser reelegidos sucesivamente en el cargo hasta por dos períodos.\nLa ley orgánica constitucional respectiva establecerá las modalidades y formas que deberá asumir la participación de la comunidad local en las actividades municipales.\nLos alcaldes, en los casos y formas que determine la ley orgánica constitucional respectiva, podrán designar delegados para el ejercicio de sus facultades en una o más localidades.\nLas municipalidades son corporaciones autónomas de derecho público, con personalidad jurídica y patrimonio propio, cuya finalidad es satisfacer las necesidades de la comunidad local y asegurar su participación en el progreso económico, social y cultural de la comuna.\nUna ley orgánica constitucional determinará las funciones y atribuciones de las municipalidades. Dicha ley señalará, además, las materias de competencia municipal que el alcalde, con acuerdo del concejo o a requerimiento de los 2/3 de los concejales en ejercicio, o de la proporción de ciudadanos que establezca la ley, someterá a consulta no vinculante o a plebiscito, así como las oportunidades, forma de la convocatoria y efectos.\nLas municipalidades podrán asociarse entre ellas en conformidad a la ley orgánica constitucional respectiva, pudiendo dichas asociaciones gozar de personalidad jurídica de derecho privado. Asimismo, podrán constituir o integrar corporaciones o fundaciones de derecho privado sin fines de lucro cuyo objeto sea la promoción y difusión del arte, la cultura y el deporte, o el fomento de obras de desarrollo comunal y productivo. La participación municipal en ellas se regirá por la citada ley orgánica constitucional.\nLas municipalidades podrán establecer en el ámbito de las comunas o agrupación de comunas, de conformidad con la ley orgánica constitucional respectiva, territorios denominados unidades vecinales, con el objeto de propender a un desarrollo equilibrado y a una adecuada canalización de la participación ciudadana.\nLos servicios públicos deberán coordinarse con el municipio cuando desarrollen su labor en el territorio comunal respectivo, en conformidad con la ley.\nLa ley determinará la forma y el modo en que los ministerios, servicios públicos y gobiernos regionales podrán transferir competencias a las municipalidades, como asimismo el carácter provisorio o definitivo de la transferencia.",
+ "edit_count": 23,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 642,
+   "old": "",
+   "new": "Dicha ley señalará, además, las materias de administración local, propias de la competencia de las municipalidades, que el alcalde podrá someter a plebiscito de las personas inscritas en los registros electorales, con domicilio en las respectivas comunas o agrupación de comunas, así como las oportunidades, forma de la convocatoria y sus efectos.\n"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 141,
+   "old": "",
+   "new": "ar"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 212,
+   "old": "consejo comunal respec",
+   "new": "concejo. La ley orgánica establecerá un consejo económico y social comunal de carácter consul"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 353,
+   "old": "",
+   "new": "autónomas "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 431,
+   "old": "s",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 638,
+   "old": "",
+   "new": "funciones y "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 685,
+   "old": " y los plazos de duración en el cargo de los alcaldes",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 750,
+   "old": "local, propias de la competencia de las municipalidades, que el alcalde podrá someter a plebiscito de las personas inscritas en los registros electorales, con domicilio en las respectivas comunas o agrupación de comunas",
+   "new": "municipal que el alcalde, con acuerdo del concejo o a requerimiento de la proporción de ciudadanos que establezca la ley, someterá a plebiscito"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 953,
+   "old": "sus efectos",
+   "new": "efectos.\nLas municipalidades podrán asociarse entre ellas para el cumplimiento de sus fines propios. Asimismo, podrán constituir corporaciones o fundaciones de derecho privado sin fines de lucro destinadas a la promoción y difusión del arte y la cultura. La participación municipal en ellas se regirá por la ley orgánica constitucional respectiva.\nLas municipalidades podrán establecer en el ámbito de las comunas o agrupación de comunas, de conformidad con la ley orgánica constitucional respectiva, territorios denominados unidades vecinales, con el objeto de propender a un desarrollo equilibrado y a una adecuada canalización de la participación ciudadana"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19526,
+    "label": "Ley 19526",
+    "sec": ""
+   },
+   "date": "1997-11-17",
+   "day": 19971117,
+   "op": "splice",
+   "pos": 238,
+   "old": "establecerá un consejo económico y social comunal de carácter consultivo",
+   "new": "constitucional respectiva establecerá las modalidades y formas que deberá asumir la participación de la comunidad local en las actividades municipales.\nLos alcaldes, en los casos y formas que determine la ley orgánica constitucional respectiva, podrán designar delegados para el ejercicio de sus facultades en una o más localidades"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19526,
+    "label": "Ley 19526",
+    "sec": ""
+   },
+   "date": "1997-11-17",
+   "day": 19971117,
+   "op": "splice",
+   "pos": 996,
+   "old": "administración",
+   "new": "competencia"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19526,
+    "label": "Ley 19526",
+    "sec": ""
+   },
+   "date": "1997-11-17",
+   "day": 19971117,
+   "op": "splice",
+   "pos": 1079,
+   "old": "",
+   "new": "los 2/3 de los concejales en ejercicio, o de "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19526,
+    "label": "Ley 19526",
+    "sec": ""
+   },
+   "date": "1997-11-17",
+   "day": 19971117,
+   "op": "splice",
+   "pos": 1186,
+   "old": "",
+   "new": "a consulta no vinculante o "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19526,
+    "label": "Ley 19526",
+    "sec": ""
+   },
+   "date": "1997-11-17",
+   "day": 19971117,
+   "op": "splice",
+   "pos": 1414,
+   "old": "",
+   "new": "o integrar "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19526,
+    "label": "Ley 19526",
+    "sec": ""
+   },
+   "date": "1997-11-17",
+   "day": 19971117,
+   "op": "splice",
+   "pos": 1491,
+   "old": "destinadas ",
+   "new": "cuyo objeto se"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19526,
+    "label": "Ley 19526",
+    "sec": ""
+   },
+   "date": "1997-11-17",
+   "day": 19971117,
+   "op": "splice",
+   "pos": 1541,
+   "old": " y la cultura",
+   "new": ", la cultura y el deporte"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19526,
+    "label": "Ley 19526",
+    "sec": ""
+   },
+   "date": "1997-11-17",
+   "day": 19971117,
+   "op": "splice",
+   "pos": 1987,
+   "old": "municipios y los demás servicios públicos existentes en la respectiva comuna deberán coordinar su acción en conformidad a la ley.\n",
+   "new": "servicios públicos deberán coordinarse con el municipio cuando desarrollen su labor en el territorio comunal respectivo, en conformidad con la ley.\nLa ley determinará la forma y el modo en que los ministerios, servicios públicos y gobiernos regionales podrán transferir competencias a las municipalidades, como asimismo el carácter provisorio o definitivo de la transferencia."
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 11,
+   "old": "07",
+   "new": "18"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20346,
+    "label": "Ley 20346",
+    "sec": ""
+   },
+   "date": "2009-05-14",
+   "day": 20090514,
+   "op": "splice",
+   "pos": 1342,
+   "old": "para el cumplimiento de sus fines propios",
+   "new": "en conformidad a la ley orgánica constitucional respectiva, pudiendo dichas asociaciones gozar de personalidad jurídica de derecho privado"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20346,
+    "label": "Ley 20346",
+    "sec": ""
+   },
+   "date": "2009-05-14",
+   "day": 20090514,
+   "op": "splice",
+   "pos": 1665,
+   "old": "",
+   "new": ", o el fomento de obras de desarrollo comunal y productivo"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20346,
+    "label": "Ley 20346",
+    "sec": ""
+   },
+   "date": "2009-05-14",
+   "day": 20090514,
+   "op": "splice",
+   "pos": 1780,
+   "old": "",
+   "new": "citada "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20346,
+    "label": "Ley 20346",
+    "sec": ""
+   },
+   "date": "2009-05-14",
+   "day": 20090514,
+   "op": "splice",
+   "pos": 1815,
+   "old": " respectiva",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21238,
+    "label": "Ley 21238",
+    "sec": ""
+   },
+   "date": "2020-07-08",
+   "day": 20200708,
+   "op": "splice",
+   "pos": 221,
+   "old": "",
+   "new": "Los alcaldes serán elegidos por sufragio universal de conformidad a la ley orgánica constitucional de municipalidades, durarán cuatro años en sus cargos y podrán ser reelegidos sucesivamente en el cargo hasta por dos períodos.\n"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 107° D.O. | 24.10.1980 | LEY N° 18.825 Art. único | Nº48 D.O. 17.08.1989 | LEY N° 19.097 Art. 10º D.O. | 12.11.1991 | LEY N° 19.526 Art. único | Nº2 D.O. 17.11.1997",
+  "Ley 21238 | Art. ÚNICO N° 3 | D.O. 08.07.2020",
+  "Ley 20346 | Art. UNICO | D.O. 14.05.2009"
+ ],
+ "footnotes_today": []
+}

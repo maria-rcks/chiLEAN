@@ -1,0 +1,46 @@
+{
+ "id": "90",
+ "title": "Artículo 90",
+ "chapter_key": "CapVII",
+ "chapter_title": "Capítulo VII — MINISTERIO PÚBLICO",
+ "sub_title": "",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "80",
+ "adopted": null,
+ "today": "Artículo 90.- Se aplicará al Fiscal Nacional, a los fiscales regionales, al Fiscal Jefe de la Fiscalía Supraterritorial y a los fiscales adjuntos lo establecido en el artículo 81.",
+ "edit_count": 2,
+ "edits": [
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "create",
+   "new": "Artículo 90.- Se aplicará al Fiscal Nacional, a los fiscales regionales y a los fiscales adjuntos lo establecido en el artículo 81."
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21644,
+    "label": "Ley 21644",
+    "sec": ""
+   },
+   "date": "2026-04-01",
+   "day": 20260401,
+   "op": "splice",
+   "pos": 73,
+   "old": "",
+   "new": ", al Fiscal Jefe de la Fiscalía Supraterritorial"
+  }
+ ],
+ "notes_today": [
+  "CPR 80º H | D.O. 24.10.1980 | LEY N° 19.519 | Art. único Nº7 | D.O. 16.09.1997",
+  "Ley 21644 | Art. único N° 6 | D.O. 02.02.2024"
+ ],
+ "footnotes_today": []
+}

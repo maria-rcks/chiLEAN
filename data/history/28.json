@@ -1,0 +1,119 @@
+{
+ "id": "28",
+ "title": "Artículo 28",
+ "chapter_key": "CapIV",
+ "chapter_title": "Capítulo IV — GOBIERNO",
+ "sub_title": "Presidente de la República",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "28",
+ "adopted": "Artículo 28.- Si el Presidente electo se hallare impedido para tomar posesión del cargo, asumirá, mientras tanto, con el título de Vicepresidente de la República, el Presidente del Senado; a falta de éste, el Presidente de la Corte Suprema, y a falta de éste, el Presidente de la Cámara de Diputados.\nCon todo, si el impedimento del Presidente electo fuere absoluto o debiere durar indefinidamente, el Vicepresidente, en los diez días siguientes al acuerdo del Senado adoptado en conformidad al artículo 49 Nº 7º, expedirá las órdenes convenientes para que se proceda, dentro del plazo de sesenta días, a nueva elección en la forma prevista por la Constitución y la Ley de Elecciones. ",
+ "today": "Artículo 28.- Si el Presidente electo se hallare impedido para tomar posesión del cargo, asumirá, mientras tanto, con el título de Vicepresidente de la República, el Presidente del Senado; a falta de éste, el Presidente de la Cámara de Diputados, y a falta de éste, el Presidente de la Corte Suprema.\nCon todo, si el impedimento del Presidente electo fuere absoluto o debiere durar indefinidamente, el Vicepresidente, en los diez días siguientes al acuerdo del Senado adoptado en conformidad al artículo 53 Nº 7º, convocará a una nueva elección presidencial que se celebrará noventa días después de la convocatoria si ese día correspondiere a un domingo. Si así no fuere, ella se realizará el domingo inmediatamente siguiente. El Presidente de la República así elegido asumirá sus funciones en la oportunidad que señale esa ley, y durará en el ejercicio de ellas hasta el día en que le habría correspondido cesar en el cargo al electo que no pudo asumir y cuyo impedimento hubiere motivado la nueva elección.",
+ "edit_count": 7,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 702,
+   "old": "",
+   "new": "El Presidente de la República así elegido asumirá sus funciones en la oportunidad que señale esa ley, y durará en el ejercicio de ellas hasta el día en que le habría correspondido cesar en el cargo al electo que no pudo asumir y cuyo impedimento hubiere motivado la nueva elección."
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 233,
+   "old": "orte Suprema",
+   "new": "ámara de Diputados"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 295,
+   "old": "ámara de Diputados",
+   "new": "orte Suprema"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 514,
+   "old": "49",
+   "new": "53"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20354,
+    "label": "Ley 20354",
+    "sec": ""
+   },
+   "date": "2009-06-12",
+   "day": 20090612,
+   "op": "splice",
+   "pos": 632,
+   "old": "ó",
+   "new": "�"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20354,
+    "label": "Ley 20354",
+    "sec": ""
+   },
+   "date": "2009-06-12",
+   "day": 20090612,
+   "op": "splice",
+   "pos": 703,
+   "old": "",
+   "new": "La elección deberá efectuarse en un día domingo. "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20515,
+    "label": "Ley 20515",
+    "sec": ""
+   },
+   "date": "2011-07-04",
+   "day": 20110704,
+   "op": "splice",
+   "pos": 526,
+   "old": "expedirá las órdenes convenientes para que se proceda, dentro del plazo de sesenta días, a nueva elecci�n en la forma prevista por la Constitución y la Ley de Elecciones. La elección deberá efectuarse en un día domingo. ",
+   "new": "convocará a una nueva elección presidencial que se celebrará noventa días después de la convocatoria si ese día correspondiere a un domingo. Si así no fuere, ella se realizará el domingo inmediatamente siguiente. "
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 28° D.O. | 24.10.1980 | LEY N° 20.050 Art. 1° | N° 15 D.O. 26.08.2005",
+  "LEY N° 18.825 Art. único | D.O. 17.08.1989",
+  "Ley 20515 | Art. ÚNICO Nº 4 | D.O. 04.07.2011"
+ ],
+ "footnotes_today": []
+}

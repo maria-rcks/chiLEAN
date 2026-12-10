@@ -1,0 +1,32 @@
+LeanCarta
+Copyright 2026 LeanCarta Contributors
+
+This product includes software and formal proofs licensed under the
+Apache License, Version 2.0. See the LICENSE file for the full license text.
+
+-------------------------------------------------------------------------------
+Official Legal Text Attribution (Public Domain)
+-------------------------------------------------------------------------------
+
+All verbatim texts of the Constitución Política de la República de Chile,
+historical versions (1980-08-11 through 2026-04-16), and constitutional reform
+metadata are sourced from the Biblioteca del Congreso Nacional de Chile (BCN)
+via LeyChile:
+
+  - Decreto Ley 3.464 (Constitución Política de 1980, idNorma=7129):
+    https://www.bcn.cl/leychile/navegar?idNorma=7129
+  - Decreto 100 (Texto refundido, coordinado y sistematizado, idNorma=242302):
+    https://www.bcn.cl/leychile/navegar?idNorma=242302
+
+Official statutory and constitutional texts of the República de Chile belong to
+the public domain. LeanCarta does not claim copyright over official Chilean
+legal texts and is not an official publication of the BCN or the State of Chile.
+
+-------------------------------------------------------------------------------
+Architectural Attribution
+-------------------------------------------------------------------------------
+
+LeanCarta's base-256 kernel text representation, byte-exact historical replay,
+DSL design (`cite`, `bill`, `test`, `#lint`, `#test`), and mutation-testing
+methodology are modeled after Leanvidhan (https://github.com/Kuberwastaken/leanvidhan),
+licensed under the Apache License, Version 2.0.

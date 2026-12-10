@@ -1,0 +1,61 @@
+{
+ "id": "48",
+ "title": "Artículo 48",
+ "chapter_key": "CapV",
+ "chapter_title": "Capítulo V — CONGRESO NACIONAL",
+ "sub_title": "Composición y generación de la Cámara de Diputados y del Senado",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "44",
+ "adopted": "Artículo 44.- Para ser elegido diputado se requiere ser cuidadano con derecho a sufragio, tener cumplidos veintiún años de edad, haber cursado la enseñanza media o equivalente, y tener residencia en la región a que pertenezca el distrito electoral correspondiente durante un plazo no inferior a tres años, contado hacia atrás desde el día de la elección.",
+ "today": "Artículo 48.- Para ser elegido diputado se requiere ser ciudadano con derecho a sufragio, tener cumplidos veintiún años de edad, haber cursado la enseñanza media o equivalente, y tener residencia en la región a que pertenezca el distrito electoral correspondiente durante un plazo no inferior a dos años, contado hacia atrás desde el día de la elección.",
+ "edit_count": 3,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 58,
+   "old": "ui",
+   "new": "iu"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 300,
+   "old": "tre",
+   "new": "do"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 11,
+   "old": "4",
+   "new": "8"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 44° D.O. | 24.10.1980 | LEY N° 18.825 Art. | único Nº24 | D.O. 17.08.1989"
+ ],
+ "footnotes_today": []
+}

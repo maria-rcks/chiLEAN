@@ -1,0 +1,105 @@
+{
+ "id": "24",
+ "title": "Artículo 24",
+ "chapter_key": "CapIV",
+ "chapter_title": "Capítulo IV — GOBIERNO",
+ "sub_title": "Presidente de la República",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "24",
+ "adopted": "Artículo 24.- El gobierno y la administración del Estado corresponden al Presidente de la República, quien es el Jefe del Estado.\nSu autoridad se extiende a todo cuanto tiene por objeto la conservación del orden público en el interior y la seguridad externa de la República, de acuerdo con la Constitución y las leyes.\nEl Presidente de la República, a lo menos una vez al año, dará cuenta al país del estado administrativo y político de la Nación.",
+ "today": "Artículo 24.- El gobierno y la administración del Estado corresponden al Presidente de la República, quien es el Jefe del Estado.\nSu autoridad se extiende a todo cuanto tiene por objeto la conservación del orden público en el interior y la seguridad externa de la República, de acuerdo con la Constitución y las leyes.\nEl 1 de junio de cada año, el Presidente de la República dará cuenta al país del estado administrativo y político de la Nación ante el Congreso Pleno.",
+ "edit_count": 6,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 329,
+   "old": "",
+   "new": "21 de mayo de cada año, el "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 384,
+   "old": ", a lo menos una vez al año,",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 458,
+   "old": "",
+   "new": " ante el Congreso Pleno"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 403,
+   "old": "í",
+   "new": "�"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21011,
+    "label": "Ley 21011",
+    "sec": ""
+   },
+   "date": "2017-05-04",
+   "day": 20170504,
+   "op": "splice",
+   "pos": 329,
+   "old": "21 de may",
+   "new": "1 de juni"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21011,
+    "label": "Ley 21011",
+    "sec": ""
+   },
+   "date": "2017-05-04",
+   "day": 20170504,
+   "op": "splice",
+   "pos": 403,
+   "old": "�",
+   "new": "í"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 24° | D.O. 24.10.1980",
+  "Ley 21011 | Art. ÚNICO | D.O. 04.05.2017",
+  "LEY N° 20.050 Art. 1° | N° 12 D.O. 26.08.2005"
+ ],
+ "footnotes_today": []
+}

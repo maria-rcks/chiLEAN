@@ -1,0 +1,47 @@
+{
+ "id": "91",
+ "title": "Artículo 91",
+ "chapter_key": "CapVII",
+ "chapter_title": "Capítulo VII — MINISTERIO PÚBLICO",
+ "sub_title": "",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "80",
+ "adopted": "Artículo 80.- la Corte Suprema, de oficio o a petición de parte, en las materias de que conozca, o que le fueren sometidas en recurso interpuesto en cualquier gestión que se siga ante otro tribunal, podrá declarar inaplicable para esos casos particulares todo precepto legal contrario a la Constitución. Este recurso podrá deducirse en cualquier estado de la gestión, pudiendo ordenar la Corte la suspensión del procedimiento.",
+ "today": "Artículo 91.- El Fiscal Nacional tendrá la superintendencia directiva, correccional y económica del Ministerio Público, en conformidad a la ley orgánica constitucional respectiva.",
+ "edit_count": 2,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19519,
+    "label": "Ley 19519",
+    "sec": ""
+   },
+   "date": "1997-09-16",
+   "day": 19970916,
+   "op": "splice",
+   "pos": 12,
+   "old": ".- la Corte Suprema, de oficio o a petición de parte, en las materias de que conozca, o que le fueren sometidas en recurso interpuesto en cualquier gestión que se siga ante otro tribunal, podrá declarar inaplicable para esos casos particulares todo precepto legal contrario a la Constitución. Este recurso podrá deducirse en cualquier estado de la gestión, pudiendo ordenar la Corte la suspensión del procedimiento",
+   "new": " I.- El Fiscal Nacional tendrá la superintendencia directiva, correccional y económica del Ministerio Público, en conformidad a la ley orgánica constitucional respectiva"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 10,
+   "old": "80 I",
+   "new": "91"
+  }
+ ],
+ "notes_today": [
+  "CPR 80º I D.O. | 24.10.1980 | LEY N° 19.519 | Art. único N°7 | D.O. 16.09.1997"
+ ],
+ "footnotes_today": []
+}

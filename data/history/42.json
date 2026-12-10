@@ -1,0 +1,46 @@
+{
+ "id": "42",
+ "title": "Artículo 42",
+ "chapter_key": "CapIV",
+ "chapter_title": "Capítulo IV — GOBIERNO",
+ "sub_title": "Estados de excepción constitucional",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "41",
+ "adopted": null,
+ "today": "Artículo 42.- El estado de emergencia, en caso de grave alteración del orden público o de grave daño para la seguridad de la Nación, lo declarará el Presidente de la República, determinando las zonas afectadas por dichas circunstancias. El estado de emergencia no podrá extenderse por más de quince días, sin perjuicio de que el Presidente de la República pueda prorrogarlo por igual período. Sin embargo, para sucesivas prórrogas, el Presidente requerirá siempre del acuerdo del Congreso Nacional. El referido acuerdo se tramitará en la forma establecida en el inciso segundo del artículo 40.\nDeclarado el estado de emergencia, las zonas respectivas quedarán bajo la dependencia inmediata del Jefe de la Defensa Nacional que designe el Presidente de la República. Este asumirá la dirección y supervigilancia de su jurisdicción con las atribuciones y deberes que la ley señale.\nEl Presidente de la República estará obligado a informar al Congreso Nacional de las medidas adoptadas en virtud del estado de emergencia.\nSin perjuicio de lo anterior, a contar de la sexta prórroga sucesiva, el Presidente de la República podrá prorrogarlo por períodos de treinta días, para lo cual requerirá siempre del acuerdo del Congreso Nacional, en los términos del inciso primero.\nUna vez decretada la prórroga en la forma prevista en el inciso precedente, la información a que alude el inciso tercero será evacuada cada quince días, mediante un informe escrito dirigido a ambas Cámaras.\nCon todo, una vez autorizada la prórroga en los términos del inciso cuarto, el Congreso Nacional podrá, por la mayoría absoluta de los senadores y diputados en ejercicio, revocar el acuerdo.\nEn el caso del inciso anterior, la solicitud de revocación deberá ser pedida por la cuarta parte de los diputados o senadores en ejercicio.",
+ "edit_count": 2,
+ "edits": [
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "create",
+   "new": "Artículo 42.- El estado de emergencia, en caso de grave alteración del orden público o de grave daño para la seguridad de la Nación, lo declarará el Presidente de la República, determinando las zonas afectadas por dichas circunstancias. El estado de emergencia no podrá extenderse por más de quince días, sin perjuicio de que el Presidente de la República pueda prorrogarlo por igual período. Sin embargo, para sucesivas prórrogas, el Presidente requerirá siempre del acuerdo del Congreso Nacional. El referido acuerdo se tramitará en la forma establecida en el inciso segundo del artículo 40.\nDeclarado el estado de emergencia, las zonas respectivas quedarán bajo la dependencia inmediata del Jefe de la Defensa Nacional que designe el Presidente de la República. Este asumirá la dirección y supervigilancia de su jurisdicción con las atribuciones y deberes que la ley señale.\nEl Presidente de la República estará obligado a informar al Congreso Nacional de las medidas adoptadas en virtud del estado de emergencia.\n"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21654,
+    "label": "Ley 21654",
+    "sec": ""
+   },
+   "date": "2024-01-19",
+   "day": 20240119,
+   "op": "splice",
+   "pos": 1041,
+   "old": "",
+   "new": "Sin perjuicio de lo anterior, a contar de la sexta prórroga sucesiva, el Presidente de la República podrá prorrogarlo por períodos de treinta días, para lo cual requerirá siempre del acuerdo del Congreso Nacional, en los términos del inciso primero.\nUna vez decretada la prórroga en la forma prevista en el inciso precedente, la información a que alude el inciso tercero será evacuada cada quince días, mediante un informe escrito dirigido a ambas Cámaras.\nCon todo, una vez autorizada la prórroga en los términos del inciso cuarto, el Congreso Nacional podrá, por la mayoría absoluta de los senadores y diputados en ejercicio, revocar el acuerdo.\nEn el caso del inciso anterior, la solicitud de revocación deberá ser pedida por la cuarta parte de los diputados o senadores en ejercicio."
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 41° A | D.O. 24.10.1980 | LEY N° 20.050 Art. 1° | N° 20 D.O. 26.08.2005",
+  "LEY 21654 | Art. único | D.O. 19.01.2024"
+ ],
+ "footnotes_today": []
+}

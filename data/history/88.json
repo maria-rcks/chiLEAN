@@ -1,0 +1,46 @@
+{
+ "id": "88",
+ "title": "Artículo 88",
+ "chapter_key": "CapVII",
+ "chapter_title": "Capítulo VII — MINISTERIO PÚBLICO",
+ "sub_title": "",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "80",
+ "adopted": null,
+ "today": "Artículo 88.- Existirán fiscales adjuntos que serán designados por el Fiscal Nacional, a propuesta en terna del fiscal regional respectivo o del Fiscal Jefe de la Fiscalía Supraterritorial, según corresponda, la que deberá formarse previo concurso público, en conformidad a la ley orgánica constitucional. Deberán tener el título de abogado y poseer las demás calidades necesarias para ser ciudadano con derecho a sufragio.",
+ "edit_count": 2,
+ "edits": [
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "create",
+   "new": "Artículo 88.- Existirán fiscales adjuntos que serán designados por el Fiscal Nacional, a propuesta en terna del fiscal regional respectivo, la que deberá formarse previo concurso público, en conformidad a la ley orgánica constitucional. Deberán tener el título de abogado y poseer las demás calidades necesarias para ser ciudadano con derecho a sufragio."
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21644,
+    "label": "Ley 21644",
+    "sec": ""
+   },
+   "date": "2026-04-01",
+   "day": 20260401,
+   "op": "splice",
+   "pos": 141,
+   "old": "",
+   "new": " o del Fiscal Jefe de la Fiscalía Supraterritorial, según corresponda"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 80º F | D.O. 24.10.1980 | LEY N° 19.519 Art. único | Nº7 D.O. 16.09.1997",
+  "Ley 21644 | Art. único N° 4 | D.O. 02.02.2024"
+ ],
+ "footnotes_today": []
+}

@@ -1,0 +1,90 @@
+{
+ "id": "114",
+ "title": "Artículo 114",
+ "chapter_key": "CapXIV",
+ "chapter_title": "Capítulo XIV — GOBIERNO Y ADMINISTRACIÓN INTERIOR DEL ESTADO",
+ "sub_title": "Gobierno y Administración Regional",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "103",
+ "adopted": "Artículo 103.- La ley contemplara, con las excepciones que procedan, la desconcentración regional de los ministerios y de los servicios públicos y los procedimientos que permitan asegurar su debida coordinación y faciliten el ejercicio de las facultades de las autoridades regionales.",
+ "today": "Artículo 114. La ley orgánica constitucional respectiva determinará la forma y el modo en que el Presidente de la República transferirá a uno o más gobiernos regionales, en carácter temporal o definitivo, una o más competencias de los ministerios y servicios públicos creados para el cumplimiento de la función administrativa, en materias de ordenamiento territorial, fomento de las actividades productivas y desarrollo social y cultural.",
+ "edit_count": 5,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 23,
+   "old": "contemplara",
+   "new": "deberá determinar las formas en que se descentralizará la administración del Estado, así como la transferencia de competencias a los gobiernos regionales.\nSin perjuicio de lo anterior, también establecerá"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 346,
+   "old": " y los procedimientos que permitan asegurar su debida coordinación y faciliten",
+   "new": ".\nAsimismo, regulará los procedimientos que aseguren la debida coordinación entre los órganos de la administración del Estado para facilitar"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 11,
+   "old": "03.-",
+   "new": "14."
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20390,
+    "label": "Ley 20390",
+    "sec": ""
+   },
+   "date": "2009-10-28",
+   "day": 20091028,
+   "op": "splice",
+   "pos": 22,
+   "old": "deberá determinar las formas en que se descentralizará la administración del Estado, así como la transferencia de competencias a los gobiernos regionales.\nSin perjuicio de lo anterior, también establecerá, con las excepciones que procedan, la desconcentración regional de los ministerios y de los servicios públicos.\nAsimismo, regulará los procedimientos que aseguren la debida coordinación entre los órganos de la administración del Estado para facilitar el ejercicio de las facultades de las autoridades regionales",
+   "new": "orgánica constitucional respectiva determinará la forma y el modo en que el Presidente de la República podrá transferir a uno o más gobiernos regionales, en carácter temporal o definitivo, una o más competencias de los ministerios y servicios públicos creados para el cumplimiento de la función administrativa, en materias de ordenamiento territorial, fomento de las actividades productivas y desarrollo social y cultural"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20990,
+    "label": "Ley 20990",
+    "sec": ""
+   },
+   "date": "2017-01-05",
+   "day": 20170105,
+   "op": "splice",
+   "pos": 128,
+   "old": "podrá transferir",
+   "new": "transferirá"
+  }
+ ],
+ "notes_today": [
+  "Ley 20390 | Art. UNICO Nº 6 | D.O. 28.10.2009",
+  "Ley 20990 | Art. ÚNICO N° 8 | D.O. 05.01.2017"
+ ],
+ "footnotes_today": []
+}

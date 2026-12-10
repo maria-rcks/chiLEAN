@@ -1,0 +1,59 @@
+{
+ "id": "T18",
+ "title": "Disposición Transitoria 18ª",
+ "chapter_key": "Transitorias",
+ "chapter_title": "Disposiciones Transitorias",
+ "sub_title": "",
+ "is_trans": true,
+ "in_242302": true,
+ "pre2005_key": "T47",
+ "adopted": null,
+ "today": "DECIMOCTAVA.- Las modificaciones dispuestas en el artículo 57, Nº 2, comenzarán a regir después de la próxima elección general de parlamentarios.",
+ "edit_count": 3,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "create",
+   "new": "Cuadragesimaséptima. Las modificaciones dispuestas en el artículo 54, Nº 2, comenzarán a regir después de la próxima elección general de parlamentarios."
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 0,
+   "old": "Cuadragesimaséptima.",
+   "new": "DECIMOCTAVA.-"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 61,
+   "old": "4",
+   "new": "7"
+  }
+ ],
+ "notes_today": [
+  "CPR CUADRAGESIMO SEPTIMA | DISPOSICION TRANSITORIA. | LEY N° 20.050 Art. 1° N° | 54 D.O. 26.08.2005"
+ ],
+ "footnotes_today": []
+}

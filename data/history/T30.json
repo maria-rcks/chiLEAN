@@ -1,0 +1,46 @@
+{
+ "id": "T30",
+ "title": "Disposición Transitoria 30ª",
+ "chapter_key": "Transitorias",
+ "chapter_title": "Disposiciones Transitorias",
+ "sub_title": "",
+ "is_trans": true,
+ "in_242302": true,
+ "pre2005_key": null,
+ "adopted": null,
+ "today": "TRIGÉSIMA. De la declaración de candidaturas para la Convención en equilibrio de género.\nEn el caso de las declaraciones de candidaturas para la elección de Convencionales Constituyentes, la lista de un partido político, pactos electorales de partidos políticos o listas celebradas entre candidaturas independientes, deberán señalar el orden de precedencia que tendrán los candidatos en la cédula para cada distrito electoral, comenzando por una mujer y alternándose, sucesivamente, éstas con hombres.\nEn cada distrito electoral, las listas integradas por un número par de candidaturas deberán tener el mismo número de mujeres y de hombres. Si el total de postulantes fuere impar, un sexo no podrá superar al otro en más de uno. No será aplicable lo dispuesto en el inciso quinto del artículo 4 de la ley Nº 18.700, sobre Votaciones Populares y Escrutinios, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto con fuerza de ley Nº 2, de 2017, del Ministerio Secretaría General de la Presidencia.\nEn los distritos que elijan tres a cuatro escaños, las listas podrán declarar hasta seis candidaturas a Convencionales Constituyentes, siguiendo los incisos anteriores, y no se aplicará al respecto lo dispuesto en el inciso primero del artículo 5 de la referida ley, el cual regirá para el resto de los distritos que elijan cinco o más escaños.\nLa infracción de cualquiera de los requisitos establecidos en los incisos anteriores producirá el rechazo de todas las candidaturas declaradas en el distrito por el respectivo partido político, el pacto electoral de partidos políticos o la correspondiente lista de candidaturas independientes.",
+ "edit_count": 2,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21216,
+    "label": "Ley 21216",
+    "sec": ""
+   },
+   "date": "2020-03-24",
+   "day": 20200324,
+   "op": "create",
+   "new": "TRIGÉSIMA. De la declaración de candidaturas para la Convención en equilibrio de género.\nEn el caso de las declaraciones de candidaturas para la elección de Convencionales Constituyentes, la lista de un partido político, pactos electorales de partidos políticos o listas celebradas entre candidaturas independientes, deberán señalar el orden de precedencia que tendrán los candidatos en la cédula para cada distrito electoral, comenzando por una mujer y alternándose, sucesivamente, éstas con hombres.\nEn cada distrito electoral, las listas integradas por un número par de candidaturas deberán tener el mismo número de mujeres y de hombres. Si el total de postulantes fuere impar, un sexo no podrá superar al otro en más de uno. No será aplicable lo dispuesto en el inciso quinto del artículo 4 de la ley Nº 18.700, sobre Votaciones Populares y Escrutinios, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto con fuerza de ley Nº 2, de 2017, del Ministerio Secretaría General de la Presidencia.\nEn los distritos que elijan tres a cuatro escaños, las listas podrán declarar hasta seis candidaturas a Convencionales Constituyentes, siguiendo los incisos anteriores, y no se aplicará al respecto lo dispuesto en el inciso primero del artículo 5 de la referida ley, el cual regirá para el resto de los distritos que elijan cinco o más escaños.\nLa infracción de cualquiera de los requisitos establecidos en los incisos anteriores producirá el rechazo de todas las candidaturas declaradas en el distrito por el respectivo partido político o por el pacto electoral de candidaturas independientes."
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21296,
+    "label": "Ley 21296",
+    "sec": ""
+   },
+   "date": "2020-12-10",
+   "day": 20201210,
+   "op": "splice",
+   "pos": 1589,
+   "old": " o por el pacto electoral de ",
+   "new": ", el pacto electoral de partidos políticos o la correspondiente lista de "
+  }
+ ],
+ "notes_today": [
+  "Ley 21216 | Art. ÚNICO | D.O. 24.03.2020",
+  "Ley 21296 | Art. 2 | D.O. 10.12.2020"
+ ],
+ "footnotes_today": []
+}

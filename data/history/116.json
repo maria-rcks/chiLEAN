@@ -1,0 +1,149 @@
+{
+ "id": "116",
+ "title": "Artículo 116",
+ "chapter_key": "CapXIV",
+ "chapter_title": "Capítulo XIV — GOBIERNO Y ADMINISTRACIÓN INTERIOR DEL ESTADO",
+ "sub_title": "Gobierno y Administración Provincial",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "105",
+ "adopted": "Artículo 105.- El gobierno y la administración superior de cada provincia residen en un gobernador, quien estara subordinado al intendente respectivo, y sera de la exclusiva confianza del Presidente de la República. Corresponde al gobernador ejercer, de acuerdo a las instrucciones del intendente, la supervigilancia de los servicios públicos existentes en la provincia. La ley determinará las atribuciones que podrá delegarle el intendente y las demás que le corresponden.",
+ "today": "Artículo 116.- En cada provincia existirá una delegación presidencial provincial, que será un órgano territorialmente desconcentrado del delegado presidencial regional, y estará a cargo de un delegado presidencial provincial, quien será nombrado y removido libremente por el Presidente de la República. En la provincia asiento de la capital regional, el delegado presidencial regional ejercerá las funciones y atribuciones del delegado presidencial provincial.\nCorresponde al delegado presidencial provincial ejercer, de acuerdo a las instrucciones del delegado presidencial regional, la supervigilancia de los servicios públicos existentes en la provincia. La ley determinará las atribuciones que podrá delegarle el delegado presidencial regional y las demás que le corresponden.",
+ "edit_count": 9,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 17,
+   "old": "l gobierno y la administración superior de cada provincia residen en un gobernador, quien estara subordinado al intendente respectivo, y sera de la exclusiva confianza d",
+   "new": "n cada provincia existirá una gobernación que será un órgano territorialmente desconcentrado del intendente. estará a cargo de un gobernador, quien será nombrado y removido libremente por "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 504,
+   "old": "",
+   "new": "En cada provincia existirá un consejo económico y social provincial de carácter consultivo. La ley orgánica constitucional respectiva determinará su composición, forma de designación de sus integrantes, atribuciones y funcionamiento."
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 11,
+   "old": "05",
+   "new": "16"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20390,
+    "label": "Ley 20390",
+    "sec": ""
+   },
+   "date": "2009-10-28",
+   "day": 20091028,
+   "op": "splice",
+   "pos": 504,
+   "old": "En cada provincia existirá un consejo económico y social provincial de carácter consultivo. La ley orgánica constitucional respectiva determinará su composición, forma de designación de sus integrantes, atribuciones y funcionamiento.",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20990,
+    "label": "Ley 20990",
+    "sec": ""
+   },
+   "date": "2017-01-05",
+   "day": 20170105,
+   "op": "splice",
+   "pos": 48,
+   "old": "gobernación",
+   "new": "delegación presidencial provincial,"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20990,
+    "label": "Ley 20990",
+    "sec": ""
+   },
+   "date": "2017-01-05",
+   "day": 20170105,
+   "op": "splice",
+   "pos": 142,
+   "old": "intendente. estará a cargo de un gobernador",
+   "new": "delegado presidencial regional, y estará a cargo de un delegado presidencial provincial"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20990,
+    "label": "Ley 20990",
+    "sec": ""
+   },
+   "date": "2017-01-05",
+   "day": 20170105,
+   "op": "splice",
+   "pos": 311,
+   "old": "Corresponde al gobernador",
+   "new": "En la provincia asiento de la capital regional, el delegado presidencial regional ejercerá las funciones y atribuciones del delegado presidencial provincial.\nCorresponde al delegado presidencial provincial"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20990,
+    "label": "Ley 20990",
+    "sec": ""
+   },
+   "date": "2017-01-05",
+   "day": 20170105,
+   "op": "splice",
+   "pos": 562,
+   "old": "intendente",
+   "new": "delegado presidencial regional"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20990,
+    "label": "Ley 20990",
+    "sec": ""
+   },
+   "date": "2017-01-05",
+   "day": 20170105,
+   "op": "splice",
+   "pos": 729,
+   "old": "intendente",
+   "new": "delegado presidencial regional"
+  }
+ ],
+ "notes_today": [
+  "Ley 20990 | Art. ÚNICO N° 10 a) | D.O. 05.01.2017",
+  "Ley 20990 | Art. ÚNICO N° 10 b), i) | D.O. 05.01.2017",
+  "Ley 20990 | Art. ÚNICO N° 10 b), ii) | D.O. 05.01.2017"
+ ],
+ "footnotes_today": [
+  "NOTA El N° 8 del Art. Único de la Ley 20390, publicada el 28.10.2009, derogó el inciso tercero del presente artículo."
+ ]
+}

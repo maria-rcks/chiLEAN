@@ -1,0 +1,63 @@
+{
+ "id": "117",
+ "title": "Artículo 117",
+ "chapter_key": "CapXIV",
+ "chapter_title": "Capítulo XIV — GOBIERNO Y ADMINISTRACIÓN INTERIOR DEL ESTADO",
+ "sub_title": "Gobierno y Administración Provincial",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "106",
+ "adopted": "Artículo 106.- Los gobernadores, en los casos y forma que determine la ley, podrán designar delegados para el ejercicio de sus facultades en una o más localidades.",
+ "today": "Artículo 117.- Los delegados presidenciales provinciales, en los casos y forma que determine la ley, podrán designar encargados para el ejercicio de sus facultades en una o más localidades.",
+ "edit_count": 3,
+ "edits": [
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 11,
+   "old": "06",
+   "new": "17"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20990,
+    "label": "Ley 20990",
+    "sec": ""
+   },
+   "date": "2017-01-05",
+   "day": 20170105,
+   "op": "splice",
+   "pos": 20,
+   "old": "gobernador",
+   "new": "delegados presidenciales provincial"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20990,
+    "label": "Ley 20990",
+    "sec": ""
+   },
+   "date": "2017-01-05",
+   "day": 20170105,
+   "op": "splice",
+   "pos": 119,
+   "old": "dele",
+   "new": "encar"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 106° D.O. | 24.10.1980",
+  "Ley 20990 | Art. ÚNICO N° 11 a) | D.O. 05.01.2017",
+  "Ley 20990 | Art. ÚNICO N° 11 b) | D.O. 05.01.2017"
+ ],
+ "footnotes_today": []
+}

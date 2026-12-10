@@ -1,0 +1,76 @@
+{
+ "id": "119",
+ "title": "Artículo 119",
+ "chapter_key": "CapXIV",
+ "chapter_title": "Capítulo XIV — GOBIERNO Y ADMINISTRACIÓN INTERIOR DEL ESTADO",
+ "sub_title": "Administración Comunal",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "108",
+ "adopted": "Artículo 108.- el alcalde será designado por el consejo regional de desarrollo respectivo a propuesta en terna del consejo comunal. El intendente tendra la facultad de vetar dicha terna por una sola vez.\nSin embargo, correspondera al Presidente de la República la designación del alcalde en aquellas comunas que la ley determine, atendida su población o ubicación geográfica.\nLos alcaldes, en los casos y forma que determine la ley, podran designar delegados para el ejercicio de sus facultades en una o más localidades.",
+ "today": "Artículo 119.- En cada municipalidad habrá un concejo integrado por concejales elegidos por sufragio universal en conformidad a la ley orgánica constitucional de municipalidades. Durarán cuatro años en sus cargos y podrán ser reelegidos sucesivamente en el cargo hasta por dos períodos. La misma ley determinará el número de concejales y la forma de elegir al alcalde.\nEl concejo será un órgano encargado de hacer efectiva la participación de la comunidad local, ejercerá funciones normativas, resolutivas y fiscalizadoras y otras atribuciones que se le encomienden, en la forma que determine la ley orgánica constitucional respectiva.\nLa ley orgánica de municipalidades determinará las normas sobre organización y funcionamiento del concejo y las materias en que la consulta del alcalde al concejo será obligatoria y aquellas en que necesariamente se requerirá el acuerdo de éste. En todo caso, será necesario dicho acuerdo para la aprobación del plan comunal de desarrollo, del presupuesto municipal y de los proyectos de inversión respectivos.",
+ "edit_count": 4,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 16,
+   "old": "el alcalde será designado por el consejo regional de desarrollo respectivo a propuesta en terna del consejo comunal. El intendente tendra la facultad de vetar dicha terna por una sola vez.\nSin embargo, correspondera al Presidente de la República la designación del alcalde en aquellas comunas que la ley determine, atendida su población o ubicación geográfica.\nLos alcaldes, en los casos y forma que determine la ley, podran designar delegados para el ejercicio de sus facultades en una o más localidade",
+   "new": "En cada municipalidad habrá un concejo integrado por concejales elegidos por sufragio universal en conformidad a la ley orgánica constitucional de municipalidades. Durarán cuatro años en sus cargos y podrán ser reelegidos. La misma ley determinará el número de concejales y la forma de elegir al alcalde.\nEl concejo será un órgano encargado de hacer efectiva la participación de la comunidad local, ejercerá funciones normativas, resolutivas y fiscalizadoras y otras atribuciones que se le encomienden, en la forma que determine la ley orgánica constitucional respectiva.\nLa ley orgánica de municipalidades determinará las normas sobre organización y funcionamiento del concejo y las materias en que la consulta del alcalde al consejo será obligatoria y aquellas en que necesariamente se requerirá el acuerdo de éste. En todo caso, será necesario dicho acuerdo para la aprobación del plan comunal de desarrollo, del presupuesto municipal y de los proyectos de inversión respectivo"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 11,
+   "old": "08",
+   "new": "19"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 761,
+   "old": "s",
+   "new": "c"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21238,
+    "label": "Ley 21238",
+    "sec": ""
+   },
+   "date": "2020-07-08",
+   "day": 20200708,
+   "op": "splice",
+   "pos": 242,
+   "old": "",
+   "new": " sucesivamente en el cargo hasta por dos períodos"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 108° D.O. | 24.10.1980 | LEY N° 19.097 Art. 10° | D.O. 12.11.1991",
+  "Ley 21238 | Art. ÚNICO N° 4 | D.O. 08.07.2020"
+ ],
+ "footnotes_today": []
+}

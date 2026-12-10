@@ -1,0 +1,78 @@
+{
+ "id": "129",
+ "title": "Artículo 129",
+ "chapter_key": "CapXV",
+ "chapter_title": "Capítulo XV — REFORMA DE LA CONSTITUCIÓN Y DEL PROCEDIMIENTO PARA ELABORAR UNA NUEVA CONSTITUCIÓN DE LA REPÚBLICA",
+ "sub_title": "REFORMA DE LA CONSTITUCIÓN",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "119",
+ "adopted": "Artículo 119.- La convocatoria a plebiscito deberá efectuarse dentro de los treinta días siguientes a aquel en que ambas Cámaras insistan en el proyecto aprobado por ellas, y se ordenará mediante decreto supremo que fijará la fecha de la votación plebiscitaria, la que no podrá tener lugar antes de treinta días ni después de sesenta, contado desde la publicación de dicho decreto. Transcurrido este plazo sin que el Presidente convoque a plebiscito, se promulgará el proyecto que hubiere aprobado el Congreso.\nEl decreto de convocatoria contendrá, según corresponda, el proyecto aprobado por el Congreso Pleno y vetado totalmente por el Presidente de la República, o las cuestiones del proyecto en las cuales el Congreso haya insistido. En este último caso, cada una de las cuestiones en desacuerdo deberá ser votada separadamente en el plebiscito.\nEl Tribunal Calificador comunicará al Presidente de la República el resultado del plebiscito, y especificará el texto del proyecto aprobado por la ciudadanía, el que deberá ser promulgado como reforma constitucional dentro de los cinco días siguientes a dicha comunicación.\nUna vez promulgado el proyecto y desde la fecha de su vigencia, sus disposiciones formarán parte de la Constitución y se tendrán por incorporadas a ésta.",
+ "today": "Artículo 129.- La convocatoria a plebiscito deberá efectuarse dentro de los treinta días siguientes a aquel en que ambas Cámaras insistan en el proyecto aprobado por ellas, y se ordenará mediante decreto supremo que fijará la fecha de la votación plebiscitaria, la que se celebrará ciento veinte días después de la publicación de dicho decreto si ese día correspondiere a un domingo. Si así no fuere, ella se realizará el domingo inmediatamente siguiente. Transcurrido este plazo sin que el Presidente convoque a plebiscito, se promulgará el proyecto que hubiere aprobado el Congreso.\nEl decreto de convocatoria contendrá, según corresponda, el proyecto aprobado por ambas Cámaras y vetado totalmente por el Presidente de la República, o las cuestiones del proyecto en las cuales el Congreso haya insistido. En este último caso, cada una de las cuestiones en desacuerdo deberá ser votada separadamente en el plebiscito.\nEl Tribunal Calificador comunicará al Presidente de la República el resultado del plebiscito, y especificará el texto del proyecto aprobado por la ciudadanía, el que deberá ser promulgado como reforma constitucional dentro de los cinco días siguientes a dicha comunicación.\nUna vez promulgado el proyecto y desde la fecha de su vigencia, sus disposiciones formarán parte de la Constitución y se tendrán por incorporadas a ésta.",
+ "edit_count": 4,
+ "edits": [
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 11,
+   "old": "1",
+   "new": "2"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 607,
+   "old": "el Congreso Pleno",
+   "new": "ambas Cámaras"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20515,
+    "label": "Ley 20515",
+    "sec": ""
+   },
+   "date": "2011-07-04",
+   "day": 20110704,
+   "op": "splice",
+   "pos": 276,
+   "old": "no podrá tener lugar antes de treinta días ni después de sesenta, contado desde ",
+   "new": "se celebrará ciento veinte días después de "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20515,
+    "label": "Ley 20515",
+    "sec": ""
+   },
+   "date": "2011-07-04",
+   "day": 20110704,
+   "op": "splice",
+   "pos": 354,
+   "old": "",
+   "new": " si ese día correspondiere a un domingo. Si así no fuere, ella se realizará el domingo inmediatamente siguiente"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 119º D.O. | 24.10.1980 | LEY N° 18.825 Art. único | Nº52 D.O. 17.08.1989",
+  "Ley 20515 | Art. ÚNICO Nº 7 | D.O. 04.07.2011",
+  "LEY Nº20.050 Art. 1º | Nº51 D.O. 26.08.2005",
+  "LEY N° 20.050 Art. 1° N° 52 | D.O. 26. 08.2005"
+ ],
+ "footnotes_today": []
+}

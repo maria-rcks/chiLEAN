@@ -1,0 +1,59 @@
+{
+ "id": "T10",
+ "title": "Disposición Transitoria 10ª",
+ "chapter_key": "Transitorias",
+ "chapter_title": "Disposiciones Transitorias",
+ "sub_title": "",
+ "is_trans": true,
+ "in_242302": true,
+ "pre2005_key": "T38",
+ "adopted": null,
+ "today": "DECIMA.- Las atribuciones otorgadas a las municipalidades en el artículo 121, relativas a la modificación de la estructura orgánica, de personal y de remuneraciones, serán aplicables cuando se regulen en la ley respectiva las modalidades, requisitos y limitaciones para el ejercicio de estas nuevas competencias.",
+ "edit_count": 3,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19526,
+    "label": "Ley 19526",
+    "sec": ""
+   },
+   "date": "1997-11-17",
+   "day": 19971117,
+   "op": "create",
+   "new": "Trigesimaoctava.- Las atribuciones otorgadas a las municipalidades en el artículo 110, relativas a la modificación de la estructura orgánica, de personal y de remuneraciones, serán aplicables cuando se regulen en la ley respectiva las modalidades, requisitos y limitaciones para el ejercicio de estas nuevas competencias."
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 0,
+   "old": "Trigesimaoctava",
+   "new": "DECIMA"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 75,
+   "old": "10",
+   "new": "21"
+  }
+ ],
+ "notes_today": [
+  "CPR TRIGESIMO OCTAVA | DISPOSICION TRANSITORIA. | LEY N° 19.526 Art. único | Nº5 D.O. 17.11.1997"
+ ],
+ "footnotes_today": []
+}

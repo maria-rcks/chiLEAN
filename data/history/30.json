@@ -1,0 +1,64 @@
+{
+ "id": "30",
+ "title": "Artículo 30",
+ "chapter_key": "CapIV",
+ "chapter_title": "Capítulo IV — GOBIERNO",
+ "sub_title": "Presidente de la República",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "30",
+ "adopted": "Artículo 30.- El Presidente cesará en su cargo el mismo día en que se complete su período y le sucederá el recientemente elegido.\n",
+ "today": "Artículo 30.- El Presidente cesará en su cargo el mismo día en que se complete su período y le sucederá el recientemente elegido.\nEl que haya desempeñado este cargo por el período completo, asumirá, inmediatamente y de pleno derecho, la dignidad oficial de Ex Presidente de la República.\nEn virtud de esta calidad, le serán aplicables las disposiciones de los incisos segundo, tercero y cuarto del artículo 61 y el artículo 62.\nNo la alcanzará el ciudadano que llegue a ocupar el cargo de Presidente de la República por vacancia del mismo ni quien haya sido declarado culpable en juicio político seguido en su contra.\nEl Ex Presidente de la República que asuma alguna función remunerada con fondos públicos, dejará, en tanto la desempeñe, de percibir la dieta, manteniendo, en todo caso, el fuero. Se exceptúan los empleos docentes y las funciones o comisiones de igual carácter de la enseñanza superior, media y especial.",
+ "edit_count": 3,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19672,
+    "label": "Ley 19672",
+    "sec": ""
+   },
+   "date": "2000-04-28",
+   "day": 20000428,
+   "op": "splice",
+   "pos": 135,
+   "old": "",
+   "new": "El que haya desempeñado este cargo por el período completo, asumirá, inmediatamente y de pleno derecho, la dignidad oficial de Ex Presidente de la República.\nEn virtud de esta calidad, le serán aplicables las disposiciones de los incisos segundo, tercero y cuarto del artículo 58 y el artículo 59.\nQuien actualmente o en el futuro se desempeñe como senador vitalicio, podrá renunciar a dicho cargo, en cuyo caso mantendrá la dignidad de Ex Presidente de la República.\nNo la alcanzará el ciudadano que llegue a ocupar el cargo de Presidente de la República por vacancia del mismo ni quien haya sido declarado culpable en juicio político seguido en su contra.\nEl Ex Presidente de la República que asuma alguna función remunerada con fondos públicos, dejará, en tanto la desempeñe, de percibir la dieta, manteniendo, en todo caso, el fuero. Se exceptúan los empleos docentes y las funciones o comisiones de igual carácter de la enseñanza superior, media y especial."
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 440,
+   "old": "Quien actualmente o en el futuro se desempeñe como senador vitalicio, podrá renunciar a dicho cargo, en cuyo caso mantendrá la dignidad de Ex Presidente de la República.",
+   "new": "INCISO SUPRIMIDO"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 418,
+   "old": "58 y el artículo 59.\nINCISO SUPRIMIDO",
+   "new": "61 y el artículo 62."
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 30° D.O. | 24.10.1980",
+  "LEY N° 19.672 Art. único | D.O. 28.04.2000",
+  "LEY N° 20.050 Art. 1 | N° 17 D.O. 26.08.2005 | LEY N° 19.672 Art. único | D.O. 28.04.2000",
+  "LEY Nº 19.672 Art. | único D.O. 28.04.2000"
+ ],
+ "footnotes_today": []
+}

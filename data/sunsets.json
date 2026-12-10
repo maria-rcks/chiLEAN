@@ -1,0 +1,666 @@
+{
+  "active_count": 56,
+  "pre2005_derogated_count": 29,
+  "status_counts": {
+    "lingering": 3,
+    "expired": 42,
+    "active": 9,
+    "contradicted": 2
+  },
+  "expired_or_contradicted_words": 15582,
+  "sunsets": [
+    {
+      "id": "T1",
+      "title": "Disposición Transitoria 1ª",
+      "added": "1980-08-11",
+      "words": 33,
+      "status": "lingering",
+      "note": "1980 — sigue vigente tras 46 años sin ley definitiva de ciertos regímenes de propiedad/indemnización"
+    },
+    {
+      "id": "T2",
+      "title": "Disposición Transitoria 2ª",
+      "added": "1980-08-11",
+      "words": 201,
+      "status": "expired",
+      "note": "1980 — 'Mientras se dicta el nuevo Código de Minería': el Código de Minería se dictó en 1983 (Ley 18.248), hace 43 años"
+    },
+    {
+      "id": "T3",
+      "title": "Disposición Transitoria 3ª",
+      "added": "1980-08-11",
+      "words": 44,
+      "status": "active",
+      "note": "1980 — reserva constitucional sobre la Gran Minería del Cobre nacionalizada en 1971"
+    },
+    {
+      "id": "T4",
+      "title": "Disposición Transitoria 4ª",
+      "added": "1980-08-11",
+      "words": 51,
+      "status": "active",
+      "note": "1980 — cláusula de continuidad de leyes anteriores clasificadas como LOC/LQC"
+    },
+    {
+      "id": "T5",
+      "title": "Disposición Transitoria 5ª",
+      "added": "1980-08-11",
+      "words": 44,
+      "status": "active",
+      "note": "1980 — vigencia de preceptos anteriores sobre materias de dominio legal"
+    },
+    {
+      "id": "T6",
+      "title": "Disposición Transitoria 6ª",
+      "added": "1980-08-11",
+      "words": 37,
+      "status": "active",
+      "note": "1980 — tributos de afectación regional/comunal anteriores a 1980"
+    },
+    {
+      "id": "T7",
+      "title": "Disposición Transitoria 7ª",
+      "added": "1991-04-01",
+      "words": 38,
+      "status": "expired",
+      "note": "1991 (Ley 19.055) — indultos particulares por hechos anteriores al 11 de marzo de 1990"
+    },
+    {
+      "id": "T8",
+      "title": "Disposición Transitoria 8ª",
+      "added": "1997-09-16",
+      "words": 98,
+      "status": "expired",
+      "note": "1997 (Ley 19.519) — entrada en vigencia del Ministerio Público (operativo desde 2000–2005)"
+    },
+    {
+      "id": "T9",
+      "title": "Disposición Transitoria 9ª",
+      "added": "1997-09-16",
+      "words": 54,
+      "status": "expired",
+      "note": "1997 (Ley 19.519) — quina/ternas iniciales de Fiscal Nacional y Fiscales Regionales"
+    },
+    {
+      "id": "T10",
+      "title": "Disposición Transitoria 10ª",
+      "added": "1997-11-17",
+      "words": 45,
+      "status": "expired",
+      "note": "1997 (Ley 19.526) — entrada en vigencia de atribuciones municipales de 1997"
+    },
+    {
+      "id": "T11",
+      "title": "Disposición Transitoria 11ª",
+      "added": "1997-12-22",
+      "words": 47,
+      "status": "expired",
+      "note": "1997 (Ley 19.541) — inhabilidad de 1 año (1997–1998) para Corte Suprema; aún menciona el cargo abolido de intendente"
+    },
+    {
+      "id": "T12",
+      "title": "Disposición Transitoria 12ª",
+      "added": "2005-08-26",
+      "words": 22,
+      "status": "contradicted",
+      "note": "2005 (Ley 20.050) — mandato de 6 años del 'Presidente en ejercicio' (Ricardo Lagos, 2000–2006); sin fecha, contradice literalmente los 4 años del Art. 25"
+    },
+    {
+      "id": "T13",
+      "title": "Disposición Transitoria 13ª",
+      "added": "2005-08-26",
+      "words": 82,
+      "status": "expired",
+      "note": "2005 (Ley 20.050) — transición del Senado sin senadores designados/vitalicios (marzo 2006)"
+    },
+    {
+      "id": "T14",
+      "title": "Disposición Transitoria 14ª",
+      "added": "2005-08-26",
+      "words": 344,
+      "status": "expired",
+      "note": "2005 (Ley 20.050) — integración inicial del Tribunal Constitucional reformado (2006)"
+    },
+    {
+      "id": "T15",
+      "title": "Disposición Transitoria 15ª",
+      "added": "2005-08-26",
+      "words": 148,
+      "status": "active",
+      "note": "2005 (Ley 20.050) — tratados internacionales aprobados antes de 2005"
+    },
+    {
+      "id": "T16",
+      "title": "Disposición Transitoria 16ª",
+      "added": "2005-08-26",
+      "words": 31,
+      "status": "expired",
+      "note": "2005 (Ley 20.050) — entrada en vigencia en 6 meses del Capítulo VIII (febrero 2006)"
+    },
+    {
+      "id": "T17",
+      "title": "Disposición Transitoria 17ª",
+      "added": "2005-08-26",
+      "words": 34,
+      "status": "expired",
+      "note": "2005 (Ley 20.050) — Carabineros/PDI en Defensa 'hasta que se dicte la ley' de Seguridad Pública (Ley 20.502 de 2011 y Ley 21.730 de 2025)"
+    },
+    {
+      "id": "T18",
+      "title": "Disposición Transitoria 18ª",
+      "added": "2005-08-26",
+      "words": 21,
+      "status": "expired",
+      "note": "2005 (Ley 20.050) — vigencia de inhabilidades del Art. 57 N° 2 tras elecciones de 2005"
+    },
+    {
+      "id": "T19",
+      "title": "Disposición Transitoria 19ª",
+      "added": "2005-08-26",
+      "words": 49,
+      "status": "expired",
+      "note": "2005 (Ley 20.050) — aplicación del antiguo Art. 16 N° 2 para causas previas a la reforma procesal penal"
+    },
+    {
+      "id": "T20",
+      "title": "Disposición Transitoria 20ª",
+      "added": "2005-08-26",
+      "words": 43,
+      "status": "lingering",
+      "note": "2005 (Ley 20.050) — tribunales especiales para colegios profesionales aún no creados"
+    },
+    {
+      "id": "T21",
+      "title": "Disposición Transitoria 21ª",
+      "added": "2007-02-16",
+      "words": 59,
+      "status": "expired",
+      "note": "2007 (Ley 20.162) — vigencia de obligatoriedad de educación media"
+    },
+    {
+      "id": "T22",
+      "title": "Disposición Transitoria 22ª",
+      "added": "2007-07-30",
+      "words": 47,
+      "status": "lingering",
+      "note": "2007 (Ley 20.193) — estatutos especiales de Isla de Pascua y Juan Fernández (Art. 126 bis) aún pendientes"
+    },
+    {
+      "id": "T23",
+      "title": "Disposición Transitoria 23ª",
+      "added": "2009-04-04",
+      "words": 54,
+      "status": "contradicted",
+      "note": "2009 (Ley 20.337) — entrada en vigencia de la 'voluntariedad del voto', derogada por Ley 21.524 (2023) que restauró el voto obligatorio"
+    },
+    {
+      "id": "T24",
+      "title": "Disposición Transitoria 24ª",
+      "added": "2009-05-30",
+      "words": 169,
+      "status": "active",
+      "note": "2009 (Ley 20.352) — reconocimiento de la Corte Penal Internacional (Estatuto de Roma)"
+    },
+    {
+      "id": "T25",
+      "title": "Disposición Transitoria 25ª",
+      "added": "2010-01-04",
+      "words": 30,
+      "status": "expired",
+      "note": "2010 (Ley 20.414) — entrada en vigencia a los 180 días del Art. 60 inc. 4°"
+    },
+    {
+      "id": "T26",
+      "title": "Disposición Transitoria 26ª",
+      "added": "2012-12-15",
+      "words": 102,
+      "status": "expired",
+      "note": "2012 (Ley 20.644) — prórroga de consejeros regionales hasta marzo de 2014"
+    },
+    {
+      "id": "T27",
+      "title": "Disposición Transitoria 27ª",
+      "added": "2015-10-20",
+      "words": 151,
+      "status": "expired",
+      "note": "2015 (Ley 20.860) — transición del Consejo Directivo del SERVEL (2017–2021)"
+    },
+    {
+      "id": "T28",
+      "title": "Disposición Transitoria 28ª",
+      "added": "2017-01-05",
+      "words": 426,
+      "status": "expired",
+      "note": "2017 (Ley 20.990) — primera elección de gobernadores regionales (2021); aún menciona al intendente"
+    },
+    {
+      "id": "T29",
+      "title": "Disposición Transitoria 29ª",
+      "added": "2020-03-24",
+      "words": 492,
+      "status": "expired",
+      "note": "2020 (Ley 21.216) — candidaturas independientes para la Convención Constitucional (2021)"
+    },
+    {
+      "id": "T30",
+      "title": "Disposición Transitoria 30ª",
+      "added": "2020-03-24",
+      "words": 258,
+      "status": "expired",
+      "note": "2020 (Ley 21.216) — paridad en listas para la Convención Constitucional (2021)"
+    },
+    {
+      "id": "T31",
+      "title": "Disposición Transitoria 31ª",
+      "added": "2020-03-24",
+      "words": 543,
+      "status": "expired",
+      "note": "2020 (Ley 21.216) — asignación paritaria de la Convención (2021); contiene errata literal 'equilibro'"
+    },
+    {
+      "id": "T32",
+      "title": "Disposición Transitoria 32ª",
+      "added": "2020-03-26",
+      "words": 242,
+      "status": "expired",
+      "note": "2020 (Ley 21.219) — sesiones telemáticas del Congreso por 2 años (expiró en 2022)"
+    },
+    {
+      "id": "T33",
+      "title": "Disposición Transitoria 33ª",
+      "added": "2020-03-26",
+      "words": 171,
+      "status": "expired",
+      "note": "2020 (Ley 21.221) — postergación del plebiscito de abril a octubre de 2020 por COVID-19"
+    },
+    {
+      "id": "T34",
+      "title": "Disposición Transitoria 34ª",
+      "added": "2020-03-26",
+      "words": 204,
+      "status": "expired",
+      "note": "2020 (Ley 21.221) — prórroga de mandatos municipales/CORE 2020–2024"
+    },
+    {
+      "id": "T35",
+      "title": "Disposición Transitoria 35ª",
+      "added": "2020-03-26",
+      "words": 106,
+      "status": "expired",
+      "note": "2020 (Ley 21.221) — cómputo de plazos electorales por pandemia 2020–2021"
+    },
+    {
+      "id": "T36",
+      "title": "Disposición Transitoria 36ª",
+      "added": "2020-03-26",
+      "words": 148,
+      "status": "expired",
+      "note": "2020 (Ley 21.221) — propaganda y plazos electorales 2020"
+    },
+    {
+      "id": "T37",
+      "title": "Disposición Transitoria 37ª",
+      "added": "2020-03-26",
+      "words": 173,
+      "status": "expired",
+      "note": "2020 (Ley 21.221) — reapertura de Registro Electoral 2020"
+    },
+    {
+      "id": "T38",
+      "title": "Disposición Transitoria 38ª",
+      "added": "2020-05-28",
+      "words": 212,
+      "status": "expired",
+      "note": "2020 (Ley 21.233) — rebaja transitoria de dietas en 30 días (2020); aún menciona al intendente"
+    },
+    {
+      "id": "T39",
+      "title": "Disposición Transitoria 39ª",
+      "added": "2020-07-30",
+      "words": 642,
+      "status": "expired",
+      "note": "2020 (Ley 21.248) — primer retiro excepcional del 10% de fondos AFP por COVID-19 (plazo de 365 días, expiró 2021)"
+    },
+    {
+      "id": "T40",
+      "title": "Disposición Transitoria 40ª",
+      "added": "2020-08-20",
+      "words": 48,
+      "status": "expired",
+      "note": "2020 (Ley 21.253) — entrada en vigencia de facultad del Banco Central para comprar bonos del Fisco"
+    },
+    {
+      "id": "T41",
+      "title": "Disposición Transitoria 41ª",
+      "added": "2020-08-27",
+      "words": 1902,
+      "status": "expired",
+      "note": "2020 (Ley 21.257) — reglas sanitarias del plebiscito de 2020 y 2022"
+    },
+    {
+      "id": "T42",
+      "title": "Disposición Transitoria 42ª",
+      "added": "2020-08-26",
+      "words": 1392,
+      "status": "expired",
+      "note": "2020 (Ley 21.261) — financiamiento y transparencia de propaganda de plebiscitos 2020–2022"
+    },
+    {
+      "id": "T43",
+      "title": "Disposición Transitoria 43ª",
+      "added": "2020-12-23",
+      "words": 2068,
+      "status": "expired",
+      "note": "2020 (Ley 21.298) — escaños reservados pueblos indígenas Convención Constitucional (2021)"
+    },
+    {
+      "id": "T44",
+      "title": "Disposición Transitoria 44ª",
+      "added": "2020-12-23",
+      "words": 367,
+      "status": "expired",
+      "note": "2020 (Ley 21.298) — acreditación indígena para la Convención Constitucional (2021)"
+    },
+    {
+      "id": "T45",
+      "title": "Disposición Transitoria 45ª",
+      "added": "2020-12-23",
+      "words": 93,
+      "status": "expired",
+      "note": "2020 (Ley 21.298) — reembolso electoral candidatos escaños reservados (2021)"
+    },
+    {
+      "id": "T46",
+      "title": "Disposición Transitoria 46ª",
+      "added": "2020-12-23",
+      "words": 217,
+      "status": "expired",
+      "note": "2020 (Ley 21.298) — participación pueblo Rapa Nui en Convención (2021)"
+    },
+    {
+      "id": "T47",
+      "title": "Disposición Transitoria 47ª",
+      "added": "2020-12-23",
+      "words": 400,
+      "status": "expired",
+      "note": "2020 (Ley 21.298) — candidatos con discapacidad en Convención (2021)"
+    },
+    {
+      "id": "T48",
+      "title": "Disposición Transitoria 48ª",
+      "added": "2021-03-17",
+      "words": 203,
+      "status": "expired",
+      "note": "2021 (Ley 21.315) — pactos electorales municipales/convencionales 2021"
+    },
+    {
+      "id": "T49",
+      "title": "Disposición Transitoria 49ª",
+      "added": "2021-04-07",
+      "words": 1327,
+      "status": "expired",
+      "note": "2021 (Ley 21.324) — postergación elecciones municipales y de convencionales a mayo 2021"
+    },
+    {
+      "id": "T50",
+      "title": "Disposición Transitoria 50ª",
+      "added": "2021-04-28",
+      "words": 2099,
+      "status": "expired",
+      "note": "2021 (Ley 21.330) — tercer retiro AFP 'sin perjuicio del Art. 65 inc. 4° N° 6' (plazo de 365 días, expiró 2022)"
+    },
+    {
+      "id": "T51",
+      "title": "Disposición Transitoria 51ª",
+      "added": "2022-04-29",
+      "words": 62,
+      "status": "expired",
+      "note": "2022 (Ley 21.448) — franja y voto en plebiscito constitucional 2022 (sin NombreParte en XML de BCN)"
+    },
+    {
+      "id": "T52",
+      "title": "Disposición Transitoria 52ª",
+      "added": "2023-01-17",
+      "words": 106,
+      "status": "expired",
+      "note": "2023 (Ley 21.533) — nominación de la Comisión Experta en 3 días (enero 2023)"
+    },
+    {
+      "id": "T53",
+      "title": "Disposición Transitoria 53ª",
+      "added": "2023-02-03",
+      "words": 219,
+      "status": "expired",
+      "note": "2023 (Ley 21.542) — facultad DFL de 3 meses para resguardo de infraestructura crítica (expiró mayo 2023)"
+    },
+    {
+      "id": "T54",
+      "title": "Disposición Transitoria 54ª",
+      "added": "2025-10-07",
+      "words": 58,
+      "status": "active",
+      "note": "2025 (Ley 21.773) — entrada en vigencia 2026 de reglas sobre sufragio de extranjeros y multas"
+    },
+    {
+      "id": "T55",
+      "title": "Disposición Transitoria 55ª",
+      "added": "2026-04-16",
+      "words": 342,
+      "status": "active",
+      "note": "2026 (Ley 21.810) — plazo de 12 meses (hasta abril 2027) para adecuación legal de seguridad pública"
+    },
+    {
+      "id": "T56",
+      "title": "Disposición Transitoria 56ª",
+      "added": "2026-04-16",
+      "words": 39,
+      "status": "active",
+      "note": "2026 (Ley 21.810) — regla transitoria vigente sobre asociaciones/seguridad pública"
+    }
+  ],
+  "pre2005_derogated": [
+    {
+      "id": "PT4",
+      "title": "Disposición Transitoria 4ª (1980–2005)",
+      "added": "1980-08-11",
+      "derogated": "2005-08-26",
+      "status": "derogated"
+    },
+    {
+      "id": "PT8",
+      "title": "Disposición Transitoria 8ª (1980–2005)",
+      "added": "1980-08-11",
+      "derogated": "2005-08-26",
+      "status": "derogated"
+    },
+    {
+      "id": "PT9",
+      "title": "Disposición Transitoria 9ª (1980–2005)",
+      "added": "1980-08-11",
+      "derogated": "2005-08-26",
+      "status": "derogated"
+    },
+    {
+      "id": "PT10",
+      "title": "Disposición Transitoria 10ª (1980–2005)",
+      "added": "1980-08-11",
+      "derogated": "2005-08-26",
+      "status": "derogated"
+    },
+    {
+      "id": "PT11",
+      "title": "Disposición Transitoria 11ª (1980–2005)",
+      "added": "1980-08-11",
+      "derogated": "2005-08-26",
+      "status": "derogated"
+    },
+    {
+      "id": "PT12",
+      "title": "Disposición Transitoria 12ª (1980–2005)",
+      "added": "1980-08-11",
+      "derogated": "2005-08-26",
+      "status": "derogated"
+    },
+    {
+      "id": "PT13",
+      "title": "Disposición Transitoria 13ª (1980–2005)",
+      "added": "1980-08-11",
+      "derogated": "2005-08-26",
+      "status": "derogated"
+    },
+    {
+      "id": "PT14",
+      "title": "Disposición Transitoria 14ª (1980–2005)",
+      "added": "1980-08-11",
+      "derogated": "2005-08-26",
+      "status": "derogated"
+    },
+    {
+      "id": "PT15",
+      "title": "Disposición Transitoria 15ª (1980–2005)",
+      "added": "1980-08-11",
+      "derogated": "2005-08-26",
+      "status": "derogated"
+    },
+    {
+      "id": "PT16",
+      "title": "Disposición Transitoria 16ª (1980–2005)",
+      "added": "1980-08-11",
+      "derogated": "2005-08-26",
+      "status": "derogated"
+    },
+    {
+      "id": "PT17",
+      "title": "Disposición Transitoria 17ª (1980–2005)",
+      "added": "1980-08-11",
+      "derogated": "2005-08-26",
+      "status": "derogated"
+    },
+    {
+      "id": "PT18",
+      "title": "Disposición Transitoria 18ª (1980–2005)",
+      "added": "1980-08-11",
+      "derogated": "2005-08-26",
+      "status": "derogated"
+    },
+    {
+      "id": "PT19",
+      "title": "Disposición Transitoria 19ª (1980–2005)",
+      "added": "1980-08-11",
+      "derogated": "2005-08-26",
+      "status": "derogated"
+    },
+    {
+      "id": "PT20",
+      "title": "Disposición Transitoria 20ª (1980–2005)",
+      "added": "1980-08-11",
+      "derogated": "2005-08-26",
+      "status": "derogated"
+    },
+    {
+      "id": "PT21",
+      "title": "Disposición Transitoria 21ª (1980–2005)",
+      "added": "1980-08-11",
+      "derogated": "2005-08-26",
+      "status": "derogated"
+    },
+    {
+      "id": "PT22",
+      "title": "Disposición Transitoria 22ª (1980–2005)",
+      "added": "1980-08-11",
+      "derogated": "2005-08-26",
+      "status": "derogated"
+    },
+    {
+      "id": "PT23",
+      "title": "Disposición Transitoria 23ª (1980–2005)",
+      "added": "1980-08-11",
+      "derogated": "2005-08-26",
+      "status": "derogated"
+    },
+    {
+      "id": "PT24",
+      "title": "Disposición Transitoria 24ª (1980–2005)",
+      "added": "1980-08-11",
+      "derogated": "2005-08-26",
+      "status": "derogated"
+    },
+    {
+      "id": "PT25",
+      "title": "Disposición Transitoria 25ª (1980–2005)",
+      "added": "1980-08-11",
+      "derogated": "2005-08-26",
+      "status": "derogated"
+    },
+    {
+      "id": "PT26",
+      "title": "Disposición Transitoria 26ª (1980–2005)",
+      "added": "1980-08-11",
+      "derogated": "2005-08-26",
+      "status": "derogated"
+    },
+    {
+      "id": "PT27",
+      "title": "Disposición Transitoria 27ª (1980–2005)",
+      "added": "1980-08-11",
+      "derogated": "2005-08-26",
+      "status": "derogated"
+    },
+    {
+      "id": "PT28",
+      "title": "Disposición Transitoria 28ª (1980–2005)",
+      "added": "1980-08-11",
+      "derogated": "2005-08-26",
+      "status": "derogated"
+    },
+    {
+      "id": "PT29",
+      "title": "Disposición Transitoria 29ª (1980–2005)",
+      "added": "1980-08-11",
+      "derogated": "2005-08-26",
+      "status": "derogated"
+    },
+    {
+      "id": "PT30",
+      "title": "Disposición Transitoria 30ª (1980–2005)",
+      "added": "1989-08-17",
+      "derogated": "2005-08-26",
+      "status": "derogated"
+    },
+    {
+      "id": "PT32",
+      "title": "Disposición Transitoria 32ª (1980–2005)",
+      "added": "1991-11-12",
+      "derogated": "2005-08-26",
+      "status": "derogated"
+    },
+    {
+      "id": "PT33",
+      "title": "Disposición Transitoria 33ª (1980–2005)",
+      "added": "1991-11-12",
+      "derogated": "2005-08-26",
+      "status": "derogated"
+    },
+    {
+      "id": "PT34",
+      "title": "Disposición Transitoria 34ª (1980–2005)",
+      "added": "1991-11-12",
+      "derogated": "2005-08-26",
+      "status": "derogated"
+    },
+    {
+      "id": "PT35",
+      "title": "Disposición Transitoria 35ª (1980–2005)",
+      "added": "1996-02-20",
+      "derogated": "2005-08-26",
+      "status": "derogated"
+    },
+    {
+      "id": "PT40",
+      "title": "Disposición Transitoria 40ª (1980–2005)",
+      "added": "2001-08-25",
+      "derogated": "2005-08-26",
+      "status": "derogated"
+    }
+  ]
+}

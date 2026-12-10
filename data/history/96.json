@@ -1,0 +1,76 @@
+{
+ "id": "96",
+ "title": "Artículo 96",
+ "chapter_key": "CapIX",
+ "chapter_title": "Capítulo IX — SERVICIO ELECTORAL Y JUSTICIA ELECTORAL",
+ "sub_title": "",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "85",
+ "adopted": "Artículo 85.- Habrá tribunales electores regionales encargados de conocer de la calificación de las elecciones de carácter gremial y de las que tengan lugar en aquellos grupos intermedios que determine la ley.\nEstos tribunales estarán constituidos por un ministro de la Corte de Apelaciones respectiva, elegido por ésta, y por dos miembros designados por el Tribunal Calificador de Elecciones de entre personas que hayan ejercido la profesión de abogado o desempeñado la función de ministro o abogado integrante de Corte de Apelaciones por un plazo no inferior a tres años.\nLos miembros de estos tribunales durarán cuatro años en sus funciones y tendrán las inhabilidades e incompatibilidades que determine la ley.\nEstos tribunales procederán como jurado en la apreciación de los hechos y sentenciarán con arreglo a derecho.\nLa ley determinará las demás atribuciones de estos tribunales y regulará su organización y funcionamiento.",
+ "today": "Artículo 96.- Habrá tribunales electorales regionales encargados de conocer el escrutinio general y la calificación de las elecciones que la ley les encomiende, así como de resolver las reclamaciones a que dieren lugar y de proclamar a los candidatos electos. Sus resoluciones serán apelables para ante el Tribunal Calificador de Elecciones en la forma que determine la ley. Asimismo, les corresponderá conocer de la calificación de las elecciones de carácter gremial y de las que tengan lugar en aquellos grupos intermedios que la ley señale.\nEstos tribunales estarán constituidos por un ministro de la Corte de Apelaciones respectiva, elegido por ésta, y por dos miembros designados por el Tribunal Calificador de Elecciones de entre personas que hayan ejercido la profesión de abogado o desempeñado la función de ministro o abogado integrante de Corte de Apelaciones por un plazo no inferior a tres años.\nLos miembros de estos tribunales durarán cuatro años en sus funciones y tendrán las inhabilidades e incompatibilidades que determine la ley.\nEstos tribunales procederán como jurado en la apreciación de los hechos y sentenciarán con arreglo a derecho.\nLa ley determinará las demás atribuciones de estos tribunales y regulará su organización y funcionamiento.",
+ "edit_count": 4,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 40,
+   "old": "",
+   "new": "al"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 70,
+   "old": "",
+   "new": "conocer el escrutinio general y la calificación de las elecciones que la ley les encomiende, así como de resolver las reclamaciones a que dieren lugar y de proclamar a los candidatos electos. Sus resoluciones serán apelables para ante el Tribunal Calificador de Elecciones en la forma que determine la ley. Asimismo, les corresponderá "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 537,
+   "old": "determine la ley",
+   "new": "la ley señale"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 10,
+   "old": "85",
+   "new": "96"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 85° D.O. 24.10.1980 | LEY N° 19.097 Art. 6º | D.O. 12.11.1991",
+  "CPR Art. 85° D.O. 24.10.1980"
+ ],
+ "footnotes_today": []
+}

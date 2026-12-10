@@ -1,0 +1,31 @@
+{
+ "id": "125bis",
+ "title": "Artículo 125 bis",
+ "chapter_key": "CapXIV",
+ "chapter_title": "Capítulo XIV — GOBIERNO Y ADMINISTRACIÓN INTERIOR DEL ESTADO",
+ "sub_title": "Disposiciones Generales",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": null,
+ "adopted": null,
+ "today": "Artículo 125 bis. Para determinar el límite a la reelección que se aplica a los gobernadores regionales, consejeros regionales, alcaldes y concejales, se considerará que han ejercido su cargo durante un período cuando hayan cumplido más de la mitad de su mandato.",
+ "edit_count": 1,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21238,
+    "label": "Ley 21238",
+    "sec": ""
+   },
+   "date": "2020-07-08",
+   "day": 20200708,
+   "op": "create",
+   "new": "Artículo 125 bis. Para determinar el límite a la reelección que se aplica a los gobernadores regionales, consejeros regionales, alcaldes y concejales, se considerará que han ejercido su cargo durante un período cuando hayan cumplido más de la mitad de su mandato."
+  }
+ ],
+ "notes_today": [
+  "Ley 21238 | Art. ÚNICO N° 5 | D.O. 08.07.2020"
+ ],
+ "footnotes_today": []
+}

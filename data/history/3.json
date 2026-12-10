@@ -1,0 +1,61 @@
+{
+ "id": "3",
+ "title": "Artículo 3",
+ "chapter_key": "CapI",
+ "chapter_title": "Capítulo I — BASES DE LA INSTITUCIONALIDAD",
+ "sub_title": "",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "3",
+ "adopted": "Artículo 3º.- El Estado de Chile es unitario, su territorio se divide en regiones. La Ley propenderá a que Su administración sea funcional y territorialmente descentralizada.",
+ "today": "Artículo 3º.- El Estado de Chile es unitario.\nLa administración del Estado será funcional y territorialmente descentralizada, o desconcentrada en su caso, de conformidad a la ley.\nLos órganos del Estado promoverán el fortalecimiento de la regionalización del país y el desarrollo equitativo y solidario entre las regiones, provincias y comunas del territorio nacional.",
+ "edit_count": 3,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 85,
+   "old": "La Ley propenderá a que Su administración sea",
+   "new": "Su administración será"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 154,
+   "old": ".",
+   "new": ", o desconcentrada en su caso, en conformidad con la ley.\n"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 46,
+   "old": ", su territorio se divide en regiones. Su administración será funcional y territorialmente descentralizada, o desconcentrada en su caso, en conformidad con la ley.\n",
+   "new": ".\nLa administración del Estado será funcional y territorialmente descentralizada, o desconcentrada en su caso, de conformidad a la ley.\nLos órganos del Estado promoverán el fortalecimiento de la regionalización del país y el desarrollo equitativo y solidario entre las regiones, provincias y comunas del territorio nacional."
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 3° D.O. 24.10.1980 | LEY N° 19.097 Art. 1º D.O. | 12.11.1991 | LEY N° 20.050 Art. 1° N° 1 | D.O. 26.08.2005"
+ ],
+ "footnotes_today": []
+}

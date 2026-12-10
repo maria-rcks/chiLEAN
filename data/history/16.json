@@ -1,0 +1,119 @@
+{
+ "id": "16",
+ "title": "Artículo 16",
+ "chapter_key": "CapII",
+ "chapter_title": "Capítulo II — NACIONALIDAD Y CIUDADANIA",
+ "sub_title": "",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "16",
+ "adopted": "Artículo 16.- El derecho de sufragio se suspende:\n1o.- Por interdicción en caso de demencia;\n2o.- Por hallarse la persona procesada por delito que merezca pena aflictiva o por delito que la ley califique como conducta terrorista, y\n3o.- Por haber sido sancionado por el Tribunal Constitucional en conformidad al artículo 8o. de esta Constitución. Los que por esta causa se hallaren privados del ejercicio del derecho de sufragio lo recuperarán al término de diez años, contado desde la declaración del Tribunal. ",
+ "today": "Artículo 16.- El derecho de sufragio se suspende:\n1º.- Por interdicción en caso de demencia;\n2º.- Por hallarse la persona acusada por delito que merezca pena aflictiva o por delito que la ley califique como conducta terrorista, y\n3º.- Por haber sido sancionado por el Tribunal Constitucional en conformidad al inciso séptimo del número 15º del artículo 19 de esta Constitución. Los que por esta causa se hallaren privados del ejercicio del derecho de sufragio lo recuperarán al término de cinco años, contado desde la declaración del Tribunal. Esta suspensión no producirá otro efecto legal, sin perjuicio de lo dispuesto en el inciso séptimo del número 15º del artículo 19.",
+ "edit_count": 7,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 52,
+   "old": "o",
+   "new": "º"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 97,
+   "old": "o",
+   "new": "º"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 237,
+   "old": "o",
+   "new": "º"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 317,
+   "old": "artículo 8o.",
+   "new": "inciso séptimo del número 15º del artículo 19"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 503,
+   "old": "diez",
+   "new": "cinco"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 560,
+   "old": "",
+   "new": "Esta suspensión no producirá otro efecto legal, sin perjuicio de lo dispuesto en el inciso séptimo del número 15º del artículo 19."
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 126,
+   "old": "proce",
+   "new": "acu"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 16º D.O. | 24.10.1980",
+  "CPR Art. 16° N° 1 D.O. | 24.10.1980 | CPR Art. 16° Nº 2 D.O. | 24.10.1980 | LEY N° 20.050 Art. 1° N° 8 | D.O. 26.08.2005",
+  "CPR Art. 16° Nº 3 D.O. | 24.10.1980 | LEY N° 18.825 Art. | único Nº 4 | D.O.17.08.1989"
+ ],
+ "footnotes_today": []
+}

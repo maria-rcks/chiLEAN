@@ -1,0 +1,118 @@
+{
+ "id": "82",
+ "title": "Artículo 82",
+ "chapter_key": "CapVI",
+ "chapter_title": "Capítulo VI — PODER JUDICIAL",
+ "sub_title": "",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "79",
+ "adopted": "Artículo 79.- La Corte Suprema tiene la superintendencia directiva, correccional y económica de todos los tribunales de la Nación. Se exceptúan de esta norma el Tribunal Constitucional, el Tribunal Calificador de Elecciones, los tribunales electorales regionales y los tribunales militares de tiempo de guerra.\nLos tribunales contencioso administrativos quedaran sujetos a esta superintendencia conforme a la ley.\nConocerá, además, de las contiendas de competencia que se susciten entre las autoridades políticas o administrativas y los tribunales de justicia, que no correspondan al Senado.",
+ "today": "Artículo 82.- La Corte Suprema tiene la superintendencia directiva, correccional y económica de todos los tribunales de la Nación. Se exceptúan de esta norma el Tribunal Constitucional, el Tribunal Calificador de Elecciones y los tribunales electorales regionales.\nLos tribunales superiores de justicia, en uso de sus facultades disciplinarias, sólo podrán invalidar resoluciones jurisdiccionales en los casos y forma que establezca la ley orgánica constitucional respectiva.",
+ "edit_count": 7,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 315,
+   "old": "Los tribunales contencioso administrativos quedaran sujetos a esta superintendencia conforme a la ley.\n",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19541,
+    "label": "Ley 19541",
+    "sec": ""
+   },
+   "date": "1997-12-22",
+   "day": 19971222,
+   "op": "splice",
+   "pos": 315,
+   "old": "",
+   "new": "Los tribunales superiores de justicia, en uso de sus facultades disciplinarias, sólo podrán invalidar resoluciones jurisdiccionales en los casos y forma que establezca la ley orgánica constitucional respectiva."
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 227,
+   "old": ",",
+   "new": " y"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 267,
+   "old": " y los tribunales militares de tiempo de guerra",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 482,
+   "old": "Conocerá, además, de las contiendas de competencia que se susciten entre las autoridades políticas o administrativas y los tribunales de justicia, que no correspondan al Senado.",
+   "new": "INCISO ELIMINADO"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 10,
+   "old": "79",
+   "new": "82"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 482,
+   "old": "INCISO ELIMINADO",
+   "new": ""
+  }
+ ],
+ "notes_today": [
+  "CPR Art.79° D.O. 24.10.1980 | LEY N° 18.825 Art. único | Nº39 D.O. 17.08.1989 | LEY N° 20.050 Art. 1° N° 36 | letra a) D.O. 26.08.2005",
+  "LEY N° 19.541 Art. único | Nº5 D.O. 22.12.1997 | LEY N° 20.050 Art. 1° N° 36 | letra b) y 37 D.O. | 26.08.2005"
+ ],
+ "footnotes_today": []
+}

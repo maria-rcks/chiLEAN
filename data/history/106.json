@@ -1,0 +1,173 @@
+{
+ "id": "106",
+ "title": "Artículo 106",
+ "chapter_key": "CapXII",
+ "chapter_title": "Capítulo XII — CONSEJO DE SEGURIDAD NACIONAL",
+ "sub_title": "",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "95",
+ "adopted": "Artículo 95. Habrá un Consejo de Seguridad Nacional, presidido por el Presidente de la República e integrado por los Presidentes del Senado y de la Corte Suprema, por los Comandantes en Jefe de las Fuerzas Armadas, y por el General Director de Carabineros.\nParticiparán también como miembros del Consejo, con derecho a voz, los ministros encargados del gobierno interior, de las relaciones exteriores, de la defensa nacional y de la economía y finanzas del país.Actuará como Secretario el Jefe del Estado Mayor de la Defensa Nacional.\nEl Consejo de Seguridad Nacional podrá ser convocado por el Presidente de la República o a solicitud de dos de sus miembros y requerirá como quórum para sesionar el de la mayoría absoluta de sus integrantes. Para los efectos de la convocatoria al Consejo y del quórum para sesionar sólo se considerará a sus integrantes con derecho a voto. ",
+ "today": "Artículo 106.- Habrá un Consejo de Seguridad Nacional encargado de asesorar al Presidente de la República en las materias vinculadas a la seguridad nacional y de ejercer las demás funciones que esta Constitución le encomienda. Será presidido por el Jefe del Estado y estará integrado por los Presidentes del Senado, de la Cámara de Diputados y de la Corte Suprema, por los Comandantes en Jefe de las Fuerzas Armadas, por el General Director de Carabineros y por el Contralor General de la República.\nEn los casos que el Presidente de la República lo determine, podrán estar presentes en sus sesiones los ministros encargados del gobierno interior, de la defensa nacional, de la seguridad pública, de las relaciones exteriores y de la economía y finanzas del país.",
+ "edit_count": 11,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 218,
+   "old": "y ",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 256,
+   "old": "",
+   "new": " y por el Contralor General de la República"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 933,
+   "old": "",
+   "new": "Los acuerdos se adoptarán por la mayoría absoluta de los miembros en ejercicio con derecho a voto."
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 53,
+   "old": ", presidido por e",
+   "new": " encargado de asesorar a"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 108,
+   "old": "",
+   "new": "n las materias vinculadas a la seguridad nacional y de ejercer las demás funciones que esta Constitución le encomienda. Será presidido por el Jefe del Estado y estará"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 319,
+   "old": "",
+   "new": ", de la Cámara de Diputados"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 507,
+   "old": "Participarán también como miembros del Consejo, con derecho a voz,",
+   "new": "En los casos que el Presidente de la República lo determine, podrán estar presentes en sus sesiones"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 660,
+   "old": "",
+   "new": "la defensa nacional, de la seguridad pública, de "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 735,
+   "old": ", de la defensa nacional",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 775,
+   "old": "Actuará como Secretario el Jefe del Estado Mayor de la Defensa Nacional.\nEl Consejo de Seguridad Nacional podrá ser convocado por el Presidente de la República o a solicitud de dos de sus miembros y requerirá como quórum para sesionar el de la mayoría absoluta de sus integrantes. Para los efectos de la convocatoria al Consejo y del quórum para sesionar sólo se considerará a sus integrantes con derecho a voto. Los acuerdos se adoptarán por la mayoría absoluta de los miembros en ejercicio con derecho a voto.",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 10,
+   "old": "95.",
+   "new": "106.-"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 95° D.O. 24.10.1980 | LEY N° 18.825 Art. único | Nº44 y 45 D.O. 17.08.1989 | LEY N° 20.050 Art. 1° N° | 47 D.O. 26.08.2005"
+ ],
+ "footnotes_today": []
+}

@@ -1,0 +1,257 @@
+{
+ "id": "45",
+ "title": "Artículo 45",
+ "chapter_key": "CapIV",
+ "chapter_title": "Capítulo IV — GOBIERNO",
+ "sub_title": "Estados de excepción constitucional",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "41",
+ "adopted": "Artículo 41.- 1o.- Por la declaración de estado de asamblea el Presidente de la República queda facultado para suspender o restringir la libertad personal, el derecho de reunión, la libertad de información y de opinión y la libertad de trabajo. Podrá, también, restringir el ejercicio del derecho de asociación y de sindicación, imponer censura a la correspondencia y a las comunicaciones, disponer requisiciones de bienes y establecer limitaciones al ejercicio del derecho de propiedad.\n2o.- Por la declaración de estado de sitio, el Presidente de la República podrá trasladar a las personas de un punto a otro del territorio nacional, arrestarlas en sus propias casas o en lugares que no sean cárceles ni otros que estén destinados a la detención o prisión de reos comunes, y expulsarlas del territorio nacional. Podrá, además, restringir la libertad de locomoción y prohibir a determinadas personas la entrada y salida del territorio. Asimismo, podra suspender o restringir el ejercicio del derecho de reunión y la libertad de información y de opinión, restringir el ejercicio de los derechos de asociación y de sindicación e imponer censurá a la correspondencia y a las comunicaciones.\nLa medida de traslado deberá cumplirse en localidades urbanas que reúnan las condiciones que la ley determine.\n3o.- Los recursos a que se refiere el artículo 21 no seran procedentes en los estados de asamblea y de sitio, respecto de las medidas adoptadas en virtud de dichos estados por la autoridad competente y con sujeción a las normas establecidas por la Constitución y la ley.\nEl recurso de protección no procedera en los estados de excepción respecto de los actos de autoridad adoptados con sujeción a la Constitución y a la ley que afecten a los derechos y garantías constitucionales que, en conformidad a las normas que rigen dichos estados, han podido suspenderse o restringirse.\nEn los casos de los incisos anteriores, Los tribunales de justicia no podrán, en caso alguno, entrar a calificar los fundamentos de hecho de las medidas que haya adoptado la autoridad en el ejercicio de sus facultades.\n4o.- Por la declaración de estado de emergencia, se podran adoptar todas las medidas propias del estado de sitio, con excepción del arresto de las personas, de su traslado de un punto a otro del territorio, de la expulsión del país y de la restricción del ejercicio de los derechos de asociación y de sindicación. En cuanto a la libertad de información y de opinión, sólo podran restringirse.\n5o.- Por la declaración del estado de catástrofe el Presidente de la República podrá restringir la circulación de las personas y el transporte de mercaderías, y las libertades de trabajo, de información y de opinión, y de reunión. Podrá, asimismo, disponer requisiciones de bienes y establecer limitaciones al ejercicio del derecho de propiedad, y adoptar todas las medidas extraordinarias de carácter administrativo que estime necesarias.\n6o.- Declarado el estado de emergencia o de catástrofe, las zonas respectivas quedarán bajo la dependencia inmediata del jefe de la Defensa Nacional que el Gobierno designe, quien asumirá el mando con las atribuciones y deberes que la ley señale.\nEl Presidente de la República estará obligado a informar al Congreso de las medidas adoptadas en virtud de los estados de emergencia y de catástrofe.\n7o.- Las medidas que se adopten durante los estados de excepción, que no tengan una duración determinada, no podrán prolongarse más allá de la vigencia de dichos estados y sólo se aplicaran en cuanto seán realmente necesarias, sin perjuicio de lo dispuesto en el No. 3o. de este artículo. No obstante, las medidas de expulsión del territorio de la República y de prohibición de ingreso al país, que se autorizan en los números precedentes, mantendran su vigencia pese a la cesación del estado de excepción que les dio origen en tanto la autoridad que las decretó no las deje expresamente sin efecto.\nEn ningún caso las medidas de restricción y privación de la libertad podrán adoptarse en contra de los parlamentarios, de los jueces, de los miembros del Tribunal Constitucional, del Contralor General de la República y de los miembros del Tribunal Calificador de Elecciones.\n8o.- Las requisiciones que se practiquen darán lugar a indemnizaciones en conformidad a la ley. También darán derecho a indemnización las limitaciones que se impongan al derecho de propiedad cuando importen privación de alguno de los atributos o facultades esenciales del dominio, y con ello se cause daño.9o.- Una ley orgánica constitucional podrá regular los estados de excepción y facultar al Presidente de la República para ejercer por sí o por otras autoridades las atribuciones señaladas precedentemente, sin perjuicio de lo establecido en los estados de emergencia y de catástrofe.",
+ "today": "Artículo 45.- Los tribunales de justicia no podrán calificar los fundamentos ni las circunstancias de hecho invocados por la autoridad para decretar los estados de excepción, sin perjuicio de lo dispuesto en el artículo 39. No obstante, respecto de las medidas particulares que afecten derechos constitucionales, siempre existirá la garantía de recurrir ante las autoridades judiciales a través de los recursos que corresponda.\nLas requisiciones que se practiquen darán lugar a indemnizaciones en conformidad a la ley. También darán derecho a indemnización las limitaciones que se impongan al derecho de propiedad cuando importen privación de alguno de sus atributos o facultades esenciales y con ello se cause daño.",
+ "edit_count": 17,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 16,
+   "old": "o",
+   "new": "º"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 500,
+   "old": "o",
+   "new": "º"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 723,
+   "old": "",
+   "new": "en "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 796,
+   "old": ", y expulsarlas del territorio nacional. Podrá, además, restringir la libertad de locomoción y prohibir a determinadas personas la entrada y salida del territorio. Asimismo, podra ",
+   "new": ". Podrá, además, "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 877,
+   "old": "la libertad",
+   "new": "restringir el ejercicio de las libertades de locomoción,"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 964,
+   "old": ", restringir el ejercicio de los derechos de asociación y de sindicación e imponer censurá a la correspondencia y a las comunicaciones",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 1080,
+   "old": "o.- Los recursos a que se refiere el artículo 21 no seran procedentes en los estados de asamblea y de sitio, respecto de las medidas adoptadas en virtud de dichos estados por la autoridad competente y con sujeción a las normas establecidas por la Constitución y la ley.\nEl recurso de protección no procedera en los estados de excepción respecto de los actos de autoridad adoptados con sujeción a la Constitución y a la ley que afecten a los derechos y garantías constitucionales que, en conformidad a las normas que rigen dichos estados, han podido suspenderse o restringirse.\nEn los casos de los incisos anteriores,",
+   "new": "º.-"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 1175,
+   "old": "de hecho de las medidas que haya adoptado la autoridad en el ejercicio de sus facultades.\n4o",
+   "new": "ni las circunstancias de hecho invocadas por la autoridad para adoptar las medidas en el ejercicio de las facultades excepcionales que le confiere esta Constitución. La interposición y tramitación de los recursos de amparo y de protección que conozcan los tribunales no suspenderán los efectos de las medidas decretadas, sin perjuicio de lo que resuelvan en definitiva respecto de tales recursos.\n4º"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 1635,
+   "old": "an adoptar todas las medidas propias del estado de sitio, con excepción del arresto de las personas, de su traslado de un punto a otro del territorio, de la expulsión del país y de la restricción del ejercicio de los derechos de asociación y de sindicación. En cuanto a la libertad de información y de opinión, sólo podran restringirse.\n5o",
+   "new": "á restringir el ejercicio de la libertad de locomoción y del derecho de reunión.\n5º"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 2172,
+   "old": "o",
+   "new": "º"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 2577,
+   "old": "o",
+   "new": "º"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 2642,
+   "old": ", que no tengan una duración determinada,",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 2709,
+   "old": " y sólo se aplicaran en cuanto seán realmente necesarias, sin perjuicio de lo dispuesto en el No. 3o. de este artículo. No obstante, las medidas de expulsión del territorio de la República y de prohibición de ingreso al país, que se autorizan en los números precedentes, mantendran su vigencia pese a la cesación del estado de excepción que les dio origen en tanto la autoridad que las decretó no las deje expresamente sin efecto",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 2992,
+   "old": "o",
+   "new": "º"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 3305,
+   "old": "o",
+   "new": "º"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 12,
+   "old": ".- 1º.- Por la declaración de estado de asamblea el Presidente de la República queda facultado para suspender o restringir la libertad personal, el derecho de reunión, la libertad de información y de opinión y la libertad de trabajo. Podrá, también, restringir el ejercicio del derecho de asociación y de sindicación, imponer censura a la correspondencia y a las comunicaciones, disponer requisiciones de bienes y establecer limitaciones al ejercicio del derecho de propiedad.\n2º.- Por la declaración de estado de sitio, el Presidente de la República podrá trasladar a las personas de un punto a otro del territorio nacional, arrestarlas en sus propias casas o en lugares que no sean cárceles ni en otros que estén destinados a la detención o prisión de reos comunes. Podrá, además, suspender o restringir el ejercicio del derecho de reunión y restringir el ejercicio de las libertades de locomoción, de información y de opinión.\nLa medida de traslado deberá cumplirse en localidades urbanas que reúnan las condiciones que la ley determine.\n3º.- Los tribunales de justicia no podrán, en caso alguno, entrar a calificar los fundamentos ni las circunstancias de hecho invocadas por la autoridad para adoptar las medidas en el ejercicio de las facultades excepcionales que le confiere esta Constitución. La interposición y tramitación de los recursos de amparo y de protección que conozcan los tribunales no suspenderán los efectos de las medidas decretadas, sin perjuicio de lo que resuelvan en definitiva respecto de tales recursos.\n4º.- Por la declaración de estado de emergencia, se podrá restringir el ejercicio de la libertad de locomoción y del derecho de reunión.\n5º.- Por la declaración del estado de catástrofe el Presidente de la República podrá restringir la circulación de las personas y el transporte de mercaderías, y las libertades de trabajo, de información y de opinión, y de reunión. Podrá, asimismo, disponer requisiciones de bienes y establecer limitaciones al ejercicio del derecho de propiedad, y adoptar todas las medidas extraordinarias de carácter administrativo que estime necesarias.\n6º.- Declarado el estado de emergencia o de catástrofe, las zonas respectivas quedarán bajo la dependencia inmediata del jefe de la Defensa Nacional que el Gobierno designe, quien asumirá el mando con las atribuciones y deberes que la ley señale.\nEl Presidente de la República estará obligado a informar al Congreso de las medidas adoptadas en virtud de los estados de emergencia y de catástrofe.\n7º.- Las medidas que se adopten durante los estados de excepción no podrán prolongarse más allá de la vigencia de dichos estados.\nEn ningún caso las medidas de restricción y privación de la libertad podrán adoptarse en contra de los parlamentarios, de los jueces, de los miembros del Tribunal Constitucional, del Contralor General de la República y de los miembros del Tribunal Calificador de Elecciones.\n8º.- Las requisiciones que se practiquen darán lugar a indemnizaciones en conformidad a la ley. También darán derecho a indemnización las limitaciones que se impongan al derecho de propiedad cuando importen privación de alguno de los atributos o facultades esenciales del dominio, y con ello se cause daño.9º.- Una ley orgánica constitucional podrá regular los estados de excepción y facultar al Presidente de la República para ejercer por sí o por otras autoridades las atribuciones señaladas precedentemente, sin perjuicio de lo establecido en los estados de emergencia y de catástrofe",
+   "new": " D. Los tribunales de justicia no podrán calificar los fundamentos ni las circunstancias de hecho invocados por la autoridad para decretar los estados de excepción, sin perjuicio de lo dispuesto en el artículo 39. No obstante, respecto de las medidas particulares que afecten derechos constitucionales, siempre existirá la garantía de recurrir ante las autoridades judiciales a través de los recursos que corresponda.\nLas requisiciones que se practiquen darán lugar a indemnizaciones en conformidad a la ley. También darán derecho a indemnización las limitaciones que se impongan al derecho de propiedad cuando importen privación de alguno de sus atributos o facultades esenciales y con ello se cause daño"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 11,
+   "old": "1 D.",
+   "new": "5.-"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 41° D | D.O. 24.10.1980 | LEY N° 20.050 Art. 1° | N° 20 D.O. 26.08.2005"
+ ],
+ "footnotes_today": []
+}

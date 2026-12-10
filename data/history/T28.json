@@ -1,0 +1,147 @@
+{
+ "id": "T28",
+ "title": "Disposición Transitoria 28ª",
+ "chapter_key": "Transitorias",
+ "chapter_title": "Disposiciones Transitorias",
+ "sub_title": "",
+ "is_trans": true,
+ "in_242302": true,
+ "pre2005_key": null,
+ "adopted": null,
+ "today": "VIGÉSIMO OCTAVA.- No obstante lo dispuesto en el artículo 83 del decreto con fuerza de ley N° 1-19.175, de 2005, del Ministerio del Interior, que fija el texto refundido, coordinado y sistematizado de la ley N° 19.175, orgánica constitucional de Gobierno y Administración Regional, la primera elección de Gobernadores Regionales se realizará los días 15 y 16 de mayo.\nEn caso de existir una segunda votación en los términos señalados en el inciso quinto del artículo 111 de la Constitución, ésta se realizará el 13 de junio de 2021.\nNo obstante lo dispuesto en el artículo 99 bis de la ley Nº 19.175, orgánica constitucional sobre Gobierno y Administración Regional, cuyo texto refundido, coordinado, sistematizado y actualizado fue fijado por el decreto con fuerza de ley Nº 1-19.175, de 2005, del Ministerio del Interior, el periodo del primer gobernador regional electo en la elección señalada en el inciso primero comenzará a computarse el día 14 de julio de 2021, en el que el Gobernador Regional asumirá sus funciones en conformidad a la disposición citada y su mandato durará hasta el día 6 de enero de 2025.\nLas inhabilidades establecidas en las letras a), b), c) y d) del artículo 23 ter del decreto con fuerza de ley señalado en el inciso primero, serán aplicables a quienes hubieren tenido las calidades o cargos mencionados dentro del lapso comprendido entre el 25 de octubre de 2019 al día de la elección.\nEl período establecido en el inciso segundo del artículo 113 podrá ser adecuado por la ley orgánica constitucional señalada en los incisos cuarto y quinto del artículo 111 para que los períodos de ejercicio de gobernadores regionales y consejeros regionales coincidan. Esta modificación requerirá, para su aprobación, del voto favorable de las tres quintas partes de los diputados y senadores en ejercicio.\nUna vez que asuman los gobernadores regionales electos, los presidentes de los consejos regionales cesarán de pleno derecho en sus funciones, las que serán asumidas por el respectivo gobernador regional.\nLos gobernadores regionales electos, desde que asuman, tendrán las funciones y atribuciones que las leyes otorgan expresamente al intendente en tanto órgano ejecutivo del gobierno regional. Las restantes funciones y atribuciones que las leyes entregan al intendente se entenderán referidas al delegado presidencial regional que corresponda. Asimismo, las funciones y atribuciones que las leyes entregan al gobernador se entenderán atribuidas al delegado presidencial provincial.\nMientras no asuman los primeros gobernadores regionales electos, a los cargos de intendentes y gobernadores les serán aplicables las disposiciones constitucionales vigentes previas a la publicación de la presente reforma constitucional.",
+ "edit_count": 9,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20990,
+    "label": "Ley 20990",
+    "sec": ""
+   },
+   "date": "2017-01-05",
+   "day": 20170105,
+   "op": "create",
+   "new": "VIGÉSIMO OCTAVA.- la primera elección por sufragio universal en votación directa de los Gobernadores Regionales se verificará En la oportunidad que señale la ley orgánica constitucional a que aluden los incisos cuarto y quinto del artículo 111 y una vez promulgada la ley que establezca un nuevo procedimiento de transferencia de las competencias a las que se refiere el artículo 114.\nEl período establecido en el inciso segundo del artículo 113 podrá ser adecuado por la ley orgánica constitucional señalada en los incisos cuarto y quinto del artículo 111 para que los períodos de ejercicio de gobernadores regionales y consejeros regionales coincidan. Esta modificación requerirá, para su aprobación, del voto favorable de las tres quintas partes de los diputados y senadores en ejercicio.\nUna vez que asuman los gobernadores regionales electos, los presidentes de los consejos regionales cesarán de pleno derecho en sus funciones, las que serán asumidas por el respectivo gobernador regional.\nLos gobernadores regionales electos, desde que asuman, tendrán las funciones y atribuciones que las leyes otorgan expresamente al intendente en tanto órgano ejecutivo del gobierno regional. Las restantes funciones y atribuciones que las leyes entregan al intendente se entenderán referidas al delegado presidencial regional que corresponda. Asimismo, las funciones y atribuciones que las leyes entregan al gobernador se entenderán atribuidas al delegado presidencial provincial.\nMientras no asuman los primeros gobernadores regionales electos, a los cargos de intendentes y gobernadores les serán aplicables las disposiciones constitucionales vigentes previas a la publicación de la presente reforma constitucional."
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21221,
+    "label": "Ley 21221",
+    "sec": ""
+   },
+   "date": "2020-03-26",
+   "day": 20200326,
+   "op": "splice",
+   "pos": 19,
+   "old": "la primera elección por sufragio universal en votación directa de los ",
+   "new": "No obstante lo dispuesto en el artículo 83 del decreto con fuerza de ley N° 1-19.175, de 2005, del Ministerio del Interior, que fija el texto refundido, coordinado y sistematizado de la ley N° 19.175, orgánica constitucional de Gobierno y Administración Regional, la primera elección de "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21221,
+    "label": "Ley 21221",
+    "sec": ""
+   },
+   "date": "2020-03-26",
+   "day": 20200326,
+   "op": "splice",
+   "pos": 339,
+   "old": "verificará En la oportunidad que señale la ley orgánica constitucional a que aluden los incisos cuarto y",
+   "new": "realizará el día 11 de abril de 2021.\nEn caso de existir una segunda votación en los términos señalados en el inciso"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21221,
+    "label": "Ley 21221",
+    "sec": ""
+   },
+   "date": "2020-03-26",
+   "day": 20200326,
+   "op": "splice",
+   "pos": 486,
+   "old": "y una vez promulgada la ley que establezca un nuevo procedimiento de transferencia de las competencias a las que se refiere el artículo 114",
+   "new": "de la Constitución, ésta se realizará el cuarto domingo después de efectuada la primera, según lo dispuesto en el inciso segundo del artículo 98 bis del decreto con fuerza de ley Nº 1-19.175, de 2005, del Ministerio del Interior, que fija el texto refundido, coordinado, sistematizado y actualizado de la ley Nº 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional.\nNo obstante lo dispuesto en el artículo 99 bis del decreto con fuerza de ley citado en el inciso anterior, el periodo del primer gobernador regional electo en la elección señalada en el inciso primero comenzará a computarse el día 10 de junio de 2021, en el que el Gobernador Regional asumirá sus funciones en conformidad a la disposición citada y su mandato durará hasta el día 6 de enero de 2025.\nLas inhabilidades establecidas en las letras a), b), c) y d) del artículo 23 ter del decreto con fuerza de ley señalado en el inciso primero, serán aplicables a quienes hubieren tenido las calidades o cargos mencionados dentro del lapso comprendido entre el 25 de octubre de 2019 al día de la elección"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21317,
+    "label": "Ley 21317",
+    "sec": ""
+   },
+   "date": "2021-03-17",
+   "day": 20210317,
+   "op": "splice",
+   "pos": 350,
+   "old": "el día 11 de abril ",
+   "new": "los días 10 y 11 "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21324,
+    "label": "Ley 21324",
+    "sec": ""
+   },
+   "date": "2021-04-07",
+   "day": 20210407,
+   "op": "splice",
+   "pos": 361,
+   "old": "0 y 11 de 2021",
+   "new": "5 y 16 de mayo"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21324,
+    "label": "Ley 21324",
+    "sec": ""
+   },
+   "date": "2021-04-07",
+   "day": 20210407,
+   "op": "splice",
+   "pos": 528,
+   "old": "cuarto domingo después de efectuada la primera, según lo dispuesto en el inciso segundo del artículo 98 bis de",
+   "new": "13 de junio de 2021.\nNo obstante lo dispuesto en el artículo 99 bis de la ley Nº 19.175, orgánica constitucional sobre Gobierno y Administración Regional, cuyo texto refundido, coordinado, sistematizado y actualizado fue fijado por e"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21324,
+    "label": "Ley 21324",
+    "sec": ""
+   },
+   "date": "2021-04-07",
+   "day": 20210407,
+   "op": "splice",
+   "pos": 845,
+   "old": "que fija el texto refundido, coordinado, sistematizado y actualizado de la ley Nº 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional.\nNo obstante lo dispuesto en el artículo 99 bis del decreto con fuerza de ley citado en el inciso anterior, ",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21324,
+    "label": "Ley 21324",
+    "sec": ""
+   },
+   "date": "2021-04-07",
+   "day": 20210407,
+   "op": "splice",
+   "pos": 974,
+   "old": "0 de jun",
+   "new": "4 de jul"
+  }
+ ],
+ "notes_today": [
+  "Ley 21221 | Art. ÚNICO N° 2 a) | D.O. 26.03.2020",
+  "Ley 21324 | Art. ÚNICO N° 2 a) | D.O. 07.04.2021",
+  "Ley 21221 | Art. ÚNICO N° 2 b) | D.O. 26.03.2020",
+  "Ley 21324 | Art. ÚNICO N° 2 b) | D.O. 07.04.2021",
+  "Ley 21324 | Art. ÚNICO N° 2 c), i) y ii) | D.O. 07.04.2021"
+ ],
+ "footnotes_today": []
+}

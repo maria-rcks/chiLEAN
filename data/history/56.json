@@ -1,0 +1,33 @@
+{
+ "id": "56",
+ "title": "Artículo 56",
+ "chapter_key": "CapV",
+ "chapter_title": "Capítulo V — CONGRESO NACIONAL",
+ "sub_title": "Funcionamiento del Congreso",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "53",
+ "adopted": "Artículo 53.- La Cámara de Diputados y el Senado no podrán entrar en sesión ni adoptar acuerdos sin la concurrencia de la tercera parte de sus miembros en ejercicio.\nCada una de las Cámaras establecerá en su propio reglamento la clausura del debate por simple mayoría.",
+ "today": "Artículo 56.- La Cámara de Diputados y el Senado no podrán entrar en sesión ni adoptar acuerdos sin la concurrencia de la tercera parte de sus miembros en ejercicio.\nCada una de las Cámaras establecerá en su propio reglamento la clausura del debate por simple mayoría.",
+ "edit_count": 1,
+ "edits": [
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 11,
+   "old": "3",
+   "new": "6"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 53° D.O. | 24.10.1980"
+ ],
+ "footnotes_today": []
+}

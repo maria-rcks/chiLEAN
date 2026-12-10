@@ -1,0 +1,61 @@
+{
+ "id": "121",
+ "title": "Artículo 121",
+ "chapter_key": "CapXIV",
+ "chapter_title": "Capítulo XIV — GOBIERNO Y ADMINISTRACIÓN INTERIOR DEL ESTADO",
+ "sub_title": "Administración Comunal",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "110",
+ "adopted": "Artículo 110.- El consejo de desarrollo comunal tiene por objeto asesorar al alcalde y hacer efectiva la participación de la comunidad en el progreso económico, social y cultural de la comuna.\nLa ley determinara las materias en que la consulta del alcalde al consejo sera obligatoria y aquellas en que necesariamente se requerira el acuerdo de éste. En todo caso, sera necesario dicho acuerdo para la aprobación de los proyectos relativos al plan comunal de desarrollo y al presupuesto municipal.",
+ "today": "Artículo 121.- Las municipalidades, para el cumplimiento de sus funciones, podrán crear o suprimir empleos y fijar remuneraciones, como también establecer los órganos o unidades que la ley orgánica constitucional respectiva permita.\nEstas facultades se ejercerán dentro de los límites y requisitos que, a iniciativa exclusiva del Presidente de la República, determine la ley orgánica constitucional de municipalidades.",
+ "edit_count": 3,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 16,
+   "old": "El consejo de desarrollo comunal tiene por objeto asesorar al alcalde y hacer efectiva la participación de la comunidad en el progreso económico, social y cultural de la comuna.\nLa ley determinara las materias en que la consulta del alcalde al consejo sera obligatoria y aquellas en que necesariamente se requerira el acuerdo de éste. En todo caso, sera necesario dicho acuerdo para la aprobación de los proyectos relativos al plan comunal de desarrollo y al presupuesto municipal.",
+   "new": "DEROGADO.-"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19526,
+    "label": "Ley 19526",
+    "sec": ""
+   },
+   "date": "1997-11-17",
+   "day": 19971117,
+   "op": "splice",
+   "pos": 16,
+   "old": "DEROGADO.-",
+   "new": "Las municipalidades, para el cumplimiento de sus funciones, podrán crear o suprimir empleos y fijar remuneraciones, como también establecer los órganos o unidades que la ley orgánica constitucional respectiva permita.\nEstas facultades se ejercerán dentro de los límites y requisitos que, a iniciativa exclusiva del Presidente de la República, determine la ley orgánica constitucional de municipalidades."
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 11,
+   "old": "10",
+   "new": "21"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 110° D.O. | 24.10.1980 | LEY Nº19.097 Art. 11º | D.O. 12.11.1991 | LEY N° 19.526 Art. único | Nº4 D.O. 17.11.1997"
+ ],
+ "footnotes_today": []
+}

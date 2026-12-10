@@ -1,0 +1,218 @@
+{
+ "id": "128",
+ "title": "Artículo 128",
+ "chapter_key": "CapXV",
+ "chapter_title": "Capítulo XV — REFORMA DE LA CONSTITUCIÓN Y DEL PROCEDIMIENTO PARA ELABORAR UNA NUEVA CONSTITUCIÓN DE LA REPÚBLICA",
+ "sub_title": "REFORMA DE LA CONSTITUCIÓN",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "117",
+ "adopted": "Artículo 117.- Las dos Cámaras, reunidas en Congreso Pleno y en sesión pública, con asistencia de la mayoría del total de sus miembros, sesenta días después de aprobado un proyecto en la forma señalada en el artículo anterior, tomarán conocimiento de él y procederán a votarlo sin debate.\nSi en el día señalado no se reuniere la mayoría del total de los miembros del Congreso, la sesión se verificará al siguiente con los diputados y senadores que asistan.\nEl proyecto que apruebe la mayoría del Congreso Pleno pasará al Presidente de la República.\nSi el Presidente de la República rechazare totalmente un proyecto de reforma aprobado por el Congreso y éste insistiere en su totalidad por las tres cuartas partes de los miembros en ejercicio de cada Cámara, el Presidente deberá promulgar dicho proyecto, a menos que consulte a la ciudadanía mediante plebiscito.\nSi el Presidente observare parcialmente un proyecto de reforma aprobado por el Congreso, las observaciones se entenderán aprobadas con el voto conforme de la mayoría absoluta de los miembros en ejercicio de cada Cámara, y se devolverá al Presidente para su promulgación.\nEn caso de que las Cámaras no aprueben todas o algunas de las observaciones del Presidente, no habrá reforma constitucional sobre los puntos en discrepancia, a menos que ambas Cámaras insistieren por los dos tercios de sus miembros en ejercicio en la parte del proyecto aprobado por ellas. En este último caso, se devolverá al Presidente la parte del proyecto que haya sido objeto de insistencia para su promulgación, salvo que éste consulte a la ciudadanía para que se pronuncie mediante un plebiscito, respecto de las cuestiones en desacuerdo.\nLa ley orgánica constitucional relativa al Congreso regulará en lo demás lo concerniente a los vetos de los proyectos de reforma y a su tramitación en el Congreso.",
+ "today": "Artículo 128.- El proyecto que aprueben ambas Cámaras pasará al Presidente de la República.\nSi el Presidente de la República rechazare totalmente un proyecto de reforma aprobado por ambas Cámaras y éstas insistieren en su totalidad por las dos terceras partes de los miembros en ejercicio de cada Cámara, el Presidente deberá promulgar dicho proyecto, a menos que consulte a la ciudadanía mediante plebiscito.\nSi el Presidente observare parcialmente un proyecto de reforma aprobado por ambas Cámaras, las observaciones se entenderán aprobadas con el voto conforme de las cuatro séptimas partes de los miembros en ejercicio de cada Cámara y se devolverá al Presidente para su promulgación.\nEn caso de que las Cámaras no aprueben todas o algunas de las observaciones del Presidente, no habrá reforma constitucional sobre los puntos en discrepancia, a menos que ambas Cámaras insistieren por los dos tercios de sus miembros en ejercicio en la parte del proyecto aprobado por ellas. En este último caso, se devolverá al Presidente la parte del proyecto que haya sido objeto de insistencia para su promulgación, salvo que éste consulte a la ciudadanía para que se pronuncie mediante un plebiscito, respecto de las cuestiones en desacuerdo.\nLa ley orgánica constitucional relativa al Congreso regulará en lo demás lo concerniente a los vetos de los proyectos de reforma y a su tramitación en el Congreso.",
+ "edit_count": 14,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 715,
+   "old": "tres cuart",
+   "new": "dos tercer"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 1046,
+   "old": " mayoría absoluta",
+   "new": "s tres quintas o dos terceras partes"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 1129,
+   "old": "",
+   "new": "según corresponda de acuerdo con el artículo anterior, "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19671,
+    "label": "Ley 19671",
+    "sec": ""
+   },
+   "date": "2000-04-29",
+   "day": 20000429,
+   "op": "splice",
+   "pos": 60,
+   "old": " y en sesión pública, ",
+   "new": ", serán convocadas por el Presidente del Senado a una sesión pública, que se celebrará no antes de treinta ni después de sesenta días contados desde la aprobación de un proyecto en la forma señalada en el artículo anterior, en la que, "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19671,
+    "label": "Ley 19671",
+    "sec": ""
+   },
+   "date": "2000-04-29",
+   "day": 20000429,
+   "op": "splice",
+   "pos": 361,
+   "old": "sesenta días después de aprobado un proyecto en la forma señalada en el artículo anterior, ",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19671,
+    "label": "Ley 19671",
+    "sec": ""
+   },
+   "date": "2000-04-29",
+   "day": 20000429,
+   "op": "splice",
+   "pos": 429,
+   "old": "en el día señalado",
+   "new": "a la hora señalada"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19671,
+    "label": "Ley 19671",
+    "sec": ""
+   },
+   "date": "2000-04-29",
+   "day": 20000429,
+   "op": "splice",
+   "pos": 542,
+   "old": "al siguiente",
+   "new": "el mismo día, a una hora posterior que el Presidente del Senado haya fijado en la convocatoria,"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 16,
+   "old": "Las dos Cámaras, reunidas en Congreso Pleno, serán convocadas por el Presidente del Senado a una sesión pública, que se celebrará no antes de treinta ni después de sesenta días contados desde la aprobación de un proyecto en la forma señalada en el artículo anterior, en la que, con asistencia de la mayoría del total de sus miembros, tomarán conocimiento de él y procederán a votarlo sin debate.\nSi a la hora señalada no se reuniere la mayoría del total de los miembros del Congreso, la sesión se verificará el mismo día, a una hora posterior que el Presidente del Senado haya fijado en la convocatoria, con los diputados y senadores que asistan.\nEl proyecto que apruebe la mayoría del Congreso Pleno",
+   "new": "El proyecto que aprueben ambas Cámaras"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 187,
+   "old": "el Congreso",
+   "new": "ambas Cámaras"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 494,
+   "old": "el Congreso",
+   "new": "ambas Cámaras"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 11,
+   "old": "17",
+   "new": "28"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 208,
+   "old": "e insistiere",
+   "new": "as insistieren"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21481,
+    "label": "Ley 21481",
+    "sec": ""
+   },
+   "date": "2022-08-23",
+   "day": 20220823,
+   "op": "splice",
+   "pos": 583,
+   "old": "tres quintas o dos tercer",
+   "new": "cuatro séptim"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21481,
+    "label": "Ley 21481",
+    "sec": ""
+   },
+   "date": "2022-08-23",
+   "day": 20220823,
+   "op": "splice",
+   "pos": 651,
+   "old": ", según corresponda de acuerdo con el artículo anterior,",
+   "new": ""
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 117° D.O. | 24.10.1980 | LEY N° 19.671 Art. único | D.O. 29.04.2000 | LEY N° 20.050 Art. 1° N° | 51 números 1 y 2 D.O. | 26.08.2005",
+  "LEY N° 18.825 Art. único | Nº50 D.O. 17.08.1989 | LEY N° 20.050 Art. 1° N° | 51 número 3 D.O. 26.08.2005",
+  "Ley 21481 | Art. único N° 3 | D.O. 23.08.2022",
+  "CPR Art.117° D.O. 24.10.1980"
+ ],
+ "footnotes_today": []
+}

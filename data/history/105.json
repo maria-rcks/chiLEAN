@@ -1,0 +1,77 @@
+{
+ "id": "105",
+ "title": "Artículo 105",
+ "chapter_key": "CapXI",
+ "chapter_title": "Capítulo XI — FUERZAS ARMADAS, DE ORDEN Y SEGURIDAD PÚBLICA",
+ "sub_title": "",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "94",
+ "adopted": "Artículo 94.- Los nombramientos, ascensos y retiros de los oficiales de las Fuerzas Armadas y Carabineros, se efectuarán por decreto supremo, en conformidad a la ley y a los reglamentos de cada institucion.\nEl ingreso, los nombramientos, ascensos y retiros en Investigaciones se efectuarán en conformidad a su ley orgánica.",
+ "today": "Artículo 105.- Los nombramientos, ascensos y retiros de los oficiales de las Fuerzas Armadas, Carabineros y Gendarmería de Chile, se efectuarán por decreto supremo, en conformidad a la ley orgánica constitucional correspondiente, la que determinará las normas básicas respectivas, así como las normas básicas referidas a la carrera profesional, incorporación a sus plantas, previsión, antigüedad, mando, sucesión de mando y presupuesto de las Fuerzas Armadas, Carabineros y Gendarmería de Chile.\nEl ingreso, los nombramientos, ascensos y retiros en Investigaciones se efectuarán en conformidad a su ley orgánica.",
+ "edit_count": 4,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 168,
+   "old": "y a los reglamentos de cada institucion",
+   "new": "orgánica constitucional correspondiente, la que determinará las normas básicas respectivas, así como las normas básicas referidas a la carrera profesional, incorporación a sus plantas, previsión, antigüedad, mando, sucesión de mando y presupuesto de las Fuerzas Armadas y Carabineros"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 10,
+   "old": "94",
+   "new": "105"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21810,
+    "label": "Ley 21810",
+    "sec": ""
+   },
+   "date": "2026-04-16",
+   "day": 20260416,
+   "op": "splice",
+   "pos": 93,
+   "old": " y Carabineros",
+   "new": ", Carabineros y Gendarmería de Chile"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21810,
+    "label": "Ley 21810",
+    "sec": ""
+   },
+   "date": "2026-04-16",
+   "day": 20260416,
+   "op": "splice",
+   "pos": 470,
+   "old": " y Carabineros",
+   "new": ", Carabineros y Gendarmería de Chile"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 94° D.O. 24.10.1980 | LEY N° 18.825 Art. único | Nº43 D.O. 17.08.1989",
+  "Ley 21810 | Art. único N° 4 | D.O. 16.04.2026",
+  "CPR Art. 94° D.O. 24.10.1980"
+ ],
+ "footnotes_today": []
+}

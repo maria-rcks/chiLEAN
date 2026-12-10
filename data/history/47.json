@@ -1,0 +1,91 @@
+{
+ "id": "47",
+ "title": "Artículo 47",
+ "chapter_key": "CapV",
+ "chapter_title": "Capítulo V — CONGRESO NACIONAL",
+ "sub_title": "Composición y generación de la Cámara de Diputados y del Senado",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "43",
+ "adopted": "Artículo 43.- La Cámara de Diputados está integrada por 120 miembros elegidos en votación directa por los distritos electorales que establezca La ley orgánica constitucional respectiva.\nLa Cámara de Diputados se renovará en su totalidad cada cuatro años.Sin embargo, si el Presidente de la República hiciere uso de la facultad que le confiere el número 5o. del artículo 32, la nueva Cámara que se elija durará, en este caso, sólo el tiempo que le faltare a la disuelta para terminar su período.",
+ "today": "Artículo 47.- La Cámara de Diputados está integrada por miembros elegidos en votación directa por distritos electorales. La ley orgánica constitucional respectiva determinará el número de diputados, los distritos electorales y la forma de su elección.\nLa Cámara de Diputados se renovará en su totalidad cada cuatro años.",
+ "edit_count": 5,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 262,
+   "old": "Sin embargo, si el Presidente de la República hiciere uso de la facultad que le confiere el número 5o. del artículo 32, la nueva Cámara que se elija durará, en este caso, sólo el tiempo que le faltare a la disuelta para terminar su período.",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 11,
+   "old": "3",
+   "new": "7"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20725,
+    "label": "Ley 20725",
+    "sec": ""
+   },
+   "date": "2014-02-15",
+   "day": 20140215,
+   "op": "splice",
+   "pos": 59,
+   "old": "120 ",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20725,
+    "label": "Ley 20725",
+    "sec": ""
+   },
+   "date": "2014-02-15",
+   "day": 20140215,
+   "op": "splice",
+   "pos": 102,
+   "old": "los distritos electorales que establezca",
+   "new": "distritos electorales."
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20725,
+    "label": "Ley 20725",
+    "sec": ""
+   },
+   "date": "2014-02-15",
+   "day": 20140215,
+   "op": "splice",
+   "pos": 167,
+   "old": "",
+   "new": " determinará el número de diputados, los distritos electorales y la forma de su elección"
+  }
+ ],
+ "notes_today": [
+  "Ley 20725 | Art. ÚNICO Nº 1 | D.O. 15.02.2014",
+  "CPR Art. 43° | D.O. 24.10.1980",
+  "LEY N° 18.825 Art. | único Nº23 | D.O. 17.08.1989"
+ ],
+ "footnotes_today": []
+}

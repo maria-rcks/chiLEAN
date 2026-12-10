@@ -1,0 +1,59 @@
+{
+ "id": "T9",
+ "title": "Disposición Transitoria 9ª",
+ "chapter_key": "Transitorias",
+ "chapter_title": "Disposiciones Transitorias",
+ "sub_title": "",
+ "is_trans": true,
+ "in_242302": true,
+ "pre2005_key": "T37",
+ "adopted": null,
+ "today": "NOVENA.- No obstante lo dispuesto en el artículo 87, en la quina y en cada una de las ternas que se formen para proveer por primera vez los cargos de Fiscal Nacional y de fiscales regionales, la Corte Suprema y las Cortes de Apelaciones podrán incluir, respectivamente, a un miembro activo del Poder Judicial.",
+ "edit_count": 3,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19519,
+    "label": "Ley 19519",
+    "sec": ""
+   },
+   "date": "1997-09-16",
+   "day": 19970916,
+   "op": "create",
+   "new": "Trigesimaséptima.- No obstante lo dispuesto en el artículo 80 E, en la quina y en cada una de las ternas que se formen para proveer por primera vez los cargos de Fiscal Nacional y de fiscales regionales, la Corte Suprema y las Cortes de Apelaciones podrán incluir, respectivamente, a un miembro activo del Poder Judicial."
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 0,
+   "old": "Trigesimaséptima",
+   "new": "NOVENA"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 51,
+   "old": "0 E",
+   "new": "7"
+  }
+ ],
+ "notes_today": [
+  "CPR TRIGESIMO SEPTIMA | DISPOSICION TRANSITORIA. | LEY N° 19.519 Art. único | Nº8 D.O. 16.09.1997"
+ ],
+ "footnotes_today": []
+}

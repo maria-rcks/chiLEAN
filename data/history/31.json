@@ -1,0 +1,47 @@
+{
+ "id": "31",
+ "title": "Artículo 31",
+ "chapter_key": "CapIV",
+ "chapter_title": "Capítulo IV — GOBIERNO",
+ "sub_title": "Presidente de la República",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "31",
+ "adopted": "Artículo 31.- El Presidente designado por el Senado o, en su caso, el Vicepresidente de la República tendrá todas las atribuciones que esta Constitución confiere al Presidente de la República, pero no podrá disolver la Cámara de Diputados.",
+ "today": "Artículo 31.- El Presidente designado por el Congreso Pleno o, en su caso, el Vicepresidente de la República tendrá todas las atribuciones que esta Constitución confiere al Presidente de la República.",
+ "edit_count": 2,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 46,
+   "old": "Senad",
+   "new": "Congreso Plen"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 204,
+   "old": ", pero no podrá disolver la Cámara de Diputados",
+   "new": ""
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 31° D.O. | 24.10.1980 | LEY N° 18.825 Art. único | Nº 14 D.O. 17.08.1989"
+ ],
+ "footnotes_today": []
+}

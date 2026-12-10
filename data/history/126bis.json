@@ -1,0 +1,45 @@
+{
+ "id": "126bis",
+ "title": "Artículo 126 bis",
+ "chapter_key": "CapXIV",
+ "chapter_title": "Capítulo XIV — GOBIERNO Y ADMINISTRACIÓN INTERIOR DEL ESTADO",
+ "sub_title": "Disposiciones Especiales",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": null,
+ "adopted": null,
+ "today": "Artículo 126 bis.- Son territorios especiales los correspondientes a Isla de Pascua y al Archipiélago Juan Fernández. El Gobierno y Administración de estos territorios se regirá por los estatutos especiales que establezcan las leyes orgánicas constitucionales respectivas.\nLos derechos a residir, permanecer y trasladarse hacia y desde cualquier lugar de la República, garantizados en el numeral 7º del artículo 19, se ejercerán en dichos territorios en la forma que determinen las leyes especiales que regulen su ejercicio, las que deberán ser de quórum calificado.",
+ "edit_count": 2,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20193,
+    "label": "Ley 20193",
+    "sec": ""
+   },
+   "date": "2007-07-30",
+   "day": 20070730,
+   "op": "create",
+   "new": "Artículo 126 bis.- Son territorios especiales los correspondientes a Isla de Pascua y al Archipiélago Juan Fernández. El Gobierno y Administración de estos territorios se regirá por los estatutos especiales que establezcan las leyes orgánicas constitucionales respectivas.\n"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20573,
+    "label": "Ley 20573",
+    "sec": ""
+   },
+   "date": "2012-03-06",
+   "day": 20120306,
+   "op": "splice",
+   "pos": 279,
+   "old": "",
+   "new": "Los derechos a residir, permanecer y trasladarse hacia y desde cualquier lugar de la República, garantizados en el numeral 7º del artículo 19, se ejercerán en dichos territorios en la forma que determinen las leyes especiales que regulen su ejercicio, las que deberán ser de quórum calificado."
+  }
+ ],
+ "notes_today": [
+  "Ley 20573 | Art. ÚNICO | D.O. 06.03.2012"
+ ],
+ "footnotes_today": []
+}

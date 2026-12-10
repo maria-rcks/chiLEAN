@@ -1,0 +1,634 @@
+[
+  {
+    "n": "personas_libres_e_iguales",
+    "d": "People are born free and equal in dignity and rights (no longer \"Los hombres\"), and the family is the fundamental nucleus of society (Art. 1).",
+    "s": "Bases de la Institucionalidad",
+    "e": [
+      "and",
+      [
+        "has",
+        "1",
+        "Las personas nacen libres e iguales en dignidad y derechos"
+      ],
+      [
+        "has",
+        "1",
+        "La familia es el núcleo fundamental de la sociedad"
+      ],
+      [
+        "not",
+        [
+          "has",
+          "1",
+          "Los hombres nacen libres"
+        ]
+      ]
+    ],
+    "line": 21
+  },
+  {
+    "n": "estado_unitario",
+    "d": "Chile is a unitary State with functionally and territorially decentralized administration (Art. 3).",
+    "s": "Bases de la Institucionalidad",
+    "e": [
+      "and",
+      [
+        "has",
+        "3",
+        "El Estado de Chile es unitario"
+      ],
+      [
+        "has",
+        "3",
+        "funcional y territorialmente descentralizada"
+      ]
+    ],
+    "line": 24
+  },
+  {
+    "n": "republica_democratica",
+    "d": "Chile is a democratic republic (Art. 4).",
+    "s": "Bases de la Institucionalidad",
+    "e": [
+      "has",
+      "4",
+      "Chile es una república democrática"
+    ],
+    "line": 27
+  },
+  {
+    "n": "soberania_y_derechos_humanos",
+    "d": "Sovereignty resides in the Nation and is limited by essential human rights under the Constitution and ratified treaties in force (Art. 5).",
+    "s": "Bases de la Institucionalidad",
+    "e": [
+      "and",
+      [
+        "has",
+        "5",
+        "La soberanía reside esencialmente en la Nación"
+      ],
+      [
+        "has",
+        "5",
+        "derechos esenciales que emanan de la naturaleza humana"
+      ],
+      [
+        "has",
+        "5",
+        "tratados internacionales ratificados por Chile y que se encuentren vigentes"
+      ]
+    ],
+    "line": 30
+  },
+  {
+    "n": "supremacia_y_juridicidad",
+    "d": "State organs must submit to the Constitution, and any ultra vires act, even under extraordinary circumstances, is void (Arts. 6 and 7).",
+    "s": "Bases de la Institucionalidad",
+    "e": [
+      "and",
+      [
+        "has",
+        "6",
+        "deben someter su acción a la Constitución"
+      ],
+      [
+        "has",
+        "7",
+        "ni aun a pretexto de circunstancias extraordinarias"
+      ],
+      [
+        "has",
+        "7",
+        "Todo acto en contravención a este artículo es nulo"
+      ]
+    ],
+    "line": 33
+  },
+  {
+    "n": "probidad_y_publicidad",
+    "d": "Public office requires strict probity, and acts and resolutions of State organs are public unless a qualified-quorum law sets secrecy (Art. 8).",
+    "s": "Bases de la Institucionalidad",
+    "e": [
+      "and",
+      [
+        "has",
+        "8",
+        "estricto cumplimiento al principio de probidad"
+      ],
+      [
+        "has",
+        "8",
+        "Son públicos los actos y resoluciones de los órganos del Estado"
+      ]
+    ],
+    "line": 36
+  },
+  {
+    "n": "terrorismo_contrario_a_ddhh",
+    "d": "Terrorism in any form is by essence contrary to human rights (Art. 9).",
+    "s": "Bases de la Institucionalidad",
+    "e": [
+      "has",
+      "9",
+      "El terrorismo, en cualquiera de sus formas, es por esencia contrario a los derechos humanos"
+    ],
+    "line": 39
+  },
+  {
+    "n": "nacionalidad_ius_soli",
+    "d": "Persons born in Chilean territory are Chilean nationals by ius soli (Art. 10).",
+    "s": "Nacionalidad y Ciudadanía",
+    "e": [
+      "has",
+      "10",
+      "Los nacidos en el territorio de Chile"
+    ],
+    "line": 44
+  },
+  {
+    "n": "ciudadania_dieciocho_anos",
+    "d": "Chilean nationals acquire citizenship and voting rights at eighteen years of age (Art. 13).",
+    "s": "Nacionalidad y Ciudadanía",
+    "e": [
+      "has",
+      "13",
+      "hayan cumplido dieciocho años de edad"
+    ],
+    "line": 47
+  },
+  {
+    "n": "sufragio_obligatorio_y_secreto",
+    "d": "Voting is personal, equal, secret, and compulsory in elections and plebiscites, no longer voluntary (Art. 15).",
+    "s": "Nacionalidad y Ciudadanía",
+    "e": [
+      "and",
+      [
+        "has",
+        "15",
+        "el sufragio será personal, igualitario y secreto"
+      ],
+      [
+        "has",
+        "15",
+        "El sufragio será obligatorio en todas las elecciones y plebiscitos"
+      ],
+      [
+        "not",
+        [
+          "has",
+          "15",
+          "voluntario"
+        ]
+      ]
+    ],
+    "line": 50
+  },
+  {
+    "n": "vida_integridad_y_neuroderechos",
+    "d": "Right to life and physical and psychic integrity, with scientific and technological development safeguarding brain activity (Art. 19 N° 1).",
+    "s": "Derechos Fundamentales",
+    "e": [
+      "and",
+      [
+        "part",
+        "19",
+        "1º.- El derecho a la vida",
+        "2º.- La igualdad ante",
+        "El derecho a la vida y a la integridad física y psíquica de la persona"
+      ],
+      [
+        "part",
+        "19",
+        "1º.- El derecho a la vida",
+        "2º.- La igualdad ante",
+        "El desarrollo científico y tecnológico estará al servicio de las personas"
+      ]
+    ],
+    "line": 55
+  },
+  {
+    "n": "igualdad_ante_la_ley",
+    "d": "Equality before the law: in Chile there is no privileged person or group, and men and women are equal before the law (Art. 19 N° 2).",
+    "s": "Derechos Fundamentales",
+    "e": [
+      "and",
+      [
+        "part",
+        "19",
+        "2º.- La igualdad ante",
+        "3º.- La igual protección",
+        "En Chile no hay persona ni grupo privilegiados"
+      ],
+      [
+        "part",
+        "19",
+        "2º.- La igualdad ante",
+        "3º.- La igual protección",
+        "Hombres y mujeres son iguales ante la ley"
+      ]
+    ],
+    "line": 58
+  },
+  {
+    "n": "debido_proceso",
+    "d": "Equal protection of the law and due process: every judgment must rest on a rational, fair, legally conducted prior proceeding (Art. 19 N° 3).",
+    "s": "Derechos Fundamentales",
+    "e": [
+      "part",
+      "19",
+      "3º.- La igual protección",
+      "4º.- El respeto y protección",
+      "procedimiento y una investigación racionales y justos"
+    ],
+    "line": 61
+  },
+  {
+    "n": "privacidad_y_datos_personales",
+    "d": "Private life, personal honor, and personal data are constitutionally protected (Art. 19 N° 4).",
+    "s": "Derechos Fundamentales",
+    "e": [
+      "part",
+      "19",
+      "4º.- El respeto y protección",
+      "5º.- La inviolabilidad",
+      "la protección de sus datos personales"
+    ],
+    "line": 64
+  },
+  {
+    "n": "conciencia_y_expresion",
+    "d": "Freedom of conscience and worship, and freedom to emit opinion and inform without prior censorship (Art. 19 N° 6 and N° 12).",
+    "s": "Derechos Fundamentales",
+    "e": [
+      "and",
+      [
+        "part",
+        "19",
+        "6º.- La libertad de conciencia",
+        "7º.- El derecho a la libertad",
+        "La libertad de conciencia"
+      ],
+      [
+        "part",
+        "19",
+        "12º.- La libertad de emitir",
+        "13º.- El derecho a reunirse",
+        "sin censura previa"
+      ]
+    ],
+    "line": 67
+  },
+  {
+    "n": "medio_ambiente_libre",
+    "d": "Every person has the right to live in an environment free from contamination (Art. 19 N° 8).",
+    "s": "Derechos Fundamentales",
+    "e": [
+      "part",
+      "19",
+      "8º.- El derecho a vivir",
+      "9º.- El derecho a la protección",
+      "medio ambiente libre de contaminación"
+    ],
+    "line": 70
+  },
+  {
+    "n": "salud_educacion_y_seguridad_social",
+    "d": "Constitutional rights to health protection, education, and social security (Art. 19 N° 9, N° 10, and N° 18).",
+    "s": "Derechos Fundamentales",
+    "e": [
+      "and",
+      [
+        "part",
+        "19",
+        "9º.- El derecho a la protección",
+        "10º.- El derecho a la educación",
+        "derecho a la protección de la salud"
+      ],
+      [
+        "part",
+        "19",
+        "10º.- El derecho a la educación",
+        "11º.- La libertad de enseñanza",
+        "El derecho a la educación"
+      ],
+      [
+        "has",
+        "19",
+        "El derecho a la seguridad social"
+      ]
+    ],
+    "line": 73
+  },
+  {
+    "n": "reunion_y_asociacion",
+    "d": "Right to assemble peacefully without prior permission or arms, and right to associate without prior permission (Art. 19 N° 13 and N° 15).",
+    "s": "Derechos Fundamentales",
+    "e": [
+      "and",
+      [
+        "part",
+        "19",
+        "13º.- El derecho a reunirse",
+        "14º.- El derecho de presentar",
+        "reunirse pacíficamente sin permiso previo y sin armas"
+      ],
+      [
+        "has",
+        "19",
+        "El derecho de asociarse sin permiso previo"
+      ]
+    ],
+    "line": 76
+  },
+  {
+    "n": "derecho_de_propiedad",
+    "d": "Property in all its forms is protected; expropriation requires a law and full indemnity for patrimonial harm (Art. 19 N° 24).",
+    "s": "Derechos Fundamentales",
+    "e": [
+      "and",
+      [
+        "has",
+        "19",
+        "El derecho de propiedad en sus diversas especies"
+      ],
+      [
+        "has",
+        "19",
+        "tendrá siempre derecho a indemnización por el daño patrimonial efectivamente causado"
+      ]
+    ],
+    "line": 79
+  },
+  {
+    "n": "recurso_de_proteccion",
+    "d": "Anyone suffering arbitrary or illegal deprivation, disturbance, or threat to fundamental rights may petition the Court of Appeals (Art. 20).",
+    "s": "Derechos Fundamentales",
+    "e": [
+      "and",
+      [
+        "has",
+        "20",
+        "Corte de Apelaciones respectiva"
+      ],
+      [
+        "has",
+        "20",
+        "restablecer el imperio del derecho y asegurar la debida protección del afectado"
+      ]
+    ],
+    "line": 82
+  },
+  {
+    "n": "libertad_personal_y_amparo",
+    "d": "Personal liberty and individual security are backed by habeas corpus (recurso de amparo) for immediate judicial release (Art. 19 N° 7 and Art. 21).",
+    "s": "Derechos Fundamentales",
+    "e": [
+      "and",
+      [
+        "part",
+        "19",
+        "7º.- El derecho a la libertad",
+        "8º.- El derecho a vivir",
+        "derecho a la libertad personal y a la seguridad individual"
+      ],
+      [
+        "has",
+        "21",
+        "decretará su libertad inmediata"
+      ]
+    ],
+    "line": 85
+  },
+  {
+    "n": "gobierno_presidencial",
+    "d": "Government and administration of the State belong to the President of the Republic as Head of State (Art. 24).",
+    "s": "Gobierno y Estados de Excepción",
+    "e": [
+      "has",
+      "24",
+      "El gobierno y la administración del Estado corresponden al Presidente de la República, quien es el Jefe del Estado"
+    ],
+    "line": 90
+  },
+  {
+    "n": "mandato_y_no_reeleccion",
+    "d": "The President serves a four-year term and may not be re-elected for the immediately following term (Art. 25).",
+    "s": "Gobierno y Estados de Excepción",
+    "e": [
+      "and",
+      [
+        "has",
+        "25",
+        "por el término de cuatro años"
+      ],
+      [
+        "has",
+        "25",
+        "no podrá ser reelegido para el período siguiente"
+      ]
+    ],
+    "line": 93
+  },
+  {
+    "n": "estados_de_excepcion",
+    "d": "Constitutional states of exception are strictly enumerated, and particular measures affecting rights remain open to judicial review (Arts. 39 and 45).",
+    "s": "Gobierno y Estados de Excepción",
+    "e": [
+      "and",
+      [
+        "has",
+        "39",
+        "guerra externa o interna, conmoción interior, emergencia y calamidad pública"
+      ],
+      [
+        "has",
+        "45",
+        "siempre existirá la garantía de recurrir ante las autoridades judiciales"
+      ]
+    ],
+    "line": 96
+  },
+  {
+    "n": "congreso_bicameral",
+    "d": "The National Congress is bicameral, composed of the Chamber of Deputies and the Senate (Art. 46).",
+    "s": "Congreso Nacional",
+    "e": [
+      "has",
+      "46",
+      "El Congreso Nacional se compone de dos ramas: la Cámara de Diputados y el Senado"
+    ],
+    "line": 101
+  },
+  {
+    "n": "delegacion_legislativa_un_ano",
+    "d": "Delegated legislative authority (decretos con fuerza de ley) may never exceed one year (Art. 64).",
+    "s": "Congreso Nacional",
+    "e": [
+      "has",
+      "64",
+      "dictar disposiciones con fuerza de ley durante un plazo no superior a un año"
+    ],
+    "line": 104
+  },
+  {
+    "n": "quorum_leyes_especiales",
+    "d": "Constitutional interpretive laws require four-sevenths, while organic constitutional and qualified-quorum laws require an absolute majority (Art. 66).",
+    "s": "Congreso Nacional",
+    "e": [
+      "and",
+      [
+        "has",
+        "66",
+        "interpreten preceptos constitucionales necesitarán, para su aprobación, modificación o derogación, de las cuatro séptimas partes"
+      ],
+      [
+        "has",
+        "66",
+        "ley orgánica constitucional y las leyes de quórum calificado se establecerán, modificarán o derogarán por la mayoría absoluta"
+      ]
+    ],
+    "line": 107
+  },
+  {
+    "n": "presupuesto_sesenta_dias",
+    "d": "If Congress does not dispatch the Budget Bill within sixty days of submission, the President's bill takes effect (Art. 67).",
+    "s": "Congreso Nacional",
+    "e": [
+      "has",
+      "67",
+      "si el Congreso no lo despachare dentro de los sesenta días contados desde su presentación, regirá el proyecto presentado por el Presidente de la República"
+    ],
+    "line": 110
+  },
+  {
+    "n": "independencia_judicial",
+    "d": "Adjudication belongs exclusively to courts established by law; neither the President nor Congress may exercise judicial functions (Art. 76).",
+    "s": "Poder Judicial y Órganos Autónomos",
+    "e": [
+      "and",
+      [
+        "has",
+        "76",
+        "pertenece exclusivamente a los tribunales establecidos por la ley"
+      ],
+      [
+        "has",
+        "76",
+        "Ni el Presidente de la República ni el Congreso pueden, en caso alguno, ejercer funciones judiciales"
+      ]
+    ],
+    "line": 115
+  },
+  {
+    "n": "ministerio_publico_autonomo",
+    "d": "An autonomous, hierarchical Ministerio Público exclusively directs criminal investigations and may never exercise judicial functions (Art. 83).",
+    "s": "Poder Judicial y Órganos Autónomos",
+    "e": [
+      "and",
+      [
+        "has",
+        "83",
+        "Un organismo autónomo, jerarquizado, con el nombre de Ministerio Público"
+      ],
+      [
+        "has",
+        "83",
+        "En caso alguno podrá ejercer funciones jurisdiccionales"
+      ]
+    ],
+    "line": 118
+  },
+  {
+    "n": "tribunal_constitucional",
+    "d": "The Constitutional Court consists of ten irremovable members serving nine-year non-renewable terms (Art. 92).",
+    "s": "Poder Judicial y Órganos Autónomos",
+    "e": [
+      "and",
+      [
+        "has",
+        "92",
+        "Habrá un Tribunal Constitucional integrado por diez miembros"
+      ],
+      [
+        "has",
+        "92",
+        "Los miembros del Tribunal Constitucional serán inamovibles"
+      ]
+    ],
+    "line": 121
+  },
+  {
+    "n": "contraloria_autonoma",
+    "d": "An autonomous Contraloría General de la República controls the legality of administrative acts and audits public funds (Art. 98).",
+    "s": "Poder Judicial y Órganos Autónomos",
+    "e": [
+      "has",
+      "98",
+      "Un organismo autónomo con el nombre de Contraloría General de la República ejercerá el control de la legalidad de los actos de la Administración"
+    ],
+    "line": 124
+  },
+  {
+    "n": "fuerzas_armadas_obedientes",
+    "d": "The Armed Forces and Carabineros, as armed bodies, are essentially obedient and non-deliberative (Art. 101).",
+    "s": "Poder Judicial y Órganos Autónomos",
+    "e": [
+      "has",
+      "101",
+      "son esencialmente obedientes y no deliberantes"
+    ],
+    "line": 127
+  },
+  {
+    "n": "banco_central_autonomo",
+    "d": "The Central Bank is an autonomous technical body with its own patrimony (Art. 108).",
+    "s": "Poder Judicial y Órganos Autónomos",
+    "e": [
+      "has",
+      "108",
+      "un organismo autónomo, con patrimonio propio, de carácter técnico, denominado Banco Central"
+    ],
+    "line": 130
+  },
+  {
+    "n": "quorum_reforma_cuatro_septimos",
+    "d": "Constitutional amendments require four-sevenths of sitting deputies and senators in each Chamber, not two-thirds (Art. 127).",
+    "s": "Reforma Constitucional",
+    "e": [
+      "and",
+      [
+        "has",
+        "127",
+        "cuatro séptimas partes de los diputados y senadores en ejercicio"
+      ],
+      [
+        "not",
+        [
+          "has",
+          "127",
+          "dos terceras partes"
+        ]
+      ]
+    ],
+    "line": 135
+  },
+  {
+    "n": "veto_y_plebiscito_reforma",
+    "d": "If the President rejects a reform and both Chambers insist by two-thirds, the President must promulgate it or call a plebiscite (Art. 128).",
+    "s": "Reforma Constitucional",
+    "e": [
+      "and",
+      [
+        "has",
+        "128",
+        "insistieren en su totalidad por las dos terceras partes"
+      ],
+      [
+        "has",
+        "128",
+        "a menos que consulte a la ciudadanía mediante plebiscito"
+      ]
+    ],
+    "line": 138
+  }
+]

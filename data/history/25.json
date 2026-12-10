@@ -1,0 +1,92 @@
+{
+ "id": "25",
+ "title": "Artículo 25",
+ "chapter_key": "CapIV",
+ "chapter_title": "Capítulo IV — GOBIERNO",
+ "sub_title": "Presidente de la República",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "25",
+ "adopted": "Artículo 25.- Para ser elegido Presidente de la República se requiere haber nacido en el territorio de Chile, tener cumplidos cuarenta años de edad y poseer las demás calidades necesarias para ser ciudadano con derecho a sufragio.\nEl Presidente de la República durará en el ejercicio de sus funciones por el término de ocho años y no podrá ser reelegido para el período siguiente.\nEl Presidente de la República no podrá salir del territorio nacional por más de treinta días ni en los últimos noventa días de su período, sin acuerdo del Senado.\nEn todo caso, el Presidente de la República comunicará con la debida anticipación al Senado su decisión de ausentarse del territorio y los motivos que la justifican.",
+ "today": "Artículo 25.- Para ser elegido Presidente de la República se requiere tener la nacionalidad chilena de acuerdo a lo dispuesto en los números 1º ó 2º del artículo 10; tener cumplidos treinta y cinco años de edad y poseer las demás calidades necesarias para ser ciudadano con derecho a sufragio.\nEl Presidente de la República durará en el ejercicio de sus funciones por el término de cuatro años y no podrá ser reelegido para el período siguiente.\nEl Presidente de la República no podrá salir del territorio nacional por más de treinta días ni a contar del día señalado en el inciso primero del artículo siguiente, sin acuerdo del Senado.\nEn todo caso, el Presidente de la República comunicará con la debida anticipación al Senado su decisión de ausentarse del territorio y los motivos que la justifican.",
+ "edit_count": 5,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19295,
+    "label": "Ley 19295",
+    "sec": ""
+   },
+   "date": "1994-03-04",
+   "day": 19940304,
+   "op": "splice",
+   "pos": 326,
+   "old": "ocho",
+   "new": "seis"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 72,
+   "old": "haber nacido en el territorio de Chile, tener cumplidos cuarenta",
+   "new": "tener la nacionalidad chilena de acuerdo a lo dispuesto en los números 1º ó 3º del artículo 10; tener cumplidos treinta y cinco"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 394,
+   "old": "seis",
+   "new": "cuatro"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 151,
+   "old": "3",
+   "new": "2"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20515,
+    "label": "Ley 20515",
+    "sec": ""
+   },
+   "date": "2011-07-04",
+   "day": 20110704,
+   "op": "splice",
+   "pos": 561,
+   "old": "en los últimos noventa días de su período",
+   "new": "a contar del día señalado en el inciso primero del artículo siguiente"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 25° D.O. | 24.10.1980 | LEY N° 20.050 Art. 1° | N° 13 D.O. 26.08.2005",
+  "LEY N° 19.295 Art. único | D.O. 04.03.1994",
+  "CPR Art. 25° D.O. | 24.10.1980",
+  "Ley 20515 | Art. ÚNICO Nº 1 | D.O. 04.07.2011"
+ ],
+ "footnotes_today": []
+}

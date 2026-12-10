@@ -1,0 +1,28 @@
+{
+ "id": "PFinal",
+ "title": "Artículo Final (1980–2005)",
+ "chapter_key": "Pre2005",
+ "chapter_title": "Disposiciones derogadas antes del Decreto 100 (2005)",
+ "sub_title": "Capítulo XIV — Reforma de la Constitución",
+ "is_trans": false,
+ "in_242302": false,
+ "pre2005_key": "Final",
+ "adopted": "Artículo final.- La presente Constitución entrará en vigencia seis meses después de ser aprobada mediante plebiscito, con excepción de las disposiciones transitorias novena y vigésimatercera que tendrán vigor desde la fecha de esa aprobación. Su texto oficial será el que consta en este decreto ley.\nUn decreto ley determinará la oportunidad en la cual se efectuará el señalado plebiscito, así como las normas a que él se sujetará, debiendo establecer las reglas que aseguren el sufragio personal, igualitario y secreto y, para los nacionales, obligatorio.\nLa norma contenida en el inciso anterior entrará en vigencia desde la fecha de publicación del presente texto constitucional.",
+ "today": null,
+ "edit_count": 1,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "omit"
+  }
+ ],
+ "notes_today": [],
+ "footnotes_today": []
+}

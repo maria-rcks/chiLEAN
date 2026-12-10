@@ -1,0 +1,131 @@
+{
+ "id": "T13",
+ "title": "Disposición Transitoria 13ª",
+ "chapter_key": "Transitorias",
+ "chapter_title": "Disposiciones Transitorias",
+ "sub_title": "",
+ "is_trans": true,
+ "in_242302": true,
+ "pre2005_key": "T42",
+ "adopted": null,
+ "today": "DECIMOTERCERA.- El Senado estará integrado únicamente por senadores electos en conformidad con el artículo 49 de la Constitución Política de la República y la Ley Orgánica Constitucional sobre Votaciones Populares y Escrutinios actualmente vigentes.\nLas modificaciones a la Ley Orgánica Constitucional sobre Votaciones Populares y Escrutinios que digan relación con el número de senadores y diputados, las circunscripciones y distritos existentes, y el sistema electoral vigente, requerirán del voto conforme de las cuatro séptimas partes de los diputados y senadores en ejercicio.",
+ "edit_count": 8,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "create",
+   "new": "Cuadragésimasegunda. El Senado estará integrado únicamente por senadores electos en conformidad con el artículo 45 de la Constitución Política de la República y la Ley Orgánica Constitucional sobre Votaciones Populares y Escrutinios actualmente vigentes.\nLas modificaciones a la referida Ley Orgánica sobre Votaciones Populares y Escrutinios que digan relación con el número de senadores, las circunscripciones existentes, y el sistema electoral vigente, requerirán del voto conforme de las tres quintas partes de los diputados y senadores en ejercicio.Los senadores en actual ejercicio incorporados o designados en conformidad a las letras a), b), c), d), e) y f) del artículo 45 que se derogan, continuarán desempeñando sus funciones hasta el 10 de marzo de 2006."
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 0,
+   "old": "Cuadragésimasegunda.",
+   "new": "DECIMOTERCERA.-"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 111,
+   "old": "5",
+   "new": "9"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 686,
+   "old": "5",
+   "new": "9"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20725,
+    "label": "Ley 20725",
+    "sec": ""
+   },
+   "date": "2014-02-15",
+   "day": 20140215,
+   "op": "splice",
+   "pos": 281,
+   "old": "referida Ley Orgánica ",
+   "new": "Ley Orgánica Constitucional "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20725,
+    "label": "Ley 20725",
+    "sec": ""
+   },
+   "date": "2014-02-15",
+   "day": 20140215,
+   "op": "splice",
+   "pos": 398,
+   "old": ", las circunscripciones ",
+   "new": " y diputados, las circunscripciones y distritos "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20725,
+    "label": "Ley 20725",
+    "sec": ""
+   },
+   "date": "2014-02-15",
+   "day": 20140215,
+   "op": "splice",
+   "pos": 589,
+   "old": "Los senadores en actual ejercicio incorporados o designados en conformidad a las letras a), b), c), d), e) y f) del artículo 49 que se derogan, continuarán desempeñando sus funciones hasta el 10 de marzo de 2006.",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21481,
+    "label": "Ley 21481",
+    "sec": ""
+   },
+   "date": "2022-08-23",
+   "day": 20220823,
+   "op": "splice",
+   "pos": 527,
+   "old": "tres quint",
+   "new": "cuatro séptim"
+  }
+ ],
+ "notes_today": [
+  "CPR CUADRAGESIMO SEGUNDA | DISPOSICION TRANSITORIA. | LEY N° 20.050 Art. 1° N° | 54 D.O. 26.08.2005",
+  "Ley 20725 | Art. ÚNICO Nº 2 | D.O. 15.02.2014",
+  "Ley 21481 | Art. único N° 4 | D.O. 23.08.2022"
+ ],
+ "footnotes_today": []
+}

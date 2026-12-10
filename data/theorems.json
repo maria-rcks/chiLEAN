@@ -1,0 +1,3466 @@
+{
+  "lean_files": 47,
+  "total_lines": 7397,
+  "hand_lines": 3876,
+  "generated_lines": 3521,
+  "theorem_decls": 225,
+  "cite_decls": 92,
+  "test_decls": 36,
+  "bill_fits_decls": 8,
+  "total_checked_statements": 361,
+  "items": [
+    {
+      "kind": "cite",
+      "name": "a15_compulsory_1980",
+      "ns": "Carta.Cases.CompulsoryVote",
+      "art": "15",
+      "day": 19800811,
+      "quote": "obligatorio",
+      "file": "LeanCarta/Cases/CompulsoryVote.lean",
+      "line": 23,
+      "doc": "Original 1980 Art. 15 established compulsory voting for citizens.",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "a15_compulsory_2026_word",
+      "ns": "Carta.Cases.CompulsoryVote",
+      "art": "15",
+      "day": 20260416,
+      "quote": "obligatorio",
+      "file": "LeanCarta/Cases/CompulsoryVote.lean",
+      "line": 42,
+      "doc": "Verbatim `\"obligatorio\"` witness in Art. 15 on 2026-04-16.",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "t23_voluntary_2009",
+      "ns": "Carta.Cases.CompulsoryVote",
+      "art": "T23",
+      "day": 20090404,
+      "quote": "voluntariedad del voto",
+      "file": "LeanCarta/Cases/CompulsoryVote.lean",
+      "line": 45,
+      "doc": "Disposición Transitoria 23ª (inserted 2009-04-04) governs voluntary voting.",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "t23_voluntary_2026",
+      "ns": "Carta.Cases.CompulsoryVote",
+      "art": "T23",
+      "day": 20260416,
+      "quote": "voluntariedad del voto",
+      "file": "LeanCarta/Cases/CompulsoryVote.lean",
+      "line": 48,
+      "doc": "Yet T23 remains in force verbatim on 2026-04-16, still referencing voluntary voting.",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "t23_targets_a15_2026",
+      "ns": "Carta.Cases.CompulsoryVote",
+      "art": "T23",
+      "day": 20260416,
+      "quote": "artículos 15 y 18",
+      "file": "LeanCarta/Cases/CompulsoryVote.lean",
+      "line": 51,
+      "doc": "T23 explicitly targets Art. 15 (and Art. 18) on 2026-04-16.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "three_regimes",
+      "ns": "Carta.Cases.CompulsoryVote",
+      "file": "LeanCarta/Cases/CompulsoryVote.lean",
+      "line": 65,
+      "doc": "The three suffrage regimes of Art. 15 across 1980, 2015, and 2026: compulsory (true), voluntary (false), and compulsory again (true).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "compulsory_era_one",
+      "ns": "Carta.Cases.CompulsoryVote",
+      "file": "LeanCarta/Cases/CompulsoryVote.lean",
+      "line": 72,
+      "doc": "Every single day from 1980-08-11 through 2009-04-03 had compulsory voting under Art. 15.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "voluntary_era",
+      "ns": "Carta.Cases.CompulsoryVote",
+      "file": "LeanCarta/Cases/CompulsoryVote.lean",
+      "line": 85,
+      "doc": "Every single day from 2009-04-04 through 2023-01-03 had voluntary voting under Art. 15.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "compulsory_era_two",
+      "ns": "Carta.Cases.CompulsoryVote",
+      "file": "LeanCarta/Cases/CompulsoryVote.lean",
+      "line": 93,
+      "doc": "Every single day from 2023-01-04 onward has compulsory voting under Art. 15.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "t23_contradicts_a15",
+      "ns": "Carta.Cases.CompulsoryVote",
+      "file": "LeanCarta/Cases/CompulsoryVote.lean",
+      "line": 103,
+      "doc": "On 2026-04-16, Art. 15 mandates compulsory voting while active Disposición Transitoria 23ª still purports to govern `\"voluntariedad del voto\"` in `\"artículos 15 y 18\"`.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "contradiction_persists_since_2023",
+      "ns": "Carta.Cases.CompulsoryVote",
+      "file": "LeanCarta/Cases/CompulsoryVote.lean",
+      "line": 112,
+      "doc": "The Art. 15 / T23 contradiction has held on every single day since 2023-01-04.",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "a130_plebiscite_2020",
+      "ns": "Carta.Cases.ConstituentRemnants",
+      "art": "130",
+      "day": 20260416,
+      "quote": "25 de octubre de 2020",
+      "file": "LeanCarta/Cases/ConstituentRemnants.lean",
+      "line": 26,
+      "doc": "Art. 130 still calls the entry plebiscite for 25 October 2020 on 2026-04-16.",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "a142_convencion",
+      "ns": "Carta.Cases.ConstituentRemnants",
+      "art": "142",
+      "day": 20260416,
+      "quote": "Convención",
+      "file": "LeanCarta/Cases/ConstituentRemnants.lean",
+      "line": 29,
+      "doc": "Art. 142 still regulates the constitutional plebiscite for the dissolved Convención.",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "a144_consejo_2023",
+      "ns": "Carta.Cases.ConstituentRemnants",
+      "art": "144",
+      "day": 20260416,
+      "quote": "7 de mayo de 2023",
+      "file": "LeanCarta/Cases/ConstituentRemnants.lean",
+      "line": 32,
+      "doc": "Art. 144 still calls the election of the Consejo Constitucional for 7 May 2023.",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "a159_plebiscite_2023",
+      "ns": "Carta.Cases.ConstituentRemnants",
+      "art": "159",
+      "day": 20260416,
+      "quote": "17 de diciembre de 2023",
+      "file": "LeanCarta/Cases/ConstituentRemnants.lean",
+      "line": 35,
+      "doc": "Art. 159 still schedules the exit plebiscite for 17 December 2023.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "chapterXV_decomposition",
+      "ns": "Carta.Cases.ConstituentRemnants",
+      "file": "LeanCarta/Cases/ConstituentRemnants.lean",
+      "line": 59,
+      "doc": "Chapter XV is the exact concatenation of the 3 permanent articles and the 32 expired ones.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "thirty_two_expired_articles",
+      "ns": "Carta.Cases.ConstituentRemnants",
+      "file": "LeanCarta/Cases/ConstituentRemnants.lean",
+      "line": 67,
+      "doc": "All 32 constituent-process articles (Arts. 130–161) remain active on 2026-04-16.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "share_of_chapterXV",
+      "ns": "Carta.Cases.ConstituentRemnants",
+      "file": "LeanCarta/Cases/ConstituentRemnants.lean",
+      "line": 73,
+      "doc": "Expired constituent articles comprise over 91% of Chapter XV (32 of 35 = 91.4%).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "exact_article_counts",
+      "ns": "Carta.Cases.ConstituentRemnants",
+      "file": "LeanCarta/Cases/ConstituentRemnants.lean",
+      "line": 78,
+      "doc": "Exact breakdown of Chapter XV's 35 articles: 3 permanent, 14 from Process 1, 18 from Process 2.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "byte_share_of_chapterXV",
+      "ns": "Carta.Cases.ConstituentRemnants",
+      "file": "LeanCarta/Cases/ConstituentRemnants.lean",
+      "line": 92,
+      "doc": "By text volume, expired constituent rules account for over 95% of Chapter XV (75,019 of 78,478 bytes = 95.6%), dwarfing the 3,459 bytes of permanent amendment rules.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "lifecycle_bounds",
+      "ns": "Carta.Cases.ConstituentRemnants",
+      "file": "LeanCarta/Cases/ConstituentRemnants.lean",
+      "line": 101,
+      "doc": "None of the 32 articles existed before Ley 21.200 (2019-12-24), and none has been modified or repealed since 2023-11-07.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "a42_no_thirty_days_pre2024",
+      "ns": "Carta.Cases.EmergencyLoop",
+      "file": "LeanCarta/Cases/EmergencyLoop.lean",
+      "line": 31,
+      "doc": "Before Ley 21.654 (2024-01-18), Art. 42 did not mention 30-day renewal periods.",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "a42_thirty_days_2024",
+      "ns": "Carta.Cases.EmergencyLoop",
+      "art": "42",
+      "day": 20240119,
+      "quote": "treinta días",
+      "file": "LeanCarta/Cases/EmergencyLoop.lean",
+      "line": 36,
+      "doc": "On 2024-01-19, Ley 21.654 introduced 30-day renewal periods in Art. 42.",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "a42_thirty_days_2026",
+      "ns": "Carta.Cases.EmergencyLoop",
+      "art": "42",
+      "day": 20260416,
+      "quote": "treinta días",
+      "file": "LeanCarta/Cases/EmergencyLoop.lean",
+      "line": 43,
+      "doc": "On 2026-04-16, the 30-day renewal clause remains in force verbatim.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "a42_thirty_days_since_2024",
+      "ns": "Carta.Cases.EmergencyLoop",
+      "file": "LeanCarta/Cases/EmergencyLoop.lean",
+      "line": 50,
+      "doc": "Art. 42 has preserved 30-day renewals on every day since 2024-01-19.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "unbounded_duration",
+      "ns": "Carta.Cases.EmergencyLoop",
+      "file": "LeanCarta/Cases/EmergencyLoop.lean",
+      "line": 81,
+      "doc": "No constitutional ceiling exists: for every finite horizon of days, some number `k` of congressional renewals under the 30-day rule meets or exceeds it.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "all_regimes_unbounded",
+      "ns": "Carta.Cases.EmergencyLoop",
+      "file": "LeanCarta/Cases/EmergencyLoop.lean",
+      "line": 86,
+      "doc": "The pre-2024 15-day rule and the exact piecewise Ley 21.654 rule are equally unbounded.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "exact_year_votes_halved",
+      "ns": "Carta.Cases.EmergencyLoop",
+      "file": "LeanCarta/Cases/EmergencyLoop.lean",
+      "line": 98,
+      "doc": "Covering a 365-day year takes 24 extensions under the 15-day rule (23 gives 360 < 365; 24 gives 375 ≥ 365) vs. 12 extensions under the 30-day rule (11 gives 360 < 365; 12 gives 390 ≥ 365) — cutting annual votes exactly in half.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "steady_state_halving",
+      "ns": "Carta.Cases.EmergencyLoop",
+      "file": "LeanCarta/Cases/EmergencyLoop.lean",
+      "line": 107,
+      "doc": "Steady-state halving identity: `m` extensions of 30 days cover the exact same days as `2 * m + 1` extensions of 15 days, and in the piecewise statutory rule any ongoing emergency past the 6th renewal (`k ≥ 4`) adds 360 days every 12 votes instead of 24.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "monotone_duration",
+      "ns": "Carta.Cases.EmergencyLoop",
+      "file": "LeanCarta/Cases/EmergencyLoop.lean",
+      "line": 115,
+      "doc": "Cumulative emergency duration is monotone (and strictly increasing) in the number of renewals.",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "a66_four_sevenths_today",
+      "ns": "Carta.Cases.QuorumParity",
+      "art": "66",
+      "day": 20260416,
+      "quote": "cuatro séptimas partes",
+      "file": "LeanCarta/Cases/QuorumParity.lean",
+      "line": 24,
+      "doc": "Art. 66 on 2026-04-16 sets a 4/7 quorum for laws interpreting constitutional provisions.",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "a127_four_sevenths_today",
+      "ns": "Carta.Cases.QuorumParity",
+      "art": "127",
+      "day": 20260416,
+      "quote": "cuatro séptimas partes",
+      "file": "LeanCarta/Cases/QuorumParity.lean",
+      "line": 39,
+      "doc": "Art. 127 on 2026-04-16 requires 4/7 of sitting deputies and senators for any reform.",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "a127_four_sevenths_2022",
+      "ns": "Carta.Cases.QuorumParity",
+      "art": "127",
+      "day": 20220823,
+      "quote": "cuatro séptimas partes",
+      "file": "LeanCarta/Cases/QuorumParity.lean",
+      "line": 42,
+      "doc": "Art. 127 on the day Ley 21.481 took effect (2022-08-23).",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "a127_three_fifths_pre2022",
+      "ns": "Carta.Cases.QuorumParity",
+      "art": "127",
+      "day": 20220822,
+      "quote": "tres quintas partes",
+      "file": "LeanCarta/Cases/QuorumParity.lean",
+      "line": 45,
+      "doc": "The day before Ley 21.481 (2022-08-22), Art. 127 required 3/5 for general reforms.",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "a127_two_thirds_pre2022",
+      "ns": "Carta.Cases.QuorumParity",
+      "art": "127",
+      "day": 20220822,
+      "quote": "dos terceras partes",
+      "file": "LeanCarta/Cases/QuorumParity.lean",
+      "line": 48,
+      "doc": "The day before Ley 21.481 (2022-08-22), Art. 127 required 2/3 for entrenched chapters.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "supermajorities_abolished",
+      "ns": "Carta.Cases.QuorumParity",
+      "file": "LeanCarta/Cases/QuorumParity.lean",
+      "line": 51,
+      "doc": "Neither the 2/3 nor the 3/5 constitutional supermajority survives in Art. 127 today.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "a127_four_sevenths_since_2022",
+      "ns": "Carta.Cases.QuorumParity",
+      "file": "LeanCarta/Cases/QuorumParity.lean",
+      "line": 57,
+      "doc": "Art. 127 has continuously fixed constitutional reform at 4/7 on every day since 2022-08-23.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "minVotes_spec",
+      "ns": "Carta.Cases.QuorumParity",
+      "file": "LeanCarta/Cases/QuorumParity.lean",
+      "line": 86,
+      "doc": "Soundness and optimality of `minVotes`: for any positive denominator `den`, `minVotes num den seats` is the least natural number `v` with `den * v ≥ num * seats`.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "reform_equals_loc",
+      "ns": "Carta.Cases.QuorumParity",
+      "file": "LeanCarta/Cases/QuorumParity.lean",
+      "line": 105,
+      "doc": "Reform quorum (Art. 127) equals the 4/7 quorum (Art. 66 interpretive laws today; LOCs during 2022-08-23..2023-01-26) for every chamber size.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "camara_parity",
+      "ns": "Carta.Cases.QuorumParity",
+      "file": "LeanCarta/Cases/QuorumParity.lean",
+      "line": 109,
+      "doc": "Chamber of Deputies (155 seats): 4/7 requires 89 votes vs. 104 under 2/3 (−15 votes).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "senado_parity",
+      "ns": "Carta.Cases.QuorumParity",
+      "file": "LeanCarta/Cases/QuorumParity.lean",
+      "line": 112,
+      "doc": "Senate (50 seats): 4/7 requires 29 votes vs. 34 under 2/3 (−5 votes).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "chamber_vote_drops",
+      "ns": "Carta.Cases.QuorumParity",
+      "file": "LeanCarta/Cases/QuorumParity.lean",
+      "line": 115,
+      "doc": "Exact vote drops from the abolished 2/3 supermajority to 4/7 in both chambers.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "two_thirds_gt_four_sevenths",
+      "ns": "Carta.Cases.QuorumParity",
+      "file": "LeanCarta/Cases/QuorumParity.lean",
+      "line": 120,
+      "doc": "For every chamber of at least 42 seats, 2/3 strictly exceeds 4/7.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "zero_extra_rigidity",
+      "ns": "Carta.Cases.QuorumParity",
+      "file": "LeanCarta/Cases/QuorumParity.lean",
+      "line": 131,
+      "doc": "Post-2022 constitutional reform adds zero votes of extra rigidity over a 4/7 statute, whereas pre-2022 2/3 entrenchment strictly exceeded 4/7 for every chamber with `≥ 42` seats.",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "a65_seguridad_social",
+      "ns": "Carta.Cases.TransitoryBypass",
+      "art": "65",
+      "day": 20260416,
+      "quote": "seguridad social",
+      "file": "LeanCarta/Cases/TransitoryBypass.lean",
+      "line": 33,
+      "doc": "Verbatim `\"seguridad social\"` witness in Art. 65 on 2026-04-16.",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "a127_motion",
+      "ns": "Carta.Cases.TransitoryBypass",
+      "art": "127",
+      "day": 20260416,
+      "quote": "moción",
+      "file": "LeanCarta/Cases/TransitoryBypass.lean",
+      "line": 36,
+      "doc": "Art. 127 inc. 1 permits constitutional reforms to be initiated by parliamentary `\"moción\"`.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "a127_omits_inciso_cuarto",
+      "ns": "Carta.Cases.TransitoryBypass",
+      "file": "LeanCarta/Cases/TransitoryBypass.lean",
+      "line": 47,
+      "doc": "Art. 127 never mentions Art. 65 `\"inciso cuarto\"`.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "bypass_text_witnessed",
+      "ns": "Carta.Cases.TransitoryBypass",
+      "file": "LeanCarta/Cases/TransitoryBypass.lean",
+      "line": 64,
+      "doc": "All three textual elements of the bypass stand together in the live 2026-04-16 Constitution.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "ordinary_blocked_without_president",
+      "ns": "Carta.Cases.TransitoryBypass",
+      "file": "LeanCarta/Cases/TransitoryBypass.lean",
+      "line": 131,
+      "doc": "No parliamentary motion on an Art. 65 exclusive subject (e.g. social security) can be enacted as an ordinary law, regardless of vote counts — even with unanimity (155 / 50).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "president_enacts_ordinary",
+      "ns": "Carta.Cases.TransitoryBypass",
+      "file": "LeanCarta/Cases/TransitoryBypass.lean",
+      "line": 138,
+      "doc": "By contrast, a presidential message on the same exclusive subject succeeds as an ordinary law once it clears absolute majority (78 deputies, 26 senators).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "transitory_bypasses_art65",
+      "ns": "Carta.Cases.TransitoryBypass",
+      "file": "LeanCarta/Cases/TransitoryBypass.lean",
+      "line": 146,
+      "doc": "Structural bypass theorem: the exact same parliamentary motion on `exclusiveMateria` that is unconditionally blocked as an ordinary law becomes constitutionally enactable as a transitory reform under Art. 127 whenever both chambers meet the 4/7 quorum (89 / 29).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "transitory_bypass_pre2022_threshold",
+      "ns": "Carta.Cases.TransitoryBypass",
+      "file": "LeanCarta/Cases/TransitoryBypass.lean",
+      "line": 155,
+      "doc": "Even under the stricter pre-2022 3/5 quorum (93 deputies, 30 senators) in force when T39 (2020) and T50 (2021) passed, the Art. 127 bypass succeeded without the President.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "bypass_vote_margin",
+      "ns": "Carta.Cases.TransitoryBypass",
+      "file": "LeanCarta/Cases/TransitoryBypass.lean",
+      "line": 163,
+      "doc": "After Ley 21.481 (4/7 quorum), bypassing presidential exclusive initiative costs just 11 extra deputies (89 vs. 78) and 3 extra senators (29 vs. 26), whereas even a unanimous 155–50 ordinary parliamentary motion remains constitutionally blocked.",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "personas_libres_e_iguales",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 21,
+      "doc": "People are born free and equal in dignity and rights (no longer \"Los hombres\"), and the family is the fundamental nucleus of society (Art. 1).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "estado_unitario",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 24,
+      "doc": "Chile is a unitary State with functionally and territorially decentralized administration (Art. 3).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "republica_democratica",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 27,
+      "doc": "Chile is a democratic republic (Art. 4).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "soberania_y_derechos_humanos",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 30,
+      "doc": "Sovereignty resides in the Nation and is limited by essential human rights under the Constitution and ratified treaties in force (Art. 5).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "supremacia_y_juridicidad",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 33,
+      "doc": "State organs must submit to the Constitution, and any ultra vires act, even under extraordinary circumstances, is void (Arts. 6 and 7).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "probidad_y_publicidad",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 36,
+      "doc": "Public office requires strict probity, and acts and resolutions of State organs are public unless a qualified-quorum law sets secrecy (Art. 8).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "terrorismo_contrario_a_ddhh",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 39,
+      "doc": "Terrorism in any form is by essence contrary to human rights (Art. 9).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "nacionalidad_ius_soli",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 44,
+      "doc": "Persons born in Chilean territory are Chilean nationals by ius soli (Art. 10).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "ciudadania_dieciocho_anos",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 47,
+      "doc": "Chilean nationals acquire citizenship and voting rights at eighteen years of age (Art. 13).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "sufragio_obligatorio_y_secreto",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 50,
+      "doc": "Voting is personal, equal, secret, and compulsory in elections and plebiscites, no longer voluntary (Art. 15).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "vida_integridad_y_neuroderechos",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 55,
+      "doc": "Right to life and physical and psychic integrity, with scientific and technological development safeguarding brain activity (Art. 19 N° 1).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "igualdad_ante_la_ley",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 58,
+      "doc": "Equality before the law: in Chile there is no privileged person or group, and men and women are equal before the law (Art. 19 N° 2).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "debido_proceso",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 61,
+      "doc": "Equal protection of the law and due process: every judgment must rest on a rational, fair, legally conducted prior proceeding (Art. 19 N° 3).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "privacidad_y_datos_personales",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 64,
+      "doc": "Private life, personal honor, and personal data are constitutionally protected (Art. 19 N° 4).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "conciencia_y_expresion",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 67,
+      "doc": "Freedom of conscience and worship, and freedom to emit opinion and inform without prior censorship (Art. 19 N° 6 and N° 12).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "medio_ambiente_libre",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 70,
+      "doc": "Every person has the right to live in an environment free from contamination (Art. 19 N° 8).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "salud_educacion_y_seguridad_social",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 73,
+      "doc": "Constitutional rights to health protection, education, and social security (Art. 19 N° 9, N° 10, and N° 18).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "reunion_y_asociacion",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 76,
+      "doc": "Right to assemble peacefully without prior permission or arms, and right to associate without prior permission (Art. 19 N° 13 and N° 15).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "derecho_de_propiedad",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 79,
+      "doc": "Property in all its forms is protected; expropriation requires a law and full indemnity for patrimonial harm (Art. 19 N° 24).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "recurso_de_proteccion",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 82,
+      "doc": "Anyone suffering arbitrary or illegal deprivation, disturbance, or threat to fundamental rights may petition the Court of Appeals (Art. 20).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "libertad_personal_y_amparo",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 85,
+      "doc": "Personal liberty and individual security are backed by habeas corpus (recurso de amparo) for immediate judicial release (Art. 19 N° 7 and Art. 21).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "gobierno_presidencial",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 90,
+      "doc": "Government and administration of the State belong to the President of the Republic as Head of State (Art. 24).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "mandato_y_no_reeleccion",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 93,
+      "doc": "The President serves a four-year term and may not be re-elected for the immediately following term (Art. 25).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "estados_de_excepcion",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 96,
+      "doc": "Constitutional states of exception are strictly enumerated, and particular measures affecting rights remain open to judicial review (Arts. 39 and 45).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "congreso_bicameral",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 101,
+      "doc": "The National Congress is bicameral, composed of the Chamber of Deputies and the Senate (Art. 46).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "delegacion_legislativa_un_ano",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 104,
+      "doc": "Delegated legislative authority (decretos con fuerza de ley) may never exceed one year (Art. 64).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "quorum_leyes_especiales",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 107,
+      "doc": "Constitutional interpretive laws require four-sevenths, while organic constitutional and qualified-quorum laws require an absolute majority (Art. 66).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "presupuesto_sesenta_dias",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 110,
+      "doc": "If Congress does not dispatch the Budget Bill within sixty days of submission, the President's bill takes effect (Art. 67).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "independencia_judicial",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 115,
+      "doc": "Adjudication belongs exclusively to courts established by law; neither the President nor Congress may exercise judicial functions (Art. 76).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "ministerio_publico_autonomo",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 118,
+      "doc": "An autonomous, hierarchical Ministerio Público exclusively directs criminal investigations and may never exercise judicial functions (Art. 83).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "tribunal_constitucional",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 121,
+      "doc": "The Constitutional Court consists of ten irremovable members serving nine-year non-renewable terms (Art. 92).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "contraloria_autonoma",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 124,
+      "doc": "An autonomous Contraloría General de la República controls the legality of administrative acts and audits public funds (Art. 98).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "fuerzas_armadas_obedientes",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 127,
+      "doc": "The Armed Forces and Carabineros, as armed bodies, are essentially obedient and non-deliberative (Art. 101).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "banco_central_autonomo",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 130,
+      "doc": "The Central Bank is an autonomous technical body with its own patrimony (Art. 108).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "quorum_reforma_cuatro_septimos",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 135,
+      "doc": "Constitutional amendments require four-sevenths of sitting deputies and senators in each Chamber, not two-thirds (Art. 127).",
+      "generated": false
+    },
+    {
+      "kind": "test",
+      "name": "veto_y_plebiscito_reforma",
+      "ns": "Carta",
+      "file": "LeanCarta/Charter.lean",
+      "line": 138,
+      "doc": "If the President rejects a reform and both Chambers insist by two-thirds, the President must promulgate it or call a plebiscite (Art. 128).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "capituloI_ok",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/CapituloI.lean",
+      "line": 98,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "capituloI_accounted",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/CapituloI.lean",
+      "line": 99,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "capituloII_ok",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/CapituloII.lean",
+      "line": 127,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "capituloII_accounted",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/CapituloII.lean",
+      "line": 128,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "capituloIII_ok",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/CapituloIII.lean",
+      "line": 140,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "capituloIII_accounted",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/CapituloIII.lean",
+      "line": 141,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "capituloIV_ok",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/CapituloIV.lean",
+      "line": 356,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "capituloIV_accounted",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/CapituloIV.lean",
+      "line": 357,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "capituloIX_ok",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/CapituloIX.lean",
+      "line": 58,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "capituloIX_accounted",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/CapituloIX.lean",
+      "line": 59,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "capituloV_ok",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/CapituloV.lean",
+      "line": 414,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "capituloV_accounted",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/CapituloV.lean",
+      "line": 415,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "capituloVI_ok",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/CapituloVI.lean",
+      "line": 98,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "capituloVI_accounted",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/CapituloVI.lean",
+      "line": 99,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "capituloVII_ok",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/CapituloVII.lean",
+      "line": 108,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "capituloVII_accounted",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/CapituloVII.lean",
+      "line": 109,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "capituloVIII_ok",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/CapituloVIII.lean",
+      "line": 122,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "capituloVIII_accounted",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/CapituloVIII.lean",
+      "line": 123,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "capituloX_ok",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/CapituloX.lean",
+      "line": 44,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "capituloX_accounted",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/CapituloX.lean",
+      "line": 45,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "capituloXI_ok",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/CapituloXI.lean",
+      "line": 74,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "capituloXI_accounted",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/CapituloXI.lean",
+      "line": 75,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "capituloXII_ok",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/CapituloXII.lean",
+      "line": 44,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "capituloXII_accounted",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/CapituloXII.lean",
+      "line": 45,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "capituloXIII_ok",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/CapituloXIII.lean",
+      "line": 32,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "capituloXIII_accounted",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/CapituloXIII.lean",
+      "line": 33,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "capituloXIV_ok",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/CapituloXIV.lean",
+      "line": 281,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "capituloXIV_accounted",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/CapituloXIV.lean",
+      "line": 282,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "capituloXV_ok",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/CapituloXV.lean",
+      "line": 376,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "capituloXV_accounted",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/CapituloXV.lean",
+      "line": 377,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "pre2005_ok",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/Pre2005.lean",
+      "line": 309,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "pre2005_accounted",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/Pre2005.lean",
+      "line": 310,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "transitoriasA_ok",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/TransitoriasA.lean",
+      "line": 306,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "transitoriasA_accounted",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/TransitoriasA.lean",
+      "line": 307,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "transitoriasB_ok",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/TransitoriasB.lean",
+      "line": 312,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "transitoriasB_accounted",
+      "ns": "Carta",
+      "file": "LeanCarta/Const/TransitoriasB.lean",
+      "line": 313,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "all_ok",
+      "ns": "Carta",
+      "file": "LeanCarta/Const.lean",
+      "line": 52,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "all_accounted",
+      "ns": "Carta",
+      "file": "LeanCarta/Const.lean",
+      "line": 55,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "cite",
+      "name": "president_four_years",
+      "ns": "Carta.Findings",
+      "art": "25",
+      "day": 20260416,
+      "quote": "cuatro años",
+      "file": "LeanCarta/Findings.lean",
+      "line": 13,
+      "doc": "Art. 25 sets the presidential term at four years.",
+      "generated": true
+    },
+    {
+      "kind": "cite",
+      "name": "t12_six_years",
+      "ns": "Carta.Findings",
+      "art": "T12",
+      "day": 20260416,
+      "quote": "El mandato del Presidente de la República en ejercicio será de seis años",
+      "file": "LeanCarta/Findings.lean",
+      "line": 15,
+      "doc": "Yet Disposición Transitoria 12ª (written for Ricardo Lagos in 2005 with no date or name) still reads six years verbatim.",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "term_four_vs_six",
+      "ns": "Carta.Findings",
+      "file": "LeanCarta/Findings.lean",
+      "line": 17,
+      "doc": "Literal contradiction between Art. 25 (4 years) and active undated T12 (6 years).",
+      "generated": true
+    },
+    {
+      "kind": "cite",
+      "name": "art15_compulsory",
+      "ns": "Carta.Findings",
+      "art": "15",
+      "day": 20260416,
+      "quote": "El sufragio será obligatorio en todas las elecciones y plebiscitos",
+      "file": "LeanCarta/Findings.lean",
+      "line": 21,
+      "doc": "Art. 15 restored compulsory voting via Ley 21.524 (2023-01-04).",
+      "generated": true
+    },
+    {
+      "kind": "cite",
+      "name": "t23_voluntary",
+      "ns": "Carta.Findings",
+      "art": "T23",
+      "day": 20260416,
+      "quote": "voluntariedad del voto",
+      "file": "LeanCarta/Findings.lean",
+      "line": 23,
+      "doc": "Yet Disposición Transitoria 23ª (from 2009) still governs voluntary voting in the live Constitution.",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "compulsory_vs_voluntary_t23",
+      "ns": "Carta.Findings",
+      "file": "LeanCarta/Findings.lean",
+      "line": 24,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "cite",
+      "name": "typo_equilibro_t31",
+      "ns": "Carta.Findings",
+      "art": "T31",
+      "day": 20260416,
+      "quote": "Del equilibro entre mujeres y hombres",
+      "file": "LeanCarta/Findings.lean",
+      "line": 28,
+      "doc": "Official BCN print typo in Disposición Transitoria 31ª: 'equilibro' instead of 'equilibrio'.",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "equilibro_not_equilibrio_heading",
+      "ns": "Carta.Findings",
+      "file": "LeanCarta/Findings.lean",
+      "line": 29,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "cite",
+      "name": "typo_comma_t34",
+      "ns": "Carta.Findings",
+      "art": "T34",
+      "day": 20260416,
+      "quote": "ley Nº 18.695,orgánica",
+      "file": "LeanCarta/Findings.lean",
+      "line": 33,
+      "doc": "Official BCN print spacing error in Disposición Transitoria 34ª.",
+      "generated": true
+    },
+    {
+      "kind": "cite",
+      "name": "t2_mining_code_1983",
+      "ns": "Carta.Findings",
+      "art": "T2",
+      "day": 20260416,
+      "quote": "Mientras se dicta el nuevo Código de Minería",
+      "file": "LeanCarta/Findings.lean",
+      "line": 36,
+      "doc": "Disposición Transitoria 2ª still waits for 'el nuevo Código de Minería' — enacted in 1983 (Ley 18.248).",
+      "generated": true
+    },
+    {
+      "kind": "cite",
+      "name": "t17_defense_police",
+      "ns": "Carta.Findings",
+      "art": "T17",
+      "day": 20260416,
+      "quote": "dependientes del Ministerio encargado de la Defensa Nacional",
+      "file": "LeanCarta/Findings.lean",
+      "line": 39,
+      "doc": "Disposición Transitoria 17ª still places Carabineros and PDI under Defense 'hasta que se dicte la nueva ley' (enacted 2011 & 2025).",
+      "generated": true
+    },
+    {
+      "kind": "cite",
+      "name": "fossil_intendente_a132",
+      "ns": "Carta.Findings",
+      "art": "132",
+      "day": 20260416,
+      "quote": "intendentes",
+      "file": "LeanCarta/Findings.lean",
+      "line": 42,
+      "doc": "Abolished office of 'intendente' (replaced July 2021) still appears in active Art. 132 and T11, T28, T38.",
+      "generated": true
+    },
+    {
+      "kind": "cite",
+      "name": "fossil_intendente_t11",
+      "ns": "Carta.Findings",
+      "art": "T11",
+      "day": 20260416,
+      "quote": "intendente",
+      "file": "LeanCarta/Findings.lean",
+      "line": 43,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "intendente_in_four_active_provisions",
+      "ns": "Carta.Findings",
+      "file": "LeanCarta/Findings.lean",
+      "line": 44,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "cite",
+      "name": "death_penalty_a19",
+      "ns": "Carta.Findings",
+      "art": "19",
+      "day": 20260416,
+      "quote": "La pena de muerte",
+      "file": "LeanCarta/Findings.lean",
+      "line": 48,
+      "doc": "The death penalty ('pena de muerte') still stands in Arts. 9 and 19 N° 1 despite ordinary-law abolition in 2001.",
+      "generated": true
+    },
+    {
+      "kind": "cite",
+      "name": "death_penalty_a9",
+      "ns": "Carta.Findings",
+      "art": "9",
+      "day": 20260416,
+      "quote": "pena de muerte",
+      "file": "LeanCarta/Findings.lean",
+      "line": 49,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "cite",
+      "name": "neurorights_a19",
+      "ns": "Carta.Findings",
+      "art": "19",
+      "day": 20260416,
+      "quote": "El desarrollo científico y tecnológico estará al servicio de las personas",
+      "file": "LeanCarta/Findings.lean",
+      "line": 52,
+      "doc": "Chile became the first country in the world to constitutionalize neurorights (Ley 21.383, 2021-10-25).",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "neurorights_absent_before_2021",
+      "ns": "Carta.Findings",
+      "file": "LeanCarta/Findings.lean",
+      "line": 53,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "says_of_at",
+      "ns": "Carta",
+      "file": "LeanCarta/Kernel/Cite.lean",
+      "line": 23,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "Says.bytes",
+      "ns": "Carta",
+      "file": "LeanCarta/Kernel/Cite.lean",
+      "line": 30,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "Op.run_splice",
+      "ns": "Carta",
+      "file": "LeanCarta/Kernel/History.lean",
+      "line": 66,
+      "doc": "An accepted splice replaces `old` by `new` at byte offset `i` and touches nothing else.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "sameText_eq",
+      "ns": "Carta",
+      "file": "LeanCarta/Kernel/History.lean",
+      "line": 101,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "ok_sound",
+      "ns": "Article",
+      "file": "LeanCarta/Kernel/History.lean",
+      "line": 115,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "on_of_settled",
+      "ns": "Article",
+      "file": "LeanCarta/Kernel/History.lean",
+      "line": 130,
+      "doc": "After the final edit, the article reads as it does today.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "on_of_untouched",
+      "ns": "Article",
+      "file": "LeanCarta/Kernel/History.lean",
+      "line": 141,
+      "doc": "Before the first edit, the article reads as originally adopted.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "scan_iff",
+      "ns": "Text",
+      "file": "LeanCarta/Kernel/Search.lean",
+      "line": 22,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "contains_iff",
+      "ns": "Text",
+      "file": "LeanCarta/Kernel/Search.lean",
+      "line": 40,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "Article.speaks_iff",
+      "ns": "Text",
+      "file": "LeanCarta/Kernel/Search.lean",
+      "line": 60,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "Article.on_const",
+      "ns": "Text",
+      "file": "LeanCarta/Kernel/Search.lean",
+      "line": 77,
+      "doc": "Between amendments, an article does not change.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "Article.on_settled",
+      "ns": "Text",
+      "file": "LeanCarta/Kernel/Search.lean",
+      "line": 99,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "Article.speaks_const",
+      "ns": "Text",
+      "file": "LeanCarta/Kernel/Search.lean",
+      "line": 109,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "Article.speaks_settled",
+      "ns": "Text",
+      "file": "LeanCarta/Kernel/Search.lean",
+      "line": 113,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "last_edit_before",
+      "ns": "Text",
+      "file": "LeanCarta/Kernel/Search.lean",
+      "line": 117,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "Article.always_sound",
+      "ns": "Text",
+      "file": "LeanCarta/Kernel/Search.lean",
+      "line": 143,
+      "doc": "Therefore `P` holds on every single day `d ≥ s`.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "dec_length",
+      "ns": "Carta",
+      "file": "LeanCarta/Kernel/Text.lean",
+      "line": 30,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "dec_lt",
+      "ns": "Carta",
+      "file": "LeanCarta/Kernel/Text.lean",
+      "line": 34,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "dec_enc",
+      "ns": "Carta",
+      "file": "LeanCarta/Kernel/Text.lean",
+      "line": 43,
+      "doc": "Reading back what was written.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "enc_injective",
+      "ns": "Carta",
+      "file": "LeanCarta/Kernel/Text.lean",
+      "line": 53,
+      "doc": "Two texts of the same byte length with the same number are identical.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "dec_append",
+      "ns": "Carta",
+      "file": "LeanCarta/Kernel/Text.lean",
+      "line": 57,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "dec_add_mul",
+      "ns": "Carta",
+      "file": "LeanCarta/Kernel/Text.lean",
+      "line": 66,
+      "doc": "Bytes at or above position `n` do not affect the first `n` bytes.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "dec_mod",
+      "ns": "Carta",
+      "file": "LeanCarta/Kernel/Text.lean",
+      "line": 75,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "slice_bytes",
+      "ns": "Text",
+      "file": "LeanCarta/Kernel/Text.lean",
+      "line": 116,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "splice_bytes",
+      "ns": "Text",
+      "file": "LeanCarta/Kernel/Text.lean",
+      "line": 125,
+      "doc": "Arithmetic splicing is exact byte-level text editing.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "has_sound",
+      "ns": "Text",
+      "file": "LeanCarta/Kernel/Text.lean",
+      "line": 150,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "p118_1980_lock",
+      "ns": "Carta.Amendment",
+      "art": "P118",
+      "day": 19800811,
+      "quote": "Los proyectos de reforma que recaigan sobre los capítulos I, VII, X y XI de esta Constitución",
+      "file": "LeanCarta/Model/Amendment.lean",
+      "line": 29,
+      "doc": "Original 1980 Art. 118 double-Congress lock on Chapters I, VII, X, and XI (omitting Chapter XIV).",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "a127_1980_three_fifths",
+      "ns": "Carta.Amendment",
+      "art": "127",
+      "day": 19800811,
+      "quote": "tres quintas partes de los diputados y senadores en ejercicio",
+      "file": "LeanCarta/Model/Amendment.lean",
+      "line": 32,
+      "doc": "Original 1980 Art. 116 general amendment quorum: 3/5.",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "a127_1989_two_thirds",
+      "ns": "Carta.Amendment",
+      "art": "127",
+      "day": 19890817,
+      "quote": "Si la reforma recayere sobre los capítulos I, III, VII, X, XI o XIV, necesitará, en cada Cámara, la aprobación de las dos terceras partes de los diputados y senadores en ejercicio.",
+      "file": "LeanCarta/Model/Amendment.lean",
+      "line": 35,
+      "doc": "1989 reform (Ley 18.825) closed Gödel's loophole by locking Chapter XIV itself at 2/3.",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "a127_2005_self_lock",
+      "ns": "Carta.Amendment",
+      "art": "127",
+      "day": 20050922,
+      "quote": "Si la reforma recayere sobre los capítulos I, III, VIII, XI, XII o XV, necesitará, en cada Cámara, la aprobación de las dos terceras partes de los diputados y senadores en ejercicio.",
+      "file": "LeanCarta/Model/Amendment.lean",
+      "line": 38,
+      "doc": "2005 consolidation (Decreto 100) renumbered the locked chapters to I, III, VIII, XI, XII, and XV.",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "a127_now_four_sevenths",
+      "ns": "Carta.Amendment",
+      "art": "127",
+      "day": 20260416,
+      "quote": "El proyecto de reforma necesitará para ser aprobado en cada Cámara el voto conforme de las cuatro séptimas partes de los diputados y senadores en ejercicio.",
+      "file": "LeanCarta/Model/Amendment.lean",
+      "line": 41,
+      "doc": "2022 reform (Ley 21.481) unified all constitutional amendments at 4/7 in Article 127.",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "a128_total_veto_override",
+      "ns": "Carta.Amendment",
+      "art": "128",
+      "day": 20260416,
+      "quote": "insistieren en su totalidad por las dos terceras partes de los miembros en ejercicio de cada Cámara, el Presidente deberá promulgar dicho proyecto, a menos que consulte a la ciudadanía mediante plebiscito.",
+      "file": "LeanCarta/Model/Amendment.lean",
+      "line": 44,
+      "doc": "Article 128 still requires 2/3 to override a total presidential veto (subject to plebiscite).",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "a128_partial_veto_accept",
+      "ns": "Carta.Amendment",
+      "art": "128",
+      "day": 20260416,
+      "quote": "las observaciones se entenderán aprobadas con el voto conforme de las cuatro séptimas partes de los miembros en ejercicio de cada Cámara",
+      "file": "LeanCarta/Model/Amendment.lean",
+      "line": 47,
+      "doc": "Article 128 accepts partial presidential observations by 4/7.",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "a128_partial_veto_override",
+      "ns": "Carta.Amendment",
+      "art": "128",
+      "day": 20260416,
+      "quote": "a menos que ambas Cámaras insistieren por los dos tercios de sus miembros en ejercicio",
+      "file": "LeanCarta/Model/Amendment.lean",
+      "line": 50,
+      "doc": "Article 128 still requires 2/3 to insist over rejected partial presidential observations.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "p118_forgot_chapter_xiv",
+      "ns": "Carta.Amendment",
+      "file": "LeanCarta/Model/Amendment.lean",
+      "line": 53,
+      "doc": "In 1980, the double-Congress entrenchment article (`p118`) never mentioned Chapter XIV.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "stands_of_protects_limit",
+      "ns": "Carta.Amendment",
+      "file": "LeanCarta/Model/Amendment.lean",
+      "line": 83,
+      "doc": "Protecting the limit on amendment is sufficient: every protected feature survives forever.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "two_step",
+      "ns": "Carta.Amendment",
+      "file": "LeanCarta/Model/Amendment.lean",
+      "line": 91,
+      "doc": "Two-step collapse: if `limit` itself is unprotected, remove `limit` first, then remove everything.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "first_step_looks_harmless",
+      "ns": "Carta.Amendment",
+      "file": "LeanCarta/Model/Amendment.lean",
+      "line": 102,
+      "doc": "Step one leaves every protected feature untouched; only `limit` falls.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "stands_iff",
+      "ns": "Carta.Amendment",
+      "file": "LeanCarta/Model/Amendment.lean",
+      "line": 107,
+      "doc": "**Gödel's loophole (`stands_iff`).** A non-empty entrenchment doctrine survives every sequence of lawful amendments if and only if it entrenches the amending limit itself.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "enclave1980_falls",
+      "ns": "Carta.Amendment",
+      "file": "LeanCarta/Model/Amendment.lean",
+      "line": 136,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "locked1989_stands",
+      "ns": "Carta.Amendment",
+      "file": "LeanCarta/Model/Amendment.lean",
+      "line": 139,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "one_step_blocked",
+      "ns": "Carta.Amendment",
+      "file": "LeanCarta/Model/Amendment.lean",
+      "line": 167,
+      "doc": "One-step protection: when `q_self < q_chap`, a coalition holding `q_self` votes cannot directly alter `chap` in a single lawful step.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "two_step_quorum_collapse",
+      "ns": "Carta.Amendment",
+      "file": "LeanCarta/Model/Amendment.lean",
+      "line": 178,
+      "doc": "**Two-step quorum collapse.** If `s.quorum self < s.quorum chap`, a coalition with only `s.quorum self` votes can rewrite `chap` in two lawful steps: step 1 lowers `chap`'s quorum via `self`; step 2 rewrites `chap`.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "self_lock_preserves",
+      "ns": "Carta.Amendment",
+      "file": "LeanCarta/Model/Amendment.lean",
+      "line": 200,
+      "doc": "Conversely, if `votes < s.quorum self` and `votes < s.quorum chap`, no finite sequence of lawful steps can ever lower `chap`'s quorum or alter `chap`.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "two_thirds_implies_three_fifths",
+      "ns": "Carta.Amendment",
+      "file": "LeanCarta/Model/Amendment.lean",
+      "line": 235,
+      "doc": "Monotonicity of Chile's three historical constitutional quorums: `2/3 → 3/5 → 4/7`.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "three_fifths_implies_four_sevenths",
+      "ns": "Carta.Amendment",
+      "file": "LeanCarta/Model/Amendment.lean",
+      "line": 240,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "camara_four_sevenths",
+      "ns": "Carta.Amendment",
+      "file": "LeanCarta/Model/Amendment.lean",
+      "line": 248,
+      "doc": "In the 155-seat Cámara, 4/7 requires exactly 89 votes; 67 deputies form a blocking minority.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "camara_three_fifths",
+      "ns": "Carta.Amendment",
+      "file": "LeanCarta/Model/Amendment.lean",
+      "line": 256,
+      "doc": "In the 155-seat Cámara, 3/5 requires exactly 93 votes; 63 deputies form a blocking minority.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "camara_two_thirds",
+      "ns": "Carta.Amendment",
+      "file": "LeanCarta/Model/Amendment.lean",
+      "line": 264,
+      "doc": "In the 155-seat Cámara, 2/3 requires exactly 104 votes; 52 deputies form a blocking minority.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "senado_four_sevenths",
+      "ns": "Carta.Amendment",
+      "file": "LeanCarta/Model/Amendment.lean",
+      "line": 274,
+      "doc": "In the 50-seat Senado, 4/7 requires exactly 29 votes; 22 senators form a blocking minority.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "senado_three_fifths",
+      "ns": "Carta.Amendment",
+      "file": "LeanCarta/Model/Amendment.lean",
+      "line": 282,
+      "doc": "In the 50-seat Senado, 3/5 requires exactly 30 votes; 21 senators form a blocking minority.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "senado_two_thirds",
+      "ns": "Carta.Amendment",
+      "file": "LeanCarta/Model/Amendment.lean",
+      "line": 290,
+      "doc": "In the 50-seat Senado, 2/3 requires exactly 34 votes; 17 senators form a blocking minority.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "veto_override_asymmetry_2022",
+      "ns": "Carta.Amendment",
+      "file": "LeanCarta/Model/Amendment.lean",
+      "line": 300,
+      "doc": "After Ley 21.481 (2022), Congress can pass a constitutional amendment with 89 deputies and 29 senators (`4/7`), yet overriding a presidential veto under Art. 128 still requires 104 deputies and 34 senators (`2/3`) — an asymmetry of 15 deputies and 5 senators.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "chile_1980_quorum_collapse",
+      "ns": "Carta.Amendment",
+      "file": "LeanCarta/Model/Amendment.lean",
+      "line": 308,
+      "doc": "Instantiation of `two_step_quorum_collapse` for Chile's 1980 Cámara (155 seats): 93 votes (`3/5`) could not directly alter a `2/3` chapter (104 votes), yet sufficed in two lawful steps.",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "quorum_interpretativa",
+      "ns": "Carta.Congress",
+      "art": "66",
+      "day": 20260416,
+      "quote": "Las normas legales que interpreten preceptos constitucionales necesitarán, para su aprobación, modificación o derogación, de las cuatro séptimas partes de los diputados y senadores en ejercicio.",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 27,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "quorum_organica_y_calificado",
+      "ns": "Carta.Congress",
+      "art": "66",
+      "day": 20260416,
+      "quote": "Las normas legales a las cuales la Constitución confiere el carácter de ley orgánica constitucional y las leyes de quórum calificado se establecerán, modificarán o derogarán por la mayoría absoluta de los diputados y senadores en ejercicio.",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 28,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "quorum_ordinaria",
+      "ns": "Carta.Congress",
+      "art": "66",
+      "day": 20260416,
+      "quote": "Las demás normas legales requerirán la mayoría de los miembros presentes de cada Cámara",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 29,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "organica_iff_quorumCalificado",
+      "ns": "Carta.Congress",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 52,
+      "doc": "After Ley 21.535 (2023), organic constitutional laws and qualified-quorum laws share the exact same threshold (absolute majority of members in office).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "interpretativa_implies_organica",
+      "ns": "Carta.Congress",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 58,
+      "doc": "Strict hierarchy: any interpretive-law majority (`4/7` of in-office, with `inOffice > 0`) satisfies the organic/qualified-quorum threshold (`> 1/2` of in-office).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "organica_implies_ordinaria",
+      "ns": "Carta.Congress",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 66,
+      "doc": "Any organic/qualified-quorum majority (`> 1/2` of in-office) implies an ordinary-law majority (`> 1/2` of present).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "camara_legislative_thresholds",
+      "ns": "Carta.Congress",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 73,
+      "doc": "Exact Art. 66 minimums in a full Cámara (155): 89 for interpretive laws, 78 for LOC/LQC.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "senado_legislative_thresholds",
+      "ns": "Carta.Congress",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 83,
+      "doc": "Exact Art. 66 minimums in a full Senado (50): 29 for interpretive laws, 26 for LOC/LQC.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "loc_lowered_in_2023",
+      "ns": "Carta.Congress",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 93,
+      "doc": "Ley 21.535 (27 January 2023) lowered organic constitutional laws from 4/7 to absolute majority.",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "dfl_one_year_cap",
+      "ns": "Carta.Congress",
+      "art": "64",
+      "day": 20260416,
+      "quote": "durante un plazo no superior a un año sobre materias que correspondan al dominio de la ley.",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 100,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "dfl_forbidden_rights_and_quorums",
+      "ns": "Carta.Congress",
+      "art": "64",
+      "day": 20260416,
+      "quote": "Esta autorización no podrá extenderse a la nacionalidad, la ciudadanía, las elecciones ni al plebiscito, como tampoco a materias comprendidas en las garantías constitucionales o que deban ser objeto de leyes orgánicas constitucionales o de quórum calificado.",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 101,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "dfl_forbidden_organs",
+      "ns": "Carta.Congress",
+      "art": "64",
+      "day": 20260416,
+      "quote": "La autorización no podrá comprender facultades que afecten a la organización, atribuciones y régimen de los funcionarios del Poder Judicial, del Congreso Nacional, del Tribunal Constitucional ni de la Contraloría General de la República.",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 102,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "dfl_contraloria_review",
+      "ns": "Carta.Congress",
+      "art": "64",
+      "day": 20260416,
+      "quote": "A la Contraloría General de la República corresponderá tomar razón de estos decretos con fuerza de ley, debiendo rechazarlos cuando ellos excedan o contravengan la autorización referida.",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 103,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "dfl_exceeding_year_invalid",
+      "ns": "Carta.Congress",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 131,
+      "doc": "Any delegation exceeding one year (365 days) violates Art. 64 inciso 1.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "dfl_forbidden_domains_rejected",
+      "ns": "Carta.Congress",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 135,
+      "doc": "Every non-ordinary domain enumerated in Art. 64 incisos 2–3 is barred regardless of duration.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "dfl_ordinary_within_year_valid",
+      "ns": "Carta.Congress",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 140,
+      "doc": "Ordinary-law delegations within 365 days are permitted.",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "budget_sixty_days",
+      "ns": "Carta.Congress",
+      "art": "67",
+      "day": 20260416,
+      "quote": "si el Congreso no lo despachare dentro de los sesenta días contados desde su presentación, regirá el proyecto presentado por el Presidente de la República.",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 146,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "budget_congress_limits",
+      "ns": "Carta.Congress",
+      "art": "67",
+      "day": 20260416,
+      "quote": "El Congreso Nacional no podrá aumentar ni disminuir la estimación de los ingresos; sólo podrá reducir los gastos contenidos en el proyecto de Ley de Presupuestos, salvo los que estén establecidos por ley permanente.",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 147,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "budget_auto_enacted_if_undispatched",
+      "ns": "Carta.Congress",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 159,
+      "doc": "If Congress fails to dispatch the budget, the President's bill takes effect automatically.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "budget_auto_enacted_if_late",
+      "ns": "Carta.Congress",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 163,
+      "doc": "If dispatch occurs after day 60, the President's bill takes effect automatically.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "budget_amended_iff",
+      "ns": "Carta.Congress",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 171,
+      "doc": "Congress's amended budget takes effect if and only if dispatched within 60 days.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "budget_amendment_cannot_increase",
+      "ns": "Carta.Congress",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 192,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "veto_thirty_days",
+      "ns": "Carta.Congress",
+      "art": "73",
+      "day": 20260416,
+      "quote": "lo devolverá a la Cámara de su origen con las observaciones convenientes, dentro del término de treinta días.",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 198,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "veto_observations_approved",
+      "ns": "Carta.Congress",
+      "art": "73",
+      "day": 20260416,
+      "quote": "Si las dos Cámaras aprobaren las observaciones, el proyecto tendrá fuerza de ley y se devolverá al Presidente para su promulgación.",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 199,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "veto_two_thirds_override",
+      "ns": "Carta.Congress",
+      "art": "73",
+      "day": 20260416,
+      "quote": "e insistieren por los dos tercios de sus miembros presentes en la totalidad o parte del proyecto aprobado por ellas, se devolverá al Presidente para su promulgación.",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 200,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "late_veto_barred",
+      "ns": "Carta.Congress",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 212,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "veto_override_camara_155",
+      "ns": "Carta.Congress",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 216,
+      "doc": "In a full Cámara (155 present), overriding a veto takes 104 votes; 52 deputies sustain the veto.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "veto_override_senado_50",
+      "ns": "Carta.Congress",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 224,
+      "doc": "In a full Senado (50 present), overriding a veto takes 34 votes; 17 senators sustain the veto.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "override_implies_simple_majority",
+      "ns": "Carta.Congress",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 232,
+      "doc": "Overriding a presidential veto strictly exceeds an ordinary majority of members present.",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "accuse_president_quorum",
+      "ns": "Carta.Congress",
+      "art": "52",
+      "day": 20260416,
+      "quote": "Para declarar que ha lugar la acusación en contra del Presidente de la República o de un gobernador regional se necesitará el voto de la mayoría de los diputados en ejercicio.",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 238,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "accuse_others_quorum_and_suspension",
+      "ns": "Carta.Congress",
+      "art": "52",
+      "day": 20260416,
+      "quote": "En los demás casos se requerirá el de la mayoría de los diputados presentes y el acusado quedará suspendido en sus funciones desde el momento en que la Cámara declare que ha lugar la acusación.",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 239,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "convict_quorums",
+      "ns": "Carta.Congress",
+      "art": "53",
+      "day": 20260416,
+      "quote": "La declaración de culpabilidad deberá ser pronunciada por los dos tercios de los senadores en ejercicio cuando se trate de una acusación en contra del Presidente de la República o de un gobernador regional, y por la mayoría de los senadores en ejercicio en los demás casos.",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 240,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "convict_removal_and_five_year_ban",
+      "ns": "Carta.Congress",
+      "art": "53",
+      "day": 20260416,
+      "quote": "Por la declaración de culpabilidad queda el acusado destituido de su cargo, y no podrá desempeñar ninguna función pública, sea o no de elección popular, por el término de cinco años.",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 241,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "president_impeachment_thresholds",
+      "ns": "Carta.Congress",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 278,
+      "doc": "Impeaching the President requires 78 deputies in office (absolute majority of 155) and 34 senators in office (2/3 of 50).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "minister_vs_president_conviction",
+      "ns": "Carta.Congress",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 289,
+      "doc": "Convicting a Minister requires 26 senators in office (absolute majority of 50), 8 fewer votes than convicting the President (34).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "president_not_suspended_on_accusation",
+      "ns": "Carta.Congress",
+      "file": "LeanCarta/Model/Congress.lean",
+      "line": 298,
+      "doc": "Unlike a Minister, the President is not suspended when the Cámara approves the accusation.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "mem_uniqDays",
+      "ns": "Carta",
+      "file": "LeanCarta/Model/Days.lean",
+      "line": 37,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "lit_congr",
+      "ns": "Carta",
+      "file": "LeanCarta/Model/Days.lean",
+      "line": 64,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "Article.follows_sound",
+      "ns": "Carta",
+      "file": "LeanCarta/Model/Days.lean",
+      "line": 76,
+      "doc": "If `a.follows s ends P = true`, then `P (a.on d) = lit ends d` for every day `d ≥ s`.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "scanSmall_iff",
+      "ns": "FastScan",
+      "file": "LeanCarta/Model/Days.lean",
+      "line": 123,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "mod_chunk_div_mod",
+      "ns": "FastScan",
+      "file": "LeanCarta/Model/Days.lean",
+      "line": 159,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "scanChunks_iff",
+      "ns": "FastScan",
+      "file": "LeanCarta/Model/Days.lean",
+      "line": 188,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "Text.fastContains_eq",
+      "ns": "FastScan",
+      "file": "LeanCarta/Model/Days.lean",
+      "line": 231,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "fastHears_eq",
+      "ns": "FastScan",
+      "file": "LeanCarta/Model/Days.lean",
+      "line": 267,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "Article.follows_speaks",
+      "ns": "FastScan",
+      "file": "LeanCarta/Model/Days.lean",
+      "line": 272,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "lit_one",
+      "ns": "Days",
+      "file": "LeanCarta/Model/Days.lean",
+      "line": 286,
+      "doc": "A one-endpoint ribbon `[p]` is on from `p` onward.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "lit_two",
+      "ns": "Days",
+      "file": "LeanCarta/Model/Days.lean",
+      "line": 289,
+      "doc": "A two-endpoint ribbon `[p, q]` (`p ≤ q`) is on for `[p, q)`.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "lit_three",
+      "ns": "Days",
+      "file": "LeanCarta/Model/Days.lean",
+      "line": 296,
+      "doc": "A three-endpoint ribbon `[p, q, r]` (`p ≤ q ≤ r`) is on for `[p, q)` and again from `r` onward.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "class_struggle_ban",
+      "ns": "Days",
+      "file": "LeanCarta/Model/Days.lean",
+      "line": 338,
+      "doc": "1. Article 8 banned doctrines founded on class struggle (`lucha de clases`) from 1980 until Ley 18.825 (17 August 1989).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "a8_vacant",
+      "ns": "Days",
+      "file": "LeanCarta/Model/Days.lean",
+      "line": 343,
+      "doc": "2. Article 8 stood empty from 17 August 1989 until 26 August 2005 (16 years).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "probity_principle",
+      "ns": "Days",
+      "file": "LeanCarta/Model/Days.lean",
+      "line": 348,
+      "doc": "3. Article 8 enshrined the principle of probity (`principio de probidad`) starting on 26 August 2005 (Ley 20.050).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "men_born_free",
+      "ns": "Days",
+      "file": "LeanCarta/Model/Days.lean",
+      "line": 353,
+      "doc": "4. Article 1 opened with \"Los hombres nacen libres\" from 1980 until Ley 19.611 (16 June 1999).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "persons_born_free",
+      "ns": "Days",
+      "file": "LeanCarta/Model/Days.lean",
+      "line": 358,
+      "doc": "5. Article 1 opened with \"Las personas nacen libres\" from 16 June 1999 onward.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "human_rights_treaties",
+      "ns": "Days",
+      "file": "LeanCarta/Model/Days.lean",
+      "line": 363,
+      "doc": "6. Article 5 incorporated ratified international human-rights treaties on 17 August 1989 (Ley 18.825).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "compulsory_vote",
+      "ns": "Days",
+      "file": "LeanCarta/Model/Days.lean",
+      "line": 369,
+      "doc": "7. Article 15 made voting compulsory (`obligatorio`) in 1980, voluntary on 4 April 2009 (Ley 20.337), and compulsory again on 4 January 2023 (Ley 21.524).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "compulsory_vote_iff",
+      "ns": "Days",
+      "file": "LeanCarta/Model/Days.lean",
+      "line": 374,
+      "doc": "Plain date-interval characterization of compulsory voting using `lit_three`.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "term_eight_years",
+      "ns": "Days",
+      "file": "LeanCarta/Model/Days.lean",
+      "line": 379,
+      "doc": "8. Article 25 set an 8-year presidential term from 1980 until Ley 19.295 (4 March 1994).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "term_six_years",
+      "ns": "Days",
+      "file": "LeanCarta/Model/Days.lean",
+      "line": 384,
+      "doc": "9. Article 25 set a 6-year presidential term from 4 March 1994 until Ley 20.050 (26 August 2005).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "term_four_years",
+      "ns": "Days",
+      "file": "LeanCarta/Model/Days.lean",
+      "line": 389,
+      "doc": "10. Article 25 set a 4-year presidential term from 26 August 2005 onward.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "presidential_term_partition",
+      "ns": "Days",
+      "file": "LeanCarta/Model/Days.lean",
+      "line": 394,
+      "doc": "Exact partition of every day since 1980 across the 8-, 6-, and 4-year presidential terms.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "presidential_term_exactly_one",
+      "ns": "Days",
+      "file": "LeanCarta/Model/Days.lean",
+      "line": 403,
+      "doc": "On every day since 1980, Article 25 states exactly one of 8, 6, or 4 years.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "life_senators",
+      "ns": "Days",
+      "file": "LeanCarta/Model/Days.lean",
+      "line": 430,
+      "doc": "11. Article 49 (pre-2005 Art. 45) provided for life senators (`con carácter vitalicio`) from 1980 until Ley 20.050 (26 August 2005).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "armed_forces_guarantors",
+      "ns": "Days",
+      "file": "LeanCarta/Model/Days.lean",
+      "line": 436,
+      "doc": "12. Article 101 (pre-2005 Art. 90) charged the Armed Forces and Carabineros with guaranteeing the institutional order (`garantizar el orden institucional`) from 1980 until Ley 20.050 (26 August 2005).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "amendment_two_thirds",
+      "ns": "Days",
+      "file": "LeanCarta/Model/Days.lean",
+      "line": 442,
+      "doc": "13. Article 127 (pre-2005 Art. 116) required two-thirds (`dos terceras partes`) for entrenched chapters from Ley 18.825 (17 August 1989) until Ley 21.481 (23 August 2022).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "amendment_four_sevenths",
+      "ns": "Days",
+      "file": "LeanCarta/Model/Days.lean",
+      "line": 447,
+      "doc": "14. Article 127 set a uniform four-sevenths (`cuatro séptimas partes`) amendment quorum from 23 August 2022 onward.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "film_censorship",
+      "ns": "Days",
+      "file": "LeanCarta/Model/Days.lean",
+      "line": 452,
+      "doc": "15. Article 19 N° 12 mandated a film censorship system (`sistema de censura`) from 1980 until Ley 19.742 (25 August 2001).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "data_protection",
+      "ns": "Days",
+      "file": "LeanCarta/Model/Days.lean",
+      "line": 457,
+      "doc": "16. Article 19 N° 4 constitutionalized personal data protection (`protección de sus datos personales`) on 16 June 2018 (Ley 21.096).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "neurorights",
+      "ns": "Days",
+      "file": "LeanCarta/Model/Days.lean",
+      "line": 462,
+      "doc": "17. Article 19 N° 1 constitutionalized neurorights (`desarrollo científico y tecnológico`) on 25 October 2021 (Ley 21.383).",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "closed_catalog",
+      "ns": "Carta.Exception",
+      "art": "39",
+      "day": 20260416,
+      "quote": "guerra externa o interna, conmoción interior, emergencia y calamidad pública, cuando afecten gravemente el normal desenvolvimiento de las instituciones del Estado.",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 29,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "asamblea_sitio_authority",
+      "ns": "Carta.Exception",
+      "art": "40",
+      "day": 20260416,
+      "quote": "El estado de asamblea, en caso de guerra exterior, y el estado de sitio, en caso de guerra interna o grave conmoción interior, lo declarará el Presidente de la República, con acuerdo del Congreso Nacional.",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 31,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "congress_five_days",
+      "ns": "Carta.Exception",
+      "art": "40",
+      "day": 20260416,
+      "quote": "dentro del plazo de cinco días",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 32,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "congress_tacit_approval",
+      "ns": "Carta.Exception",
+      "art": "40",
+      "day": 20260416,
+      "quote": "sin que pueda introducirle modificaciones. Si el Congreso no se pronunciara dentro de dicho plazo, se entenderá que aprueba la proposición del Presidente.",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 33,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "sitio_fifteen_days",
+      "ns": "Carta.Exception",
+      "art": "40",
+      "day": 20260416,
+      "quote": "La declaración de estado de sitio sólo podrá hacerse por un plazo de quince días",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 34,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "sitio_provisional_only_reunion",
+      "ns": "Carta.Exception",
+      "art": "40",
+      "day": 20260416,
+      "quote": "en este último estado sólo podrá restringir el ejercicio del derecho de reunión",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 35,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "catastrofe_authority",
+      "ns": "Carta.Exception",
+      "art": "41",
+      "day": 20260416,
+      "quote": "El estado de catástrofe, en caso de calamidad pública, lo declarará el Presidente de la República",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 37,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "catastrofe_180_days_revoke",
+      "ns": "Carta.Exception",
+      "art": "41",
+      "day": 20260416,
+      "quote": "El Congreso Nacional podrá dejar sin efecto la declaración transcurridos ciento ochenta días",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 38,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "catastrofe_one_year_congress",
+      "ns": "Carta.Exception",
+      "art": "41",
+      "day": 20260416,
+      "quote": "sólo podrá declarar el estado de catástrofe por un período superior a un año con acuerdo del Congreso Nacional.",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 39,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "emergencia_fifteen_plus_fifteen",
+      "ns": "Carta.Exception",
+      "art": "42",
+      "day": 20260416,
+      "quote": "El estado de emergencia no podrá extenderse por más de quince días, sin perjuicio de que el Presidente de la República pueda prorrogarlo por igual período. Sin embargo, para sucesivas prórrogas, el Presidente requerirá siempre del acuerdo del Congreso Nacional.",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 41,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "emergencia_sixth_renewal_thirty",
+      "ns": "Carta.Exception",
+      "art": "42",
+      "day": 20260416,
+      "quote": "a contar de la sexta prórroga sucesiva, el Presidente de la República podrá prorrogarlo por períodos de treinta días",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 42,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "emergencia_congress_revocation",
+      "ns": "Carta.Exception",
+      "art": "42",
+      "day": 20260416,
+      "quote": "el Congreso Nacional podrá, por la mayoría absoluta de los senadores y diputados en ejercicio, revocar el acuerdo.",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 43,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "asamblea_powers",
+      "ns": "Carta.Exception",
+      "art": "43",
+      "day": 20260416,
+      "quote": "suspender o restringir la libertad personal, el derecho de reunión y la libertad de trabajo.",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 45,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "sitio_locomocion",
+      "ns": "Carta.Exception",
+      "art": "43",
+      "day": 20260416,
+      "quote": "restringir la libertad de locomoción y arrestar a las personas en sus propias moradas",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 46,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "sitio_reunion",
+      "ns": "Carta.Exception",
+      "art": "43",
+      "day": 20260416,
+      "quote": "Podrá, además, suspender o restringir el ejercicio del derecho de reunión.",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 47,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "catastrofe_powers",
+      "ns": "Carta.Exception",
+      "art": "43",
+      "day": 20260416,
+      "quote": "Por la declaración del estado de catástrofe, el Presidente de la República podrá restringir las libertades de locomoción y de reunión.",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 48,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "emergencia_powers",
+      "ns": "Carta.Exception",
+      "art": "43",
+      "day": 20260416,
+      "quote": "Por la declaración del estado de emergencia, el Presidente de la República podrá restringir las libertades de locomoción y de reunión.",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 49,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "measures_no_prolongation",
+      "ns": "Carta.Exception",
+      "art": "44",
+      "day": 20260416,
+      "quote": "Las medidas que se adopten durante los estados de excepción no podrán, bajo ninguna circunstancia, prolongarse más allá de la vigencia de los mismos.",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 51,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "courts_no_factual_predicate",
+      "ns": "Carta.Exception",
+      "art": "45",
+      "day": 20260416,
+      "quote": "Los tribunales de justicia no podrán calificar los fundamentos ni las circunstancias de hecho invocados por la autoridad para decretar los estados de excepción, sin perjuicio de lo dispuesto en el artículo 39.",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 53,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "courts_always_particular_measures",
+      "ns": "Carta.Exception",
+      "art": "45",
+      "day": 20260416,
+      "quote": "No obstante, respecto de las medidas particulares que afecten derechos constitucionales, siempre existirá la garantía de recurrir ante las autoridades judiciales a través de los recursos que corresponda.",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 54,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "amparo_barred_1980",
+      "ns": "Carta.Exception",
+      "art": "45",
+      "day": 19800811,
+      "quote": "Los recursos a que se refiere el artículo 21 no seran procedentes en los estados de asamblea y de sitio",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 56,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "proteccion_barred_1980",
+      "ns": "Carta.Exception",
+      "art": "45",
+      "day": 19800811,
+      "quote": "El recurso de protección no procedera en los estados de excepción",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 57,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "right_to_life_and_integrity",
+      "ns": "Carta.Exception",
+      "art": "19",
+      "day": 20260416,
+      "quote": "El derecho a la vida y a la integridad física y psíquica de la persona.",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 59,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "due_process_guarantee",
+      "ns": "Carta.Exception",
+      "art": "19",
+      "day": 20260416,
+      "quote": "Toda sentencia de un órgano que ejerza jurisdicción debe fundarse en un proceso previo legalmente tramitado.",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 60,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "silent_five_days_approves",
+      "ns": "Carta.Exception",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 98,
+      "doc": "Congressional silence for five or more days counts as tacit approval.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "silent_before_five_not_approved",
+      "ns": "Carta.Exception",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 104,
+      "doc": "Before five days have elapsed, silence does not yet approve the declaration.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "rejection_blocks",
+      "ns": "Carta.Exception",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 110,
+      "doc": "An explicit rejection by Congress blocks the declaration.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "emergencia_unilateral_cap",
+      "ns": "Carta.Exception",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 144,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "emergencia_sixth_renewal_doubles",
+      "ns": "Carta.Exception",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 150,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "emergencia_total_ge_five",
+      "ns": "Carta.Exception",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 158,
+      "doc": "Closed form for cumulative emergency duration from the 5th renewal onward.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "catastrofe_revocation_before_renewal",
+      "ns": "Carta.Exception",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 173,
+      "doc": "In `catastrofe`, Congress may revoke after 180 days — strictly before the 1-year approval gate.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "non_derogable_never_affected",
+      "ns": "Carta.Exception",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 222,
+      "doc": "**Non-derogable rights theorem.** Life (`vida`), physical and psychic integrity (`integridad`), and due process (`debidoProceso`) can never be suspended or restricted in any state of exception.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "no_suspension_in_catastrofe_or_emergencia",
+      "ns": "Carta.Exception",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 227,
+      "doc": "Neither `catastrofe` nor `emergencia` can suspend any constitutional right.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "suspension_requires_congress",
+      "ns": "Carta.Exception",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 233,
+      "doc": "**Suspension requires Congress.** Every state capable of suspending a right requires prior congressional agreement under Art. 40.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "emergencia_subset_of_catastrofe",
+      "ns": "Carta.Exception",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 240,
+      "doc": "`emergencia` is strictly the mildest state: every right it restricts is also restrictable or suspendable in `catastrofe`.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "particular_measures_always_reviewable",
+      "ns": "Carta.Exception",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 263,
+      "doc": "Under Art. 45, judicial recourse against particular measures affecting constitutional rights is preserved across all four states of exception.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "amparo_barred_1980_guaranteed_since_2005",
+      "ns": "Carta.Exception",
+      "file": "LeanCarta/Model/Exception.lean",
+      "line": 269,
+      "doc": "Historical transformation of Art. 45: in 1980 habeas corpus (Art. 21) and recurso de protección were barred during states of exception; since 26 August 2005 judicial recourse is always guaranteed.",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "pt13_1980_term",
+      "ns": "Carta.Sunsets",
+      "art": "PT13",
+      "day": 19800811,
+      "quote": "durará el tiempo que establece el artículo 25",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 29,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "pt14_1980_pinochet",
+      "ns": "Carta.Sunsets",
+      "art": "PT14",
+      "day": 19800811,
+      "quote": "General de Ejército don Augusto Pinochet Ugarte",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 30,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "pt27_1980_plebiscite",
+      "ns": "Carta.Sunsets",
+      "art": "PT27",
+      "day": 19800811,
+      "quote": "proponer al país, por la unanimidad de ellos, sujeto a la ratificación de la ciudadanía",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 31,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "dictatorship_transitories_derogated",
+      "ns": "Carta.Sunsets",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 34,
+      "doc": "`pt13`, `pt14`, and `pt27` stood in 1980 and were `none` on 26 August 2005 (Ley 20.050).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "pt13_lifespan",
+      "ns": "Carta.Sunsets",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 41,
+      "doc": "Exact day-range lifespans of `pt13`, `pt14`, `pt27`, and `pFinal`: `[19800811, 20050826)`.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "pt14_lifespan",
+      "ns": "Carta.Sunsets",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 45,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "pt27_lifespan",
+      "ns": "Carta.Sunsets",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 49,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "pFinal_lifespan",
+      "ns": "Carta.Sunsets",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 53,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "pt14_window_iff",
+      "ns": "Carta.Sunsets",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 58,
+      "doc": "Plain interval form: `pt14` stood in the Constitution for every day from 1980 until 25 August 2005.",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "t1_still_printed",
+      "ns": "Carta.Sunsets",
+      "art": "T1",
+      "day": 20260416,
+      "quote": "Mientras se dictan las disposiciones que den cumplimiento a lo prescrito en el inciso tercero del número 1º del artículo 19",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 64,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "t2_still_printed",
+      "ns": "Carta.Sunsets",
+      "art": "T2",
+      "day": 20260416,
+      "quote": "Mientras se dicta el nuevo Código de Minería",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 65,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "t3_still_printed",
+      "ns": "Carta.Sunsets",
+      "art": "T3",
+      "day": 20260416,
+      "quote": "La gran minería del cobre",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 66,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "t1_t2_t3_never_edited",
+      "ns": "Carta.Sunsets",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 69,
+      "doc": "`t1`, `t2`, and `t3` have zero constitutional edits since 11 August 1980.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "t1_t2_t3_still_alive",
+      "ns": "Carta.Sunsets",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 73,
+      "doc": "`t1`, `t2`, and `t3` existed in 1980 and are still `isSome` on 16 April 2026.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "t1_always_alive",
+      "ns": "Carta.Sunsets",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 80,
+      "doc": "Universal persistence: `t1`, `t2`, and `t3` have stood on every single day since 1980.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "t2_always_alive",
+      "ns": "Carta.Sunsets",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 85,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "t3_always_alive",
+      "ns": "Carta.Sunsets",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 90,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "t12_lagos_six_years",
+      "ns": "Carta.Sunsets",
+      "art": "T12",
+      "day": 20260416,
+      "quote": "será de seis años",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 97,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "t23_voluntary_vote",
+      "ns": "Carta.Sunsets",
+      "art": "T23",
+      "day": 20260416,
+      "quote": "voluntariedad del voto",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 98,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "t39_first_withdrawal",
+      "ns": "Carta.Sunsets",
+      "art": "T39",
+      "day": 20260416,
+      "quote": "retirar hasta el 10 por ciento",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 99,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "t50_third_withdrawal",
+      "ns": "Carta.Sunsets",
+      "art": "T50",
+      "day": 20260416,
+      "quote": "un nuevo retiro de hasta el 10 por ciento",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 100,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "t54_foreign_vote_2026",
+      "ns": "Carta.Sunsets",
+      "art": "T54",
+      "day": 20260416,
+      "quote": "comenzarán a regir desde el año 2026",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 101,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "t55_gendarmeria_twelve_months",
+      "ns": "Carta.Sunsets",
+      "art": "T55",
+      "day": 20260416,
+      "quote": "Dentro del plazo de doce meses",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 102,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "cite",
+      "name": "t56_gendarmeria_dissolved",
+      "ns": "Carta.Sunsets",
+      "art": "T56",
+      "day": 20260416,
+      "quote": "asociaciones de funcionarios de Gendarmería de Chile quedarán disueltas",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 103,
+      "doc": "",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "t12_lifespan",
+      "ns": "Carta.Sunsets",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 106,
+      "doc": "`t12` entered on 26 August 2005 (Ley 20.050) and remains in force.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "t23_lifespan",
+      "ns": "Carta.Sunsets",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 111,
+      "doc": "`t23` entered on 4 April 2009 (Ley 20.337) and remains in force.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "t39_lifespan",
+      "ns": "Carta.Sunsets",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 116,
+      "doc": "`t39` (first COVID-19 10% pension withdrawal) entered on 30 July 2020 (Ley 21.248) and remains in force.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "t50_lifespan",
+      "ns": "Carta.Sunsets",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 121,
+      "doc": "`t50` (third COVID-19 10% pension withdrawal) entered on 28 April 2021 (Ley 21.330) and remains in force.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "t54_lifespan",
+      "ns": "Carta.Sunsets",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 126,
+      "doc": "`t54` (foreign-voter suffrage transition) entered on 7 October 2025 (Ley 21.773) and remains in force.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "t55_lifespan",
+      "ns": "Carta.Sunsets",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 131,
+      "doc": "`t55` (Gendarmería 12-month reinserción bill) entered on 16 April 2026 (Ley 21.810).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "t56_lifespan",
+      "ns": "Carta.Sunsets",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 136,
+      "doc": "`t56` (Gendarmería staff associations dissolution) entered on 16 April 2026 (Ley 21.810).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "post2005_transitories_absent_1980_live_2026",
+      "ns": "Carta.Sunsets",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 141,
+      "doc": "All seven post-2005/2020–2026 transitories were absent in 1980 and stand live on 16 April 2026.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "active_transitories_count",
+      "ns": "Carta.Sunsets",
+      "file": "LeanCarta/Model/Sunsets.lean",
+      "line": 147,
+      "doc": "The live 2026 Constitution carries 56 numbered transitory provisions (`t1`–`t56`).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "profile_1980",
+      "ns": "Carta.Transition",
+      "file": "LeanCarta/Model/Transition.lean",
+      "line": 98,
+      "doc": "In 1980, all five enclaves were active and none of the three safeguards stood in the text.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "profile_1989",
+      "ns": "Carta.Transition",
+      "file": "LeanCarta/Model/Transition.lean",
+      "line": 103,
+      "doc": "Ley 18.825 (1989) repealed Art. 8 and added Art. 5 human-rights treaties, leaving four enclaves intact.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "profile_2005",
+      "ns": "Carta.Transition",
+      "file": "LeanCarta/Model/Transition.lean",
+      "line": 108,
+      "doc": "Ley 20.050 (2005) dismantled all remaining enclaves and added Art. 45's judicial-recourse guarantee.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "profile_2026",
+      "ns": "Carta.Transition",
+      "file": "LeanCarta/Model/Transition.lean",
+      "line": 113,
+      "doc": "By 2026 (incorporating Ley 21.481 of 2022), zero enclaves remain and all three safeguards stand.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "enclave_count_trajectory",
+      "ns": "Carta.Transition",
+      "file": "LeanCarta/Model/Transition.lean",
+      "line": 118,
+      "doc": "Enclave counts fell monotonically: 5 (1980) → 4 (1989) → 0 (2005) → 0 (2026).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "safeguard_count_trajectory",
+      "ns": "Carta.Transition",
+      "file": "LeanCarta/Model/Transition.lean",
+      "line": 123,
+      "doc": "Democratic safeguard counts rose monotonically: 0 (1980) → 1 (1989) → 2 (2005) → 3 (2026).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "trajectories_by_indicator",
+      "ns": "Carta.Transition",
+      "file": "LeanCarta/Model/Transition.lean",
+      "line": 128,
+      "doc": "Each of the 8 indicators across `[19800811, 19890817, 20050826, 20260416]`.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "guarantor_handoff_2005",
+      "ns": "Carta.Transition",
+      "file": "LeanCarta/Model/Transition.lean",
+      "line": 142,
+      "doc": "**Constitutional baton pass (26 August 2005).** On the exact day Ley 20.050 removed `\"garantizar el orden institucional\"` from the Armed Forces (Art. 101), it inserted those exact words into Article 6 for *all* organs of the State.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "companion_enclaves_dismantled",
+      "ns": "Carta.Transition",
+      "file": "LeanCarta/Model/Transition.lean",
+      "line": 149,
+      "doc": "Companion institutional enclaves: 1980's double-Congress lock (`p118`) was repealed in 1989, and COSENA's two seats on the Constitutional Court (`a92`) were abolished in 2005.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "keyRefs_resolve",
+      "ns": "Carta.Refs",
+      "file": "LeanCarta/Refs.lean",
+      "line": 47,
+      "doc": "Every sampled internal cross-reference stands in the citing article and resolves to an active target on 2026-04-16.",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "art112_absent",
+      "ns": "Carta.Refs",
+      "file": "LeanCarta/Refs.lean",
+      "line": 51,
+      "doc": "Article 112 (derogated 2017-01-05 by Ley 20.990) is absent today and no active article cites 'artículo 112'.",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "art112_no_dangling_refs",
+      "ns": "Carta.Refs",
+      "file": "LeanCarta/Refs.lean",
+      "line": 52,
+      "doc": "",
+      "generated": true
+    },
+    {
+      "kind": "theorem",
+      "name": "how_many",
+      "ns": "Carta.Tests",
+      "file": "LeanCarta/Tests/Mutation.lean",
+      "line": 60,
+      "doc": "Total mutants generated across all 1,009 edits (1980–2026): 4,471.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "none_survive_in_force",
+      "ns": "Carta.Tests",
+      "file": "LeanCarta/Tests/Mutation.lean",
+      "line": 63,
+      "doc": "Zero mutants survive in ANY of the 224 provisions currently in force.",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "fifteen_survive",
+      "ns": "Carta.Tests",
+      "file": "LeanCarta/Tests/Mutation.lean",
+      "line": 68,
+      "doc": "Exactly 15 mutants survive across all 257 provisions (all 15 in derogated provisions).",
+      "generated": false
+    },
+    {
+      "kind": "theorem",
+      "name": "rejected_count",
+      "ns": "Carta.Tests",
+      "file": "LeanCarta/Tests/Mutation.lean",
+      "line": 71,
+      "doc": "Therefore Lean's kernel catches and rejects exactly 4,456 of 4,471 errors.",
+      "generated": false
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "66",
+ "title": "Artículo 66",
+ "chapter_key": "CapV",
+ "chapter_title": "Capítulo V — CONGRESO NACIONAL",
+ "sub_title": "Formación de la ley",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "63",
+ "adopted": "Artículo 63.- Las leyes a las cuales la Constitución confiere el carácter de orgánicas constitucionales y las que interpreten los preceptos constitucionales necesitarán, para su aprobación, modificación o derogación, de los tres quintos de los diputados y senadores en ejercicio.\nLas leyes de quórum calificado requerirán, para su aprobación, modificación o derogación, de la mayoría absoluta de los diputados y senadores en ejercicio.\n",
+ "today": "Artículo 66.- Las normas legales que interpreten preceptos constitucionales necesitarán, para su aprobación, modificación o derogación, de las cuatro séptimas partes de los diputados y senadores en ejercicio.\nLas normas legales a las cuales la Constitución confiere el carácter de ley orgánica constitucional y las leyes de quórum calificado se establecerán, modificarán o derogarán por la mayoría absoluta de los diputados y senadores en ejercicio.\nLas demás normas legales requerirán la mayoría de los miembros presentes de cada Cámara, o las mayorías que sean aplicables conforme a los artículos 68 y siguientes.",
+ "edit_count": 9,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 19,
+   "old": "leyes a las cuales la Constitución confiere el carácter de orgánicas constitucionales y las que interpreten los ",
+   "new": "normas legales que interpreten "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 145,
+   "old": "os tres quinto",
+   "new": "as tres quintas parte"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 215,
+   "old": "leyes de quórum calificado",
+   "new": "normas legales a las cuales la Constitución confiere el carácter de ley orgánica constitucional"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 380,
+   "old": "",
+   "new": "las cuatro séptimas partes de los diputados y senadores en ejercicio.\nLas normas legales de quórum calificado se establecerán, modificarán o derogarán por "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 604,
+   "old": "",
+   "new": "Las demás normas legales requerirán la mayoría de los miembros presentes de cada Cámara, o las mayorías que sean aplicables conforme a los artículos 65 y siguientes."
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 11,
+   "old": "3",
+   "new": "6"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 760,
+   "old": "5",
+   "new": "8"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21481,
+    "label": "Ley 21481",
+    "sec": ""
+   },
+   "date": "2022-08-23",
+   "day": 20220823,
+   "op": "splice",
+   "pos": 148,
+   "old": "tres quint",
+   "new": "cuatro séptim"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21535,
+    "label": "Ley 21535",
+    "sec": ""
+   },
+   "date": "2023-01-27",
+   "day": 20230127,
+   "op": "splice",
+   "pos": 318,
+   "old": "requerirán, para su aprobación, modificación o derogación, de las cuatro séptimas partes de los diputados y senadores en ejercicio.\nLas normas legal",
+   "new": "y las ley"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 63° D.O. 24.10.1980 | LEY N° 18.825 Art. único | Nº35 D.O. 17.08.1989",
+  "Ley 21481 | Art. único N° 1 | D.O. 23.08.2022",
+  "Ley 21535 | Art. único | D.O. 27.01.2023"
+ ],
+ "footnotes_today": []
+}

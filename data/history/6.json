@@ -1,0 +1,33 @@
+{
+ "id": "6",
+ "title": "Artículo 6",
+ "chapter_key": "CapI",
+ "chapter_title": "Capítulo I — BASES DE LA INSTITUCIONALIDAD",
+ "sub_title": "",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "6",
+ "adopted": "Artículo 6º.- Los órganos del Estado deben someter su acción a la Constitución y a las normas dictadas conforme a ella.\nLos preceptos de esta Constitución obligan tanto a los titulares o integrantes de dichos órganos como a toda persona, institución o grupo.\nLa infracción de esta norma generará las responsabilidades y sanciones que determine la ley.",
+ "today": "Artículo 6º.- Los órganos del Estado deben someter su acción a la Constitución y a las normas dictadas conforme a ella, y garantizar el orden institucional de la República.\nLos preceptos de esta Constitución obligan tanto a los titulares o integrantes de dichos órganos como a toda persona, institución o grupo.\nLa infracción de esta norma generará las responsabilidades y sanciones que determine la ley.",
+ "edit_count": 1,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 123,
+   "old": "",
+   "new": ", y garantizar el orden institucional de la República"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 6° D.O. 24.10.1980 | LEY N° 20.050 Art 1° | N° 2 D.O. 26.08.2005"
+ ],
+ "footnotes_today": []
+}

@@ -1,0 +1,119 @@
+{
+ "id": "15",
+ "title": "Artículo 15",
+ "chapter_key": "CapII",
+ "chapter_title": "Capítulo II — NACIONALIDAD Y CIUDADANIA",
+ "sub_title": "",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "15",
+ "adopted": "Artículo 15.- En las votaciones populares, el sufragio será personal, igualitario y secreto. Para los\nciudadanos será, además,\nobligatorio.\nSólo podrá convocarse a votación popular para las elecciones y plebiscitos expresamente previstos en esta Constitución.",
+ "today": "Artículo 15.- En las votaciones populares, el sufragio será personal, igualitario y secreto.\nEl sufragio será obligatorio en todas las elecciones y plebiscitos, salvo en las elecciones primarias. Una ley orgánica constitucional fijará las multas o sanciones que se aplicarán por el incumplimiento de este deber, los que estarán exentos de ellas y el procedimiento para su determinación.\nSólo podrá convocarse a votación popular para las elecciones y plebiscitos expresamente previstos en esta Constitución.",
+ "edit_count": 7,
+ "edits": [
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 83,
+   "old": " y",
+   "new": ","
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 167,
+   "old": "a ",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20337,
+    "label": "Ley 20337",
+    "sec": ""
+   },
+   "date": "2009-04-04",
+   "day": 20090404,
+   "op": "splice",
+   "pos": 92,
+   "old": ". Para los\nciudadanos será, además,\nobligato",
+   "new": " y volunta"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20337,
+    "label": "Ley 20337",
+    "sec": ""
+   },
+   "date": "2009-04-04",
+   "day": 20090404,
+   "op": "splice",
+   "pos": 131,
+   "old": "",
+   "new": "a "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21524,
+    "label": "Ley 21524",
+    "sec": ""
+   },
+   "date": "2023-01-04",
+   "day": 20230104,
+   "op": "splice",
+   "pos": 83,
+   "old": ", secreto y voluntario",
+   "new": " y secreto.\nEl sufragio será obligatorio para los electores en todas las elecciones y plebiscitos, salvo en las elecciones primarias. Una ley orgánica constitucional fijará las multas o sanciones que se aplicarán por el incumplimiento de este deber, los electores que estarán exentos de ellas y el procedimiento para su determinación"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21773,
+    "label": "Ley 21773",
+    "sec": ""
+   },
+   "date": "2026-01-01",
+   "day": 20260101,
+   "op": "splice",
+   "pos": 125,
+   "old": "para los electores ",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21773,
+    "label": "Ley 21773",
+    "sec": ""
+   },
+   "date": "2026-01-01",
+   "day": 20260101,
+   "op": "splice",
+   "pos": 322,
+   "old": "electores ",
+   "new": ""
+  }
+ ],
+ "notes_today": [
+  "Ley 20337 | Art. UNICO N° 1 | D.O. 04.04.2009",
+  "Ley 21773 | Art. ÚNICO Nº 2 | D.O. 07.10.2025",
+  "Ley 21524 | Art. único | Nºs 1 y 2 | D.O. 04.01.2023"
+ ],
+ "footnotes_today": []
+}

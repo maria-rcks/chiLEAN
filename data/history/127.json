@@ -1,0 +1,119 @@
+{
+ "id": "127",
+ "title": "Artículo 127",
+ "chapter_key": "CapXV",
+ "chapter_title": "Capítulo XV — REFORMA DE LA CONSTITUCIÓN Y DEL PROCEDIMIENTO PARA ELABORAR UNA NUEVA CONSTITUCIÓN DE LA REPÚBLICA",
+ "sub_title": "REFORMA DE LA CONSTITUCIÓN",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "116",
+ "adopted": "Artículo 116.- Los proyectos de reforma de la Constitución podrán ser iniciados por mensaje del Presidente de la República o por moción de cualquiera de los miembros del Congreso Nacional, con las limitaciones señaladas en el inciso primero del artículo 62.\nEl proyecto de reforma necesitará para ser aprobado en cada Cámara el voto conforme de las tres quintas partes de los diputados y senadores en ejercicio. Será aplicable a los proyectos de reforma constitucional el sistema de urgencias.",
+ "today": "Artículo 127.- Los proyectos de reforma de la Constitución podrán ser iniciados por mensaje del Presidente de la República o por moción de cualquiera de los miembros del Congreso Nacional, con las limitaciones señaladas en el inciso primero del artículo 65.\nEl proyecto de reforma necesitará para ser aprobado en cada Cámara el voto conforme de las cuatro séptimas partes de los diputados y senadores en ejercicio.\nEn lo no previsto en este Capítulo, serán aplicables a la tramitación de los proyectos de reforma constitucional las normas sobre formación de la ley, debiendo respetarse siempre los quórums señalados en el inciso anterior.",
+ "edit_count": 7,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 421,
+   "old": "",
+   "new": "Si la reforma recayere sobre los capítulos I, III, VII, X, XI o XIV, necesitará, en cada Cámara, la aprobación de las dos terceras partes de los diputados y senadores en ejercicio.\n"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 606,
+   "old": "Será aplicable a ",
+   "new": "En lo no previsto en este Capítulo, serán aplicables a la tramitación de "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 722,
+   "old": "el sistema de urgencias",
+   "new": "las normas sobre formación de la ley, debiendo respetarse siempre los quórums señalados en el inciso anterior"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 11,
+   "old": "16",
+   "new": "27"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 262,
+   "old": "2",
+   "new": "5"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 476,
+   "old": ", X, XI o XI",
+   "new": "I, XI, XII o X"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21481,
+    "label": "Ley 21481",
+    "sec": ""
+   },
+   "date": "2022-08-23",
+   "day": 20220823,
+   "op": "splice",
+   "pos": 358,
+   "old": "tres quintas partes de los diputados y senadores en ejercicio. Si la reforma recayere sobre los capítulos I, III, VIII, XI, XII o XV, necesitará, en cada Cámara, la aprobación de las dos tercer",
+   "new": "cuatro séptim"
+  }
+ ],
+ "notes_today": [
+  "CPR Art.116° D.O. | 24.10.1980",
+  "Ley 21481 | Art. único N° 2 | D.O. 23.08.2022",
+  "LEY N° 20.050 Art. 1° | N° 50 D.O. 26.08.2005"
+ ],
+ "footnotes_today": []
+}

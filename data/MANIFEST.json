@@ -1,0 +1,567 @@
+{
+  "source": "Biblioteca del Congreso Nacional de Chile (BCN) — LeyChile",
+  "norms": {
+    "7129": "Decreto Ley 3.464 (Constitución Política 1980, texto original y reformas hasta 2005)",
+    "242302": "Decreto 100 (Texto refundido, coordinado y sistematizado, 2005-presente)"
+  },
+  "snapshot_counts": {
+    "7129": 20,
+    "242302": 58
+  },
+  "latest_version": "2026-04-16",
+  "first_version": "1980-08-11",
+  "files": [
+    {
+      "file": ".cache/bcn/versiones_7129.json",
+      "url": "https://nuevo.leychile.cl/servicios/Consulta/get_versiones?idNorma=7129&formato=json",
+      "bytes": 10568,
+      "sha256": "a28c333cf3e0afff80a2e0ad4a4797282fb45c01c23a3a2bfcb5ed0c056eb7f5"
+    },
+    {
+      "file": ".cache/bcn/versiones_242302.json",
+      "url": "https://nuevo.leychile.cl/servicios/Consulta/get_versiones?idNorma=242302&formato=json",
+      "bytes": 39212,
+      "sha256": "57bf44575680839e2dcb8446e6543145d2c8f6c8411fdf826c199761bb626ec5"
+    },
+    {
+      "file": ".cache/bcn/vinc_242302_grouped.json",
+      "url": "https://nuevo.leychile.cl/servicios/Vinculaciones/get_vinculaciones?idNorma=242302&clase_vinculacion=modificacion&sentidoVinculacion=modifica_por&tipoAgrupacion=agrupar&itemsporpagina=200&npagina=1",
+      "bytes": 131634,
+      "sha256": "896f2f6b6b2ac5bb77265b85e93f479b3ca94059be2305c766458403a55317a2"
+    },
+    {
+      "file": ".cache/bcn/vinc_7129_grouped.json",
+      "url": "https://nuevo.leychile.cl/servicios/Vinculaciones/get_vinculaciones?idNorma=7129&clase_vinculacion=modificacion&sentidoVinculacion=modifica_por&tipoAgrupacion=agrupar&itemsporpagina=200&npagina=1",
+      "bytes": 37294,
+      "sha256": "e9a1ca712379dfbb58a8d4bb348bce5a3f52b508b75fc3aab0b7cb14b7653964"
+    },
+    {
+      "file": ".cache/bcn/vinc_242302_rect.json",
+      "url": "https://nuevo.leychile.cl/servicios/Vinculaciones/get_vinculaciones?idNorma=242302&clase_vinculacion=rectificacion&sentidoVinculacion=rectifica_por&tipoAgrupacion=agrupar&itemsporpagina=50&npagina=1",
+      "bytes": 5454,
+      "sha256": "503fede37efe42246a89344e08ec6ffbe22eb036127fea7bc210f93e2bfae155"
+    },
+    {
+      "file": ".cache/bcn/vinc_242302_ungrouped_p1.json",
+      "url": "https://nuevo.leychile.cl/servicios/Vinculaciones/get_vinculaciones?idNorma=242302&clase_vinculacion=modificacion&sentidoVinculacion=modifica_por&tipoAgrupacion=sin_agrupar&itemsporpagina=200&npagina=1",
+      "bytes": 107524,
+      "sha256": "02e9a504a448df0a77dd497f6b24a254615b458f92e29c134f492d9ceaa4429f"
+    },
+    {
+      "file": ".cache/bcn/vinc_242302_ungrouped_p2.json",
+      "url": "https://nuevo.leychile.cl/servicios/Vinculaciones/get_vinculaciones?idNorma=242302&clase_vinculacion=modificacion&sentidoVinculacion=modifica_por&tipoAgrupacion=sin_agrupar&itemsporpagina=200&npagina=2",
+      "bytes": 106536,
+      "sha256": "a76a610e2a6a1684447cf439524ef43e6728020e59596f1772586478c4b6f483"
+    },
+    {
+      "file": ".cache/bcn/vinc_242302_ungrouped_p3.json",
+      "url": "https://nuevo.leychile.cl/servicios/Vinculaciones/get_vinculaciones?idNorma=242302&clase_vinculacion=modificacion&sentidoVinculacion=modifica_por&tipoAgrupacion=sin_agrupar&itemsporpagina=200&npagina=3",
+      "bytes": 94819,
+      "sha256": "314eee79abfa94de090c43b8a0c91068ac97db2e90c0f5fd8a26bc8ffb8c5cf0"
+    },
+    {
+      "file": ".cache/bcn/vinc_242302_ungrouped_p4.json",
+      "url": "https://nuevo.leychile.cl/servicios/Vinculaciones/get_vinculaciones?idNorma=242302&clase_vinculacion=modificacion&sentidoVinculacion=modifica_por&tipoAgrupacion=sin_agrupar&itemsporpagina=200&npagina=4",
+      "bytes": 95441,
+      "sha256": "6649ec881c4f077f8eb41d467f1c4b1481dbbc2a3d34e215d8d36c1b82c701da"
+    },
+    {
+      "file": ".cache/bcn/vinc_242302_ungrouped_p5.json",
+      "url": "https://nuevo.leychile.cl/servicios/Vinculaciones/get_vinculaciones?idNorma=242302&clase_vinculacion=modificacion&sentidoVinculacion=modifica_por&tipoAgrupacion=sin_agrupar&itemsporpagina=200&npagina=5",
+      "bytes": 95843,
+      "sha256": "b4e61ebe8dba1b38bfa843cb721ad775dcdc320dafe89c904055e8dba4976959"
+    },
+    {
+      "file": ".cache/bcn/vinc_242302_ungrouped_p6.json",
+      "url": "https://nuevo.leychile.cl/servicios/Vinculaciones/get_vinculaciones?idNorma=242302&clase_vinculacion=modificacion&sentidoVinculacion=modifica_por&tipoAgrupacion=sin_agrupar&itemsporpagina=200&npagina=6",
+      "bytes": 88717,
+      "sha256": "7c13762be8eb1ffe512edf9e9847ae5f94ecf5a1ffd2f588c60c14971706116e"
+    },
+    {
+      "file": ".cache/bcn/obtxml_7129.xml",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=7129",
+      "bytes": 278402,
+      "sha256": "1d4aae5fc7f9551d9d385deb31651a3bdec62a4f4f2eefa01aceaf97638390e1"
+    },
+    {
+      "file": ".cache/bcn/obtxml_242302.xml",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+      "bytes": 561407,
+      "sha256": "f49fa004962f82559a19488ebbb916f0a268b37810d3a9b74659e9adff7d07ab"
+    },
+    {
+      "file": ".cache/bcn/opt9_242302.xml",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=9&idNorma=242302",
+      "bytes": 51522,
+      "sha256": "8947e199b8838c87114896fc50fa3bd8b30d5b518e3b6b3e49c874c99a6f13a1"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2005-09-22.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2005-09-22&agrupa_partes=1",
+      "bytes": 629672,
+      "sha256": "bebb84cc00a03a26a0ceb82b4427a37727a459d72a183b6240211d06d409ba73"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2007-02-16.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2007-02-16&agrupa_partes=1",
+      "bytes": 630691,
+      "sha256": "f33872675d62e06dda4716af180d11fcc6c3d7f433683d9d472b9ac3053e6b88"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2007-07-30.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2007-07-30&agrupa_partes=1",
+      "bytes": 632114,
+      "sha256": "ab449fb86ce8b3a92ff6d53f3d9f37cb1882ae9d5f880522d7fa102e6ee16456"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2008-01-10.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2008-01-10&agrupa_partes=1",
+      "bytes": 632699,
+      "sha256": "053a8f3f222be0a1f1905ddbe389f044b39c2058a2166aca717bbd9985b518cb"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2009-04-04.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2009-04-04&agrupa_partes=1",
+      "bytes": 632503,
+      "sha256": "e37d9880515ae76b826de08294427b5c90893a7aa0c9203f43f2bcf5e57e57ef"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2009-05-14.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2009-05-14&agrupa_partes=1",
+      "bytes": 632801,
+      "sha256": "5badf3319db25fd8ded869265dd1e7a095a13b511ffc2c303c788cdab6e0fdea"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2009-05-30.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2009-05-30&agrupa_partes=1",
+      "bytes": 634433,
+      "sha256": "32be77c27c6c6b0556cd2ffb74cf8ecf53cbf5ad36e143c078c83585298d8824"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2009-06-12.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2009-06-12&agrupa_partes=1",
+      "bytes": 635282,
+      "sha256": "f5c9c788fe4826013a38d3b585208288324da40b5f76718eae0d32d77f4d5a2f"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2009-10-28.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2009-10-28&agrupa_partes=1",
+      "bytes": 639870,
+      "sha256": "dc2d781a630a51b5902a3ae7cb35d450e0018903a3aeddbbbb62e25206b59144"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2010-01-04.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2010-01-04&agrupa_partes=1",
+      "bytes": 643022,
+      "sha256": "4ef80faca3e7968f55f3b3123643543d5110f5ce50f5bd059e595b379cf9b660"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2010-01-07.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2010-01-07&agrupa_partes=1",
+      "bytes": 643422,
+      "sha256": "42809d3f48b7a84dc9027ce04477aeac4c73a2e3cb704bab17856ca26e1c1623"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2011-04-27.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2011-04-27&agrupa_partes=1",
+      "bytes": 643698,
+      "sha256": "4a90e881a0a5816ed9fdab976dea98dffa1a9d54487f53731012f3f5ea9cc731"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2011-07-04.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2011-07-04&agrupa_partes=1",
+      "bytes": 644792,
+      "sha256": "d139f0eb82921016f5a9860d17de8a496a003e658697786a8203644f573048f8"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2011-07-11.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2011-07-11&agrupa_partes=1",
+      "bytes": 646295,
+      "sha256": "7c5b855e733aea90752bfafa6bf5e42e628bf96bb22d7336da0ab51734b79866"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2012-03-06.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2012-03-06&agrupa_partes=1",
+      "bytes": 646830,
+      "sha256": "dcd802610fff70004b2df243d24eeed2cb17a5bedee3c62e39702afffd994025"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2012-12-15.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2012-12-15&agrupa_partes=1",
+      "bytes": 647944,
+      "sha256": "cd14c35f6e65d72b141384bdd5c3ad743e3e49f60dea2fc4f623dad4dd4492e3"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2013-12-11.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2013-12-11&agrupa_partes=1",
+      "bytes": 647491,
+      "sha256": "658eac40b7e727f76af280a04c83adc5bbc8b56e2b00748f95d3edfa54a92fa7"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2014-02-15.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2014-02-15&agrupa_partes=1",
+      "bytes": 647718,
+      "sha256": "7c7cd48fc3616bd9e9942b4974ed732fed95442802869c74101f83bb260a754c"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2014-05-03.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2014-05-03&agrupa_partes=1",
+      "bytes": 648509,
+      "sha256": "ae9b8a04613edf20604a7a3b96269cfe20a8a3edc6be5ec585a4ca6688264d76"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2015-07-21.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2015-07-21&agrupa_partes=1",
+      "bytes": 649278,
+      "sha256": "4ee169327dba3f42799b929e4e24c94c15ba496f83c95c84ee570a9d83fc523e"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2015-10-20.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2015-10-20&agrupa_partes=1",
+      "bytes": 653253,
+      "sha256": "a65e51847e9919cdc44096c9c38dcbec01a17e78fb5acee7f1464d46fbaaea4c"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2015-11-16.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2015-11-16&agrupa_partes=1",
+      "bytes": 655242,
+      "sha256": "97c528e5bd062faa6b1d34860547a1201b7c311fd3ab1021836b99df9fb50e56"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2017-01-05.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2017-01-05&agrupa_partes=1",
+      "bytes": 665882,
+      "sha256": "9f08b908bb0aaf3c8affe9f022ac2c2d878576f1012e1cf500a0e2166934c919"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2017-05-04.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2017-05-04&agrupa_partes=1",
+      "bytes": 666050,
+      "sha256": "348cda862b0f4919fc3e96d93b991da3ae08016bcbc4bda091f01e69256b7c98"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2018-06-16.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2018-06-16&agrupa_partes=1",
+      "bytes": 666318,
+      "sha256": "fc109cd543c50d1faedafa763f03f5f491c274ee141ae5c6c8e3d2b2b4a68556"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2019-12-24.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2019-12-24&agrupa_partes=1",
+      "bytes": 704011,
+      "sha256": "9bab5aeb6f608e509c4eacdf41176a2003b7806fb5db53d2d224107c8e304586"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2020-03-24.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2020-03-24&agrupa_partes=1",
+      "bytes": 714127,
+      "sha256": "8a5f7bf0f4d949a5a5e6fe560ca7c7a6ef115aa0bfcdf605afd6233afa88f235"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2020-03-26.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2020-03-26&agrupa_partes=1",
+      "bytes": 724896,
+      "sha256": "daabace2bc3482b115fd71cf711350f26f12e8143e06e52297127a897ee7ae6e"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2020-05-28.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2020-05-28&agrupa_partes=1",
+      "bytes": 729364,
+      "sha256": "f7462d4c810ad75ed3cd6636b1bfb13ab7b7a1a82dbfcf693063b22a9025757b"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2020-05-30.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2020-05-30&agrupa_partes=1",
+      "bytes": 730676,
+      "sha256": "8fc6e49858ed77c09e643907b38ee42c8fecab46a8f11861ad27e66a4aece18c"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2020-07-08.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2020-07-08&agrupa_partes=1",
+      "bytes": 732628,
+      "sha256": "66b92bfa54e8fa6222dcbb5aa8c9cfc5daf71c656d279053b18592bfbe61c274"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2020-07-30.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2020-07-30&agrupa_partes=1",
+      "bytes": 737995,
+      "sha256": "3664262d879faec91010fc36d796470cc4c4ee6140b8f654a53e5c48a0edbf62"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2020-08-20.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2020-08-20&agrupa_partes=1",
+      "bytes": 739696,
+      "sha256": "0b0c3555dfefc42516740514c6ec3a4abfba23287feb6aa7e7a275a5c3f904b5"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2020-08-26.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2020-08-26&agrupa_partes=1",
+      "bytes": 750584,
+      "sha256": "0eff78fc872247d77035e5acc443cbc7527f032904482d65acd1d13c5878c59e"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2020-08-27.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2020-08-27&agrupa_partes=1",
+      "bytes": 757574,
+      "sha256": "fa348548af1e508ec74daa899e873c645708a45337d77065a87b640182a565be"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2020-12-10.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2020-12-10&agrupa_partes=1",
+      "bytes": 759814,
+      "sha256": "477e2748d5c5be87efd8952213cc37d1f69060fa87b8a743f6b144cce5445f41"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2020-12-23.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2020-12-23&agrupa_partes=1",
+      "bytes": 783802,
+      "sha256": "3abd286b954eabbceeb6839ec12fb62fbaab3eae944f160b87782e9c08ef0ab4"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2021-03-06.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2021-03-06&agrupa_partes=1",
+      "bytes": 786775,
+      "sha256": "840f8333bc957eea6d7f83e5eb8d4c6029c8bb21184948d10c94824196f84852"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2021-03-17.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2021-03-17&agrupa_partes=1",
+      "bytes": 796713,
+      "sha256": "825c4ebbb1ff867acfaccac84c56bec24a0f57536ab78030d13ea8ca3a6a37f9"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2021-03-27.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2021-03-27&agrupa_partes=1",
+      "bytes": 796934,
+      "sha256": "c9605933b15e8e26c02489c86958e995ceb46e9f019e0a5e7e57a62ee75f2c7c"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2021-04-07.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2021-04-07&agrupa_partes=1",
+      "bytes": 810238,
+      "sha256": "1292fad3b44553f89c9488614c81613286ca30de74973a80852545d9ad6173a6"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2021-04-28.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2021-04-28&agrupa_partes=1",
+      "bytes": 825825,
+      "sha256": "9e35ad5b931e8be5907333cad83c7cc99adbf5afa6cc31a529ddb35d2c3fd44b"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2021-10-25.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2021-10-25&agrupa_partes=1",
+      "bytes": 826453,
+      "sha256": "3f6f372216afce1489a93470406220932ba732c27020ff5024edc9b5a44f337c"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2022-03-11.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2022-03-11&agrupa_partes=1",
+      "bytes": 826946,
+      "sha256": "c708751437941a44af593ed570118b4572fb01698773525b3c3be6a3538b2a53"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2022-04-29.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2022-04-29&agrupa_partes=1",
+      "bytes": 831160,
+      "sha256": "1f447a03b626637900107fff333211419ae5ab986abae8496b81c40d1f341f62"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2022-08-23.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2022-08-23&agrupa_partes=1",
+      "bytes": 831367,
+      "sha256": "87ebf1b0ed2b89131483f533caa42052d455859e74f32e79aef952497c2e7fc5"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2023-01-04.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2023-01-04&agrupa_partes=1",
+      "bytes": 832718,
+      "sha256": "65f3dfd2a10e062b4efe5e62a2050f59cfba8da6d4a478758902324681da5614"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2023-01-17.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2023-01-17&agrupa_partes=1",
+      "bytes": 901287,
+      "sha256": "7796f85f1783e8ccd08cdec78999cd0cd914d4a4847f13b65d5ff05e3911e70d"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2023-01-27.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2023-01-27&agrupa_partes=1",
+      "bytes": 901262,
+      "sha256": "a5f3d661d466e7de0f5ca924908b625cb830a78db3eda3c07b0a539ab37875ee"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2023-02-03.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2023-02-03&agrupa_partes=1",
+      "bytes": 907430,
+      "sha256": "71eda7472e0a5e0eb33bb57e6322e33dbae1ce0c95b81ea0b3d002c5b6a40b3b"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2023-05-03.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2023-05-03&agrupa_partes=1",
+      "bytes": 907943,
+      "sha256": "5c36067b03da8860c9f79640291361eb66fb245e72cf25da2420e1765d155669"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2023-05-04.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2023-05-04&agrupa_partes=1",
+      "bytes": 909199,
+      "sha256": "f42f1465f352b92893ac8f25a8375f9d1fd3810fbbcfeb3f716b0c343dbee9c2"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2023-11-07.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2023-11-07&agrupa_partes=1",
+      "bytes": 909545,
+      "sha256": "7781168d9f02be1209e049065dca06ae54eabe7bc7fd999ec763ace183b7425d"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2024-01-19.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2024-01-19&agrupa_partes=1",
+      "bytes": 910734,
+      "sha256": "061b5f350b2653b3fe406e2395ee51f1d386597605419e51bbdd8d607fcd5398"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2025-10-07.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2025-10-07&agrupa_partes=1",
+      "bytes": 911558,
+      "sha256": "ee6af6b742386be39d42dfda4ed1cd5e42d1be6009f01cb319853f3d9888b165"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2026-01-01.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2026-01-01&agrupa_partes=1",
+      "bytes": 910754,
+      "sha256": "d62fd98b103d1798d34a229f68a693a5557e93738de5b9ba317b925917de6b2a"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2026-04-01.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2026-04-01&agrupa_partes=1",
+      "bytes": 914832,
+      "sha256": "5727a06514dfe7381f15ace84cc4f0afb2adcd5831dbbf40270cf3f03f24edf4"
+    },
+    {
+      "file": ".cache/bcn/snapshots/242302_2026-04-16.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=2026-04-16&agrupa_partes=1",
+      "bytes": 918917,
+      "sha256": "a2ee26e019d423b48779ffeafec2a4bd35c49311dd5e704321ca26075526777d"
+    },
+    {
+      "file": ".cache/bcn/snapshots/7129_1980-08-11.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=7129&idVersion=1980-08-11&agrupa_partes=1",
+      "bytes": 226547,
+      "sha256": "5b9ad8731e74a7d7919e88563a51714c5d29a4d8042c79dab5e467742b60ce05"
+    },
+    {
+      "file": ".cache/bcn/snapshots/7129_1989-08-17.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=7129&idVersion=1989-08-17&agrupa_partes=1",
+      "bytes": 233838,
+      "sha256": "52d2251257494d7297cb3fb0d0bb80e6aaaf5c30f6484edc08e48a8798b15eeb"
+    },
+    {
+      "file": ".cache/bcn/snapshots/7129_1991-04-01.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=7129&idVersion=1991-04-01&agrupa_partes=1",
+      "bytes": 235703,
+      "sha256": "cd7a7f55fa23b0a5237ab3e57b3183e896b7d9bc0d81c06c2246f8507eaadaeb"
+    },
+    {
+      "file": ".cache/bcn/snapshots/7129_1991-11-12.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=7129&idVersion=1991-11-12&agrupa_partes=1",
+      "bytes": 243127,
+      "sha256": "c80fefca5563904bd4707f671cac5d41b0e00951fe0296646b973d2c72ffdff1"
+    },
+    {
+      "file": ".cache/bcn/snapshots/7129_1994-03-04.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=7129&idVersion=1994-03-04&agrupa_partes=1",
+      "bytes": 243215,
+      "sha256": "5db726d4bd7744f1c233d5f2fe77573011b786e10fc747a487bc631e1dc59356"
+    },
+    {
+      "file": ".cache/bcn/snapshots/7129_1996-02-20.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=7129&idVersion=1996-02-20&agrupa_partes=1",
+      "bytes": 244245,
+      "sha256": "3a574fdf3d94219fc374150128b7b426d19aba7966d2873e3eb17a4e9449be40"
+    },
+    {
+      "file": ".cache/bcn/snapshots/7129_1997-09-16.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=7129&idVersion=1997-09-16&agrupa_partes=1",
+      "bytes": 257294,
+      "sha256": "f2e7f83ed18d7129f228bef9b49dd5eb2a98d20f00f6ff4be29df1cfe9edca5e"
+    },
+    {
+      "file": ".cache/bcn/snapshots/7129_1997-11-17.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=7129&idVersion=1997-11-17&agrupa_partes=1",
+      "bytes": 259651,
+      "sha256": "9f9dd518a3d1025f7c6656c49e3c9fb7d857dcf1e78f8d821b828c3e5d5aa614"
+    },
+    {
+      "file": ".cache/bcn/snapshots/7129_1997-12-22.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=7129&idVersion=1997-12-22&agrupa_partes=1",
+      "bytes": 269776,
+      "sha256": "f3ec5f62883347c2434ef324dd0bf6c627046f7b00884dacf1c70f6ebfb835e8"
+    },
+    {
+      "file": ".cache/bcn/snapshots/7129_1999-01-14.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=7129&idVersion=1999-01-14&agrupa_partes=1",
+      "bytes": 270660,
+      "sha256": "84529d927d2f7edd5f978b71328dffae2316bb335e5e6a7fb2f1728722854057"
+    },
+    {
+      "file": ".cache/bcn/snapshots/7129_1999-06-16.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=7129&idVersion=1999-06-16&agrupa_partes=1",
+      "bytes": 270889,
+      "sha256": "1fd12aacf8963126f936b418a9dc12257a589ea9357fe48e5f21324f3952129b"
+    },
+    {
+      "file": ".cache/bcn/snapshots/7129_1999-10-02.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=7129&idVersion=1999-10-02&agrupa_partes=1",
+      "bytes": 271072,
+      "sha256": "c9071df44d4c30905710fc52ec1dac5cb6aff9711aa5686b24056b09a9687244"
+    },
+    {
+      "file": ".cache/bcn/snapshots/7129_1999-11-04.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=7129&idVersion=1999-11-04&agrupa_partes=1",
+      "bytes": 271377,
+      "sha256": "4976b0e4627c0737e2fd8623f5751e4efeace1f20a04fd17c5a95bf02e50255a"
+    },
+    {
+      "file": ".cache/bcn/snapshots/7129_1999-11-05.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=7129&idVersion=1999-11-05&agrupa_partes=1",
+      "bytes": 272067,
+      "sha256": "fe6a1594130f7a19ce59a22bc58773598a07b35be48586609422cee98c3aac1c"
+    },
+    {
+      "file": ".cache/bcn/snapshots/7129_2000-04-28.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=7129&idVersion=2000-04-28&agrupa_partes=1",
+      "bytes": 273410,
+      "sha256": "4a9eca034db44a29e8c398a690a036dfee53e14f4367e84422b8ae4fdcc209a8"
+    },
+    {
+      "file": ".cache/bcn/snapshots/7129_2000-04-29.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=7129&idVersion=2000-04-29&agrupa_partes=1",
+      "bytes": 273715,
+      "sha256": "8ed51f4537730bd64d6643a7c811b8d75499a2d7213a8ba2af70c59108c43c8e"
+    },
+    {
+      "file": ".cache/bcn/snapshots/7129_2001-08-25.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=7129&idVersion=2001-08-25&agrupa_partes=1",
+      "bytes": 275277,
+      "sha256": "5a94349336fb706cb2a5efcdce8fbbe0d20a306bc496dc2d2e88d199443d673f"
+    },
+    {
+      "file": ".cache/bcn/snapshots/7129_2003-01-06.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=7129&idVersion=2003-01-06&agrupa_partes=1",
+      "bytes": 275757,
+      "sha256": "54853b8e257a4042859298db648bc0ab06e3f02fb85ba9142bbe60661272623d"
+    },
+    {
+      "file": ".cache/bcn/snapshots/7129_2003-05-22.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=7129&idVersion=2003-05-22&agrupa_partes=1",
+      "bytes": 275976,
+      "sha256": "c3d27910e28ce70fc8456484145c34a44e101e47b6033e65ee4048e42c4e3c93"
+    },
+    {
+      "file": ".cache/bcn/snapshots/7129_2005-08-26.json",
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=7129&idVersion=2005-08-26&agrupa_partes=1",
+      "bytes": 260006,
+      "sha256": "318cfd559ffe549f3fd4fcaeb86a1f565190eeb52d7f34043980371c617f7cbc"
+    }
+  ]
+}

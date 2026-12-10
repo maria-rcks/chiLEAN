@@ -1,0 +1,76 @@
+{
+ "id": "14",
+ "title": "Artículo 14",
+ "chapter_key": "CapII",
+ "chapter_title": "Capítulo II — NACIONALIDAD Y CIUDADANIA",
+ "sub_title": "",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "14",
+ "adopted": "Artículo 14.- Los extranjeros avecindados en Chile por más de cinco años, y que cumplan con los requisitos señalados en el inciso primero del artículo 13, podrán ejercer el derecho de sufragio en los casos y formas que determine la ley. ",
+ "today": "Artículo 14.- Los extranjeros avecindados en Chile por más de diez años ininterrumpidos, y que cumplan con los requisitos señalados en el inciso primero del artículo 13, podrán ejercer el derecho de sufragio en los casos y formas que determine la ley. Para estos efectos, los extranjeros sólo se considerarán avecindados a partir del momento en que obtengan un permiso de residencia definitiva. Con todo, durante el período de avecindamiento, no deberán registrar salidas del país por más de noventa días en cualquier período de doce meses.\nLos nacionalizados en conformidad al Nº 3º del artículo 10, tendrán opción a cargos públicos de elección popular sólo después de cinco años de estar en posesión de sus cartas de nacionalización.",
+ "edit_count": 4,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 243,
+   "old": "",
+   "new": "Los nacionalizados en conformidad al Nº 4º del artículo 10, tendrán opción a cargos públicos de elección popular sólo después de cinco años de estar en posesión de sus cartas de nacionalización."
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 284,
+   "old": "4",
+   "new": "3"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21773,
+    "label": "Ley 21773",
+    "sec": ""
+   },
+   "date": "2026-01-01",
+   "day": 20260101,
+   "op": "splice",
+   "pos": 64,
+   "old": "cinco añ",
+   "new": "diez años ininterrumpid"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21773,
+    "label": "Ley 21773",
+    "sec": ""
+   },
+   "date": "2026-01-01",
+   "day": 20260101,
+   "op": "splice",
+   "pos": 258,
+   "old": "",
+   "new": "Para estos efectos, los extranjeros sólo se considerarán avecindados a partir del momento en que obtengan un permiso de residencia definitiva. Con todo, durante el período de avecindamiento, no deberán registrar salidas del país por más de noventa días en cualquier período de doce meses.\n"
+  }
+ ],
+ "notes_today": [
+  "Ley 21773 | Art. ÚNICO Nº 1 | D.O. 07.10.2025",
+  "LEY N° 20.050 Art. 1° N° 7 | D.O. 26.08.2005"
+ ],
+ "footnotes_today": []
+}

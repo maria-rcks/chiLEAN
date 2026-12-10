@@ -1,0 +1,48 @@
+{
+ "id": "69",
+ "title": "Artículo 69",
+ "chapter_key": "CapV",
+ "chapter_title": "Capítulo V — CONGRESO NACIONAL",
+ "sub_title": "Formación de la ley",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "66",
+ "adopted": "Artículo 66.- Todo proyecto puede ser objeto de adiciones o correcciones en los trámites que corresponda, tanto en la Cámara de Diputados como en el Senado; pero en ningún caso se admitirán las que no tengan relación directa con las ideas matrices o fundamentales del proyecto.\nEl Presidente de la respectiva corporación o comisión y el o los autores de la indicación o corrección formulada en contravención a esta norma, sufriran la sanción establecida en el artículo 57, inciso sexto, de esta Constitución.\nAprobado un proyecto en la Cámara de su origen, pasará inmediatamente a la otra para su discusión.",
+ "today": "Artículo 69.- Todo proyecto puede ser objeto de adiciones o correcciones en los trámites que corresponda, tanto en la Cámara de Diputados como en el Senado; pero en ningún caso se admitirán las que no tengan relación directa con las ideas matrices o fundamentales del proyecto.\nAprobado un proyecto en la Cámara de su origen, pasará inmediatamente a la otra para su discusión.",
+ "edit_count": 2,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 284,
+   "old": "El Presidente de la respectiva corporación o comisión y el o los autores de la indicación o corrección formulada en contravención a esta norma, sufriran la sanción establecida en el artículo 57, inciso sexto, de esta Constitución.\n",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 11,
+   "old": "6",
+   "new": "9"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 66° D.O. 24.10.1980 | LEY N° 18.825 Art. único | Nº37 D.O. 17.08.1989",
+  "CPR Art. 66° D.O. 24.10.1980"
+ ],
+ "footnotes_today": []
+}

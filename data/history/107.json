@@ -1,0 +1,75 @@
+{
+ "id": "107",
+ "title": "Artículo 107",
+ "chapter_key": "CapXII",
+ "chapter_title": "Capítulo XII — CONSEJO DE SEGURIDAD NACIONAL",
+ "sub_title": "",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "96",
+ "adopted": "Artículo 96.- Serán funciones del Consejo de Seguridad Nacional:\na) Asesorar al Presidente de la República en cualquier materia vinculada a la seguridad nacional en que éste lo solicite;\nb) Representar, a cualquiera autoridad establecida por la Constitución, su opinión frente a algún hecho, acto o materia que, a su juicio, atente gravemente en contra de las bases de la institucionalidad o pueda comprometer la seguridad nacional;\nc) Informar, previamente, respecto de las materias a que se refiere el número 14 del artículo 60;\nd) Recabar de las autoridades y funcionarios de la administración todos los antecedentes relacionados con la seguridad exterior e interior del Estado. En tal caso, el requerido estará obligado a proporcionarlos y su negativa será sancionada en la forma que establezca la ley, y\ne) Ejercer las demás atribuciones que esta Constitución le encomienda.\nLos acuerdos u opiniones a que se refiere la letra b) serán públicos o reservados, según lo determine para cada caso particular el Consejo.\nUn reglamento dictado por el propio Consejo establecerá las demás disposiciones concernientes a su organización y funcionamiento.",
+ "today": "Artículo 107.- El Consejo de Seguridad Nacional se reunirá cuando sea convocado por el Presidente de la República y requerirá como quórum para sesionar el de la mayoría absoluta de sus integrantes.\nEl Consejo no adoptará acuerdos sino para dictar el reglamento a que se refiere el inciso final de la presente disposición. En sus sesiones, cualquiera de sus integrantes podrá expresar su opinión frente a algún hecho, acto o materia que diga relación con las bases de la institucionalidad o la seguridad nacional.\nLas actas del Consejo serán públicas, a menos que la mayoría de sus miembros determine lo contrario.\nUn reglamento dictado por el propio Consejo establecerá las demás disposiciones concernientes a su organización, funcionamiento y publicidad de sus debates.",
+ "edit_count": 4,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 194,
+   "old": "Representar, a cualquiera autoridad establecida por la Constitución",
+   "new": "Hacer presente, al Presidente de la República, al Congreso Nacional o al Tribunal Constitucional"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 549,
+   "old": "4",
+   "new": "3"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 13,
+   "old": "- Serán funciones del Consejo de Seguridad Nacional:\na) Asesorar al Presidente de la República en cualquier materia vinculada a la seguridad nacional en que éste lo solicite;\nb) Hacer presente, al Presidente de la República, al Congreso Nacional o al Tribunal Constitucional, su opinión frente a algún hecho, acto o materia que, a su juicio, atente gravemente en contra de las bases de la institucionalidad o pueda comprometer la seguridad nacional;\nc) Informar, previamente, respecto de las materias a que se refiere el número 13 del artículo 60;\nd) Recabar de las autoridades y funcionarios de la administración todos los antecedentes relacionados con la seguridad exterior e interior del Estado. En tal caso, el requerido estará obligado a proporcionarlos y su negativa será sancionada en la forma que establezca la ley, y\ne) Ejercer las demás atribuciones que esta Constitución le encomienda.\nLos acuerdos u opiniones a que se refiere la letra b) serán públicos o reservados, según lo determine para cada caso particular el Consejo.\nUn reglamento dictado por el propio Consejo establecerá las demás disposiciones concernientes a su organización y funcionamiento",
+   "new": " El Consejo de Seguridad Nacional se reunirá cuando sea convocado por el Presidente de la República y requerirá como quórum para sesionar el de la mayoría absoluta de sus integrantes.\nEl Consejo no adoptará acuerdos sino para dictar el reglamento a que se refiere el inciso final de la presente disposición. En sus sesiones, cualquiera de sus integrantes podrá expresar su opinión frente a algún hecho, acto o materia que diga relación con las bases de la institucionalidad o la seguridad nacional.\nLas actas del Consejo serán públicas, a menos que la mayoría de sus miembros determine lo contrario.\nUn reglamento dictado por el propio Consejo establecerá las demás disposiciones concernientes a su organización, funcionamiento y publicidad de sus debates"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 10,
+   "old": "96.",
+   "new": "107.-"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 96° D.O. 24.10.1980 | LEY N° 18.825 Art. único | Nº46 D.O. 17.08.1989 | LEY N° 20.050 Art. 1° N° | 48 D.O. 26.08.2005"
+ ],
+ "footnotes_today": []
+}

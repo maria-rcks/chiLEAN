@@ -1,0 +1,73 @@
+{
+ "id": "T8",
+ "title": "Disposición Transitoria 8ª",
+ "chapter_key": "Transitorias",
+ "chapter_title": "Disposiciones Transitorias",
+ "sub_title": "",
+ "is_trans": true,
+ "in_242302": true,
+ "pre2005_key": "T36",
+ "adopted": null,
+ "today": "OCTAVA.- Las normas del capítulo VII \"Ministerio Público\", regirán al momento de entrar en vigencia la ley orgánica constitucional del Ministerio Público. Esta ley podrá establecer fechas diferentes para la entrada en vigor de sus disposiciones, como también determinar su aplicación gradual en las diversas materias y regiones del país.\nEl capítulo VII \"Ministerio Público\", la ley orgánica constitucional del Ministerio Público y las leyes que, complementando dichas normas, modifiquen el Código Orgánico de Tribunales y el Código de Procedimiento Penal, se aplicarán exclusivamente a los hechos acaecidos con posterioridad a la entrada en vigencia de tales disposiciones.",
+ "edit_count": 4,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19519,
+    "label": "Ley 19519",
+    "sec": ""
+   },
+   "date": "1997-09-16",
+   "day": 19970916,
+   "op": "create",
+   "new": "Trigesimasexta.- Las normas del capítulo VI-A \"Ministerio Público\", regirán al momento de entrar en vigencia la ley orgánica constitucional del Ministerio Público. Esta ley podrá establecer fechas diferentes para la entrada en vigor de sus disposiciones, como también determinar su aplicación gradual en las diversas materias y regiones del país.\nEl capítulo VI-A \"Ministerio Público\", la ley orgánica constitucional del Ministerio Público y las leyes que, complementando dichas normas, modifiquen el Código Orgánico de Tribunales y el Código de Procedimiento Penal, se aplicarán exclusivamente a los hechos acaecidos con posterioridad a la entrada en vigencia de tales disposiciones."
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 0,
+   "old": "Trigesimasexta",
+   "new": "OCTAVA"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 36,
+   "old": "-A",
+   "new": "I"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 362,
+   "old": "-A",
+   "new": "I"
+  }
+ ],
+ "notes_today": [
+  "CPR TRIGESIMA SEXTA | DISPOSICION TRANSITORIA. | LEY N° 19.519 Art. único | Nº8 D.O. 16.09.1997."
+ ],
+ "footnotes_today": []
+}

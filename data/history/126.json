@@ -1,0 +1,62 @@
+{
+ "id": "126",
+ "title": "Artículo 126",
+ "chapter_key": "CapXIV",
+ "chapter_title": "Capítulo XIV — GOBIERNO Y ADMINISTRACIÓN INTERIOR DEL ESTADO",
+ "sub_title": "Disposiciones Generales",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "115",
+ "adopted": "Artículo 115.- La ley determinará la forma de resolver las cuestiones de competencia que pudieren suscitarse entre las autoridades nacionales, regionales, provinciales y comunales.\nAsimismo, establecerá el modo de dirimir las discrepancias que se produzcan entre el intendente y los consejos regionales, y entre el alcalde y los consejos comunales, con motivo de la aprobación de los proyectos relativos a los planes de desarrollo y de los presupuéstos, respectivamente.",
+ "today": "Artículo 126.- La ley determinará la forma de resolver las cuestiones de competencia que pudieren suscitarse entre las autoridades nacionales, regionales, provinciales y comunales.\nAsimismo, establecerá el modo de dirimir las discrepancias que se produzcan entre el gobernador regional y el consejo regional, así como entre el alcalde y el concejo.",
+ "edit_count": 3,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 282,
+   "old": "los consejos regionales, y entre el alcalde y los consejos comunales, con motivo de la aprobación de los proyectos relativos a los planes de desarrollo y de los presupuéstos, respectivamente",
+   "new": "el consejo regional, así como entre el alcalde y el concejo"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 11,
+   "old": "15",
+   "new": "26"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20990,
+    "label": "Ley 20990",
+    "sec": ""
+   },
+   "date": "2017-01-05",
+   "day": 20170105,
+   "op": "splice",
+   "pos": 269,
+   "old": "intendente",
+   "new": "gobernador regional"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 115° D.O. | 24.10.1980 | LEY N° 19.097 Art. 12º | D.O. 12.11.1991",
+  "Ley 20990 | Art. ÚNICO N° 14 | D.O. 05.01.2017"
+ ],
+ "footnotes_today": []
+}

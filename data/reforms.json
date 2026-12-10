@@ -1,0 +1,605 @@
+{
+  "total_reforms": 74,
+  "versions_7129": [
+    "1980-08-11",
+    "1989-08-17",
+    "1991-04-01",
+    "1991-11-12",
+    "1994-03-04",
+    "1996-02-20",
+    "1997-09-16",
+    "1997-11-17",
+    "1997-12-22",
+    "1999-01-14",
+    "1999-06-16",
+    "1999-10-02",
+    "1999-11-04",
+    "1999-11-05",
+    "2000-04-28",
+    "2000-04-29",
+    "2001-08-25",
+    "2003-01-06",
+    "2003-05-22",
+    "2005-08-26"
+  ],
+  "versions_242302": [
+    "2005-09-22",
+    "2007-02-16",
+    "2007-07-30",
+    "2008-01-10",
+    "2009-04-04",
+    "2009-05-14",
+    "2009-05-30",
+    "2009-06-12",
+    "2009-10-28",
+    "2010-01-04",
+    "2010-01-07",
+    "2011-04-27",
+    "2011-07-04",
+    "2011-07-11",
+    "2012-03-06",
+    "2012-12-15",
+    "2013-12-11",
+    "2014-02-15",
+    "2014-05-03",
+    "2015-07-21",
+    "2015-10-20",
+    "2015-11-16",
+    "2017-01-05",
+    "2017-05-04",
+    "2018-06-16",
+    "2019-12-24",
+    "2020-03-24",
+    "2020-03-26",
+    "2020-05-28",
+    "2020-05-30",
+    "2020-07-08",
+    "2020-07-30",
+    "2020-08-20",
+    "2020-08-26",
+    "2020-08-27",
+    "2020-12-10",
+    "2020-12-23",
+    "2021-03-06",
+    "2021-03-17",
+    "2021-03-27",
+    "2021-04-07",
+    "2021-04-28",
+    "2021-10-25",
+    "2022-03-11",
+    "2022-04-29",
+    "2022-08-23",
+    "2023-01-04",
+    "2023-01-17",
+    "2023-01-27",
+    "2023-02-03",
+    "2023-05-03",
+    "2023-05-04",
+    "2023-11-07",
+    "2024-01-19",
+    "2025-10-07",
+    "2026-01-01",
+    "2026-04-01",
+    "2026-04-16"
+  ],
+  "reforms": [
+    {
+      "norma": "Ley 21810",
+      "idNorma": "1223237",
+      "fecha_publicacion": "16-ABR-2026",
+      "organismo": "MINISTERIO DE SEGURIDAD PÚBLICA",
+      "titulo": "MODIFICA LA CARTA FUNDAMENTAL PARA INCORPORAR A GENDARMERÍA DE CHILE DENTRO DE LAS FUERZAS DE ORDEN Y SEGURIDAD PÚBLICA"
+    },
+    {
+      "norma": "Ley 21773",
+      "idNorma": "1217272",
+      "fecha_publicacion": "07-OCT-2025",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "MODIFICA LA CARTA FUNDAMENTAL EN MATERIA DE DERECHO DE SUFRAGIO DE PERSONAS EXTRANJERAS"
+    },
+    {
+      "norma": "Ley 21644",
+      "idNorma": "1200723",
+      "fecha_publicacion": "02-FEB-2024",
+      "organismo": "MINISTERIO DE JUSTICIA Y DERECHOS HUMANOS",
+      "titulo": "MODIFICA LA CARTA FUNDAMENTAL PARA CREAR LA FISCALÍA SUPRATERRITORIAL, ESPECIALIZADA EN CRIMEN ORGANIZADO Y DELITOS DE ALTA COMPLEJIDAD, AL INTERIOR DEL MINISTERIO PÚBLICO"
+    },
+    {
+      "norma": "Ley 21654",
+      "idNorma": "1200388",
+      "fecha_publicacion": "19-ENE-2024",
+      "organismo": "MINISTERIO DEL INTERIOR Y SEGURIDAD PÚBLICA",
+      "titulo": "MODIFICA LA CARTA FUNDAMENTAL EN MATERIA DE PRÓRROGAS SUCESIVAS DEL ESTADO DE EXCEPCIÓN CONSTITUCIONAL DE EMERGENCIA, EN LAS CONDICIONES QUE INDICA"
+    },
+    {
+      "norma": "Ley 21626",
+      "idNorma": "1197664",
+      "fecha_publicacion": "07-NOV-2023",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "MODIFICA LA CARTA FUNDAMENTAL PARA HACER APLICABLE AL PLEBISCITO CONSTITUCIONAL LA DISPOSICIÓN QUE INDICA"
+    },
+    {
+      "norma": "Ley 21574",
+      "idNorma": "1191805",
+      "fecha_publicacion": "04-MAY-2023",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "MODIFICA LA CONSTITUCIÓN POLÍTICA DE LA REPÚBLICA CON EL OBJETO DE ESTABLECER PARIDAD DE GÉNERO EN EL CONSEJO CONSTITUCIONAL"
+    },
+    {
+      "norma": "Ley 21568",
+      "idNorma": "1191770",
+      "fecha_publicacion": "03-MAY-2023",
+      "organismo": "MINISTERIO DEL INTERIOR Y SEGURIDAD PÚBLICA",
+      "titulo": "MODIFICA LA CARTA FUNDAMENTAL EN MATERIA DE REGULACIÓN MIGRATORIA"
+    },
+    {
+      "norma": "Ley 21542",
+      "idNorma": "1188583",
+      "fecha_publicacion": "03-FEB-2023",
+      "organismo": "MINISTERIO DEL INTERIOR Y SEGURIDAD PÚBLICA",
+      "titulo": "MODIFICA LA CARTA FUNDAMENTAL CON EL OBJETO DE PERMITIR LA PROTECCIÓN DE INFRAESTRUCTURA CRÍTICA POR PARTE DE LAS FUERZAS ARMADAS, EN CASO DE PELIGRO GRAVE O INMINENTE"
+    },
+    {
+      "norma": "Ley 21535",
+      "idNorma": "1188344",
+      "fecha_publicacion": "27-ENE-2023",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "SUSTITUYE EL ARTÍCULO 66 DE LA CARTA FUNDAMENTAL, EN RELACIÓN CON LOS QUÓRUMS NECESARIOS PARA LA APROBACIÓN, MODIFICACIÓN O DEROGACIÓN DE LAS NORMAS LEGALES QUE SE INDICAN"
+    },
+    {
+      "norma": "Ley 21533",
+      "idNorma": "1187896",
+      "fecha_publicacion": "17-ENE-2023",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "MODIFICA LA CONSTITUCIÓN POLÍTICA DE LA REPÚBLICA CON EL OBJETO DE ESTABLECER UN PROCEDIMIENTO PARA LA ELABORACIÓN Y APROBACIÓN DE UNA NUEVA CONSTITUCIÓN POLÍTICA DE LA REPÚBLICA"
+    },
+    {
+      "norma": "Ley 21524",
+      "idNorma": "1187324",
+      "fecha_publicacion": "04-ENE-2023",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "MODIFICA LA CARTA FUNDAMENTAL PARA RESTABLECER EL VOTO OBLIGATORIO EN LAS ELECCIONES POPULARES"
+    },
+    {
+      "norma": "Ley 21481",
+      "idNorma": "1180303",
+      "fecha_publicacion": "23-AGO-2022",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "MODIFICA QUÓRUMS DE REFORMA DE LA CONSTITUCIÓN POLÍTICA DE LA REPÚBLICA"
+    },
+    {
+      "norma": "Ley 21448",
+      "idNorma": "1175443",
+      "fecha_publicacion": "29-ABR-2022",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "MODIFICA LA CARTA FUNDAMENTAL PARA INCORPORAR LAS NORMAS DE LA LEY N° 21.385, QUE MODIFICA LA LEGISLACIÓN ELECTORAL, PARA PRIVILEGIAR LA CERCANÍA AL DOMICILIO DEL ELECTOR EN LA ASIGNACIÓN DEL LOCAL DE VOTACIÓN, PARA EL PLEBISCITO CONSTITUCIONAL"
+    },
+    {
+      "norma": "Ley 21432",
+      "idNorma": "1173543",
+      "fecha_publicacion": "11-MAR-2022",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "REFORMA CONSTITUCIONAL EN MATERIA DE RENUNCIA DE CONVENCIONALES CONSTITUYENTES"
+    },
+    {
+      "norma": "Ley 21383",
+      "idNorma": "1166983",
+      "fecha_publicacion": "25-OCT-2021",
+      "organismo": "MINISTERIO DE CIENCIA, TECNOLOGÍA, CONOCIMIENTO E INNOVACIÓN",
+      "titulo": "MODIFICA LA CARTA FUNDAMENTAL, PARA ESTABLECER EL DESARROLLO CIENTÍFICO Y TECNOLÓGICO AL SERVICIO DE LAS PERSONAS"
+    },
+    {
+      "norma": "Ley 21330",
+      "idNorma": "1158938",
+      "fecha_publicacion": "28-ABR-2021",
+      "organismo": "MINISTERIO DEL TRABAJO Y PREVISIÓN SOCIAL",
+      "titulo": "MODIFICA LA CARTA FUNDAMENTAL, PARA ESTABLECER Y REGULAR UN MECANISMO EXCEPCIONAL DE RETIRO DE FONDOS PREVISIONALES Y ANTICIPO DE RENTAS VITALICIAS, EN LAS CONDICIONES QUE INDICA"
+    },
+    {
+      "norma": "Ley 21324",
+      "idNorma": "1157863",
+      "fecha_publicacion": "07-ABR-2021",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "POSTERGA LAS PRÓXIMAS ELECCIONES MUNICIPALES, DE GOBERNADORES REGIONALES Y DE CONVENCIONALES CONSTITUYENTES POR MOTIVO DEL COVID-19"
+    },
+    {
+      "norma": "Ley 21318",
+      "idNorma": "1157483",
+      "fecha_publicacion": "27-MAR-2021",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "REFORMA CONSTITUCIONAL QUE AMPLÍA EL PLAZO DE AUTORIZACIÓN PARA QUE EL CONGRESO NACIONAL SESIONE POR MEDIOS TELEMÁTICOS"
+    },
+    {
+      "norma": "Ley 21317",
+      "idNorma": "1157063",
+      "fecha_publicacion": "17-MAR-2021",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "AMPLÍA A DOS DÍAS LAS PRÓXIMAS ELECCIONES MUNICIPALES, DE GOBERNADORES REGIONALES Y DE CONVENCIONALES CONSTITUYENTES, FIJA REGLAS ESPECIALES PARA SU DESARROLLO, Y SEÑALA INSCRIPCIÓN DE CANDIDATURAS EN LOS TÉRMINOS QUE INDICA"
+    },
+    {
+      "norma": "Ley 21315",
+      "idNorma": "1156683",
+      "fecha_publicacion": "06-MAR-2021",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "SOBRE PROPAGANDA ELECTORAL DE LOS CANDIDATOS A CONVENCIONALES CONSTITUYENTES"
+    },
+    {
+      "norma": "Ley 21298",
+      "idNorma": "1153843",
+      "fecha_publicacion": "23-DIC-2020",
+      "organismo": "MINISTERIO DE DESARROLLO SOCIAL Y FAMILIA",
+      "titulo": "MODIFICA LA CARTA FUNDAMENTAL PARA RESERVAR ESCAÑOS A REPRESENTANTES DE LOS PUEBLOS INDÍGENAS EN LA CONVENCIÓN CONSTITUCIONAL Y PARA RESGUARDAR Y PROMOVER LA PARTICIPACIÓN DE LAS PERSONAS CON DISCAPACIDAD EN LA ELECCIÓN DE CONVENCIONALES CONSTITUYENTES"
+    },
+    {
+      "norma": "Ley 21296",
+      "idNorma": "1153083",
+      "fecha_publicacion": "10-DIC-2020",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "MODIFICA LA CARTA FUNDAMENTAL PARA FACILITAR LA SUSCRIPCIÓN DE PATROCINIOS Y LA DECLARACIÓN E INSCRIPCIÓN DE LISTAS DE CANDIDATURAS INDEPENDIENTES, CON MIRAS A LA ELECCIÓN DE LOS INTEGRANTES DEL ÓRGANO CONSTITUYENTE A QUE SE REFIERE SU DISPOSICIÓN VIGÉSIMO NOVENA TRANSITORIA"
+    },
+    {
+      "norma": "Ley 21257",
+      "idNorma": "1148744",
+      "fecha_publicacion": "27-AGO-2020",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "REFORMA CONSTITUCIONAL QUE FACULTA AL SERVICIO ELECTORAL A DICTAR LAS NORMAS E INSTRUCCIONES NECESARIAS PARA EL DESARROLLO DEL PLEBISCITO NACIONAL DISPUESTO EN EL ARTÍCULO 130 DE LA CONSTITUCIÓN Y OTROS PROCESOS ELECTORALES EN LOS TÉRMINOS QUE SE INDICAN"
+    },
+    {
+      "norma": "Ley 21261",
+      "idNorma": "1148743",
+      "fecha_publicacion": "26-AGO-2020",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "REFORMA CONSTITUCIONAL QUE REGULA EL FINANCIAMIENTO Y LA PROPAGANDA DE LAS CAMPAÑAS PARA EL PLEBISCITO CONSTITUYENTE"
+    },
+    {
+      "norma": "Ley 21253",
+      "idNorma": "1148564",
+      "fecha_publicacion": "20-AGO-2020",
+      "organismo": "MINISTERIO DE HACIENDA",
+      "titulo": "REFORMA CONSTITUCIONAL QUE FACULTA AL BANCO CENTRAL PARA COMPRAR Y VENDER, EN EL MERCADO SECUNDARIO ABIERTO, INSTRUMENTOS DE DEUDA EMITIDOS POR EL FISCO, EN SITUACIONES EXCEPCIONALES QUE INDICA"
+    },
+    {
+      "norma": "Ley 21248",
+      "idNorma": "1147862",
+      "fecha_publicacion": "30-JUL-2020",
+      "organismo": "MINISTERIO DEL TRABAJO Y PREVISIÓN SOCIAL",
+      "titulo": "REFORMA CONSTITUCIONAL QUE PERMITE EL RETIRO EXCEPCIONAL DE LOS FONDOS ACUMULADOS DE CAPITALIZACIÓN INDIVIDUAL EN LAS CONDICIONES QUE INDICA"
+    },
+    {
+      "norma": "Ley 21238",
+      "idNorma": "1147301",
+      "fecha_publicacion": "08-JUL-2020",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "REFORMA CONSTITUCIONAL PARA LIMITAR LA REELECCIÓN DE LAS AUTORIDADES QUE INDICA"
+    },
+    {
+      "norma": "Ley 21237",
+      "idNorma": "1146001",
+      "fecha_publicacion": "30-MAY-2020",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "REFORMA CONSTITUCIONAL QUE PERMITE EL FUNCIONAMIENTO DEL CONGRESO PLENO POR MEDIOS TELEMÁTICOS Y ESTABLECE UNA NUEVA FECHA PARA LA CUENTA A QUE SE REFIERE EL ARTÍCULO 24 DE LA CONSTITUCIÓN PARA EL AÑO 2020"
+    },
+    {
+      "norma": "Ley 21233",
+      "idNorma": "1145781",
+      "fecha_publicacion": "28-MAY-2020",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "MODIFICA LA CONSTITUCIÓN POLÍTICA DE LA REPÚBLICA EN MATERIA DE DETERMINACIÓN DE REMUNERACIONES DE AUTORIDADES Y FUNCIONARIOS QUE INDICA"
+    },
+    {
+      "norma": "Ley 21219",
+      "idNorma": "1143740",
+      "fecha_publicacion": "26-MAR-2020",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "REFORMA CONSTITUCIONAL QUE AUTORIZA AL CONGRESO NACIONAL A SESIONAR POR MEDIOS TELEMÁTICOS EN LOS CASOS QUE INDICA"
+    },
+    {
+      "norma": "Ley 21221",
+      "idNorma": "1143800",
+      "fecha_publicacion": "26-MAR-2020",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "REFORMA CONSTITUCIONAL QUE ESTABLECE UN NUEVO ITINERARIO ELECTORAL PARA EL PLEBISCITO CONSTITUYENTE Y OTROS EVENTOS ELECTORALES QUE INDICA"
+    },
+    {
+      "norma": "Ley 21216",
+      "idNorma": "1143661",
+      "fecha_publicacion": "24-MAR-2020",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "MODIFICA LA CARTA FUNDAMENTAL PARA PERMITIR LA CONFORMACIÓN DE PACTOS ELECTORALES DE INDEPENDIENTES Y GARANTIZAR LA PARIDAD DE GÉNERO EN LAS CANDIDATURAS Y EN LA INTEGRACIÓN DEL ÓRGANO CONSTITUYENTE QUE SE CONFORME PARA LA CREACIÓN DE UNA NUEVA CONSTITUCIÓN POLÍTICA DE LA REPÚBLICA"
+    },
+    {
+      "norma": "Ley 21200",
+      "idNorma": "1140340",
+      "fecha_publicacion": "24-DIC-2019",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "MODIFICA EL CAPÍTULO XV DE LA CONSTITUCIÓN POLÍTICA DE LA REPÚBLICA"
+    },
+    {
+      "norma": "Ley 21096",
+      "idNorma": "1119730",
+      "fecha_publicacion": "16-JUN-2018",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "CONSAGRA EL DERECHO A PROTECCIÓN DE LOS DATOS PERSONALES"
+    },
+    {
+      "norma": "Ley 21011",
+      "idNorma": "1102437",
+      "fecha_publicacion": "04-MAY-2017",
+      "organismo": "MINISTERIO DEL INTERIOR Y SEGURIDAD PÚBLICA",
+      "titulo": "MODIFICA LA FECHA DE LA CUENTA QUE DEBE RENDIR EL PRESIDENTE DE LA REPÚBLICA ANTE EL CONGRESO PLENO"
+    },
+    {
+      "norma": "Ley 20990",
+      "idNorma": "1098725",
+      "fecha_publicacion": "05-ENE-2017",
+      "organismo": "MINISTERIO DEL INTERIOR Y SEGURIDAD PÚBLICA",
+      "titulo": "DISPONE LA ELECCIÓN POPULAR DEL ÓRGANO EJECUTIVO DEL GOBIERNO REGIONAL"
+    },
+    {
+      "norma": "Ley 20870",
+      "idNorma": "1083852",
+      "fecha_publicacion": "16-NOV-2015",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "ESTABLECE LA CESACIÓN EN LOS CARGOS DE PARLAMENTARIO, ALCALDE, CONSEJERO REGIONAL Y CONCEJAL, POR INFRACCIÓN GRAVE A LAS NORMAS SOBRE TRANSPARENCIA, LÍMITES Y CONTROL DEL GASTO ELECTORAL"
+    },
+    {
+      "norma": "Ley 20860",
+      "idNorma": "1082962",
+      "fecha_publicacion": "20-OCT-2015",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "REFORMA CONSTITUCIONAL QUE OTORGA AUTONOMÍA CONSTITUCIONAL AL SERVICIO ELECTORAL"
+    },
+    {
+      "norma": "Ley 20854",
+      "idNorma": "1079688",
+      "fecha_publicacion": "21-JUL-2015",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE GOBIERNO",
+      "titulo": "ESTABLECE LA OBLIGACIÓN DE LAS AUTORIDADES DEL CONGRESO NACIONAL A RENDIR UNA CUENTA PÚBLICA ANUAL"
+    },
+    {
+      "norma": "Ley 20748",
+      "idNorma": "1061853",
+      "fecha_publicacion": "03-MAY-2014",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "REGULA EL EJERCICIO DEL SUFRAGIO DE LOS CIUDADANOS QUE SE ENCUENTRAN FUERA DEL PAÍS"
+    },
+    {
+      "norma": "Ley 20725",
+      "idNorma": "1059478",
+      "fecha_publicacion": "15-FEB-2014",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "EN MATERIA DE INTEGRACIÓN DE LA CÁMARA DE DIPUTADOS"
+    },
+    {
+      "norma": "Ley 20710",
+      "idNorma": "1057032",
+      "fecha_publicacion": "11-DIC-2013",
+      "organismo": "MINISTERIO DE EDUCACIÓN",
+      "titulo": "REFORMA CONSTITUCIONAL QUE ESTABLECE LA OBLIGATORIEDAD DEL SEGUNDO NIVEL DE TRANSICIÓN Y CREA UN SISTEMA DE FINANCIAMIENTO GRATUITO DESDE EL NIVEL MEDIO MENOR"
+    },
+    {
+      "norma": "Ley 20644",
+      "idNorma": "1046748",
+      "fecha_publicacion": "15-DIC-2012",
+      "organismo": "MINISTERIO DEL INTERIOR Y SEGURIDAD PÚBLICA;SUBSECRETARÍA DE DESARROLLO REGIONAL Y ADMINISTRATIVO",
+      "titulo": "REFORMA CONSTITUCIONAL QUE ESTABLECE UN MECANISMO TRANSITORIO PARA LA ELECCIÓN DE CONSEJEROS REGIONALES"
+    },
+    {
+      "norma": "Ley 20573",
+      "idNorma": "1037692",
+      "fecha_publicacion": "06-MAR-2012",
+      "organismo": "MINISTERIO DEL INTERIOR Y SEGURIDAD PÚBLICA;SUBSECRETARÍA DEL INTERIOR",
+      "titulo": "REFORMA CONSTITUCIONAL SOBRE TERRITORIOS ESPECIALES DE ISLA DE PASCUA Y ARCHIPIÉLAGO JUAN FERNÁNDEZ"
+    },
+    {
+      "norma": "Ley 20516",
+      "idNorma": "1027573",
+      "fecha_publicacion": "11-JUL-2011",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "REFORMA CONSTITUCIONAL QUE ESTABLECE LA OBLIGACIÓN DE OTORGAR DEFENSA PENAL Y ASESORÍA JURÍDICA A LAS PERSONAS NATURALES QUE HAN SIDO VÍCTIMAS DE DELITOS Y QUE NO PUEDEN PROCURÁRSELAS POR SÍ MISMAS"
+    },
+    {
+      "norma": "Ley 20515",
+      "idNorma": "1027335",
+      "fecha_publicacion": "04-JUL-2011",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "REFORMA CONSTITUCIONAL PARA ADECUAR LOS PLAZOS VINCULADOS A LAS ELECCIONES PRESIDENCIALES"
+    },
+    {
+      "norma": "Ley 20503",
+      "idNorma": "1024821",
+      "fecha_publicacion": "27-ABR-2011",
+      "organismo": "MINISTERIO DE DEFENSA NACIONAL;SUBSECRETARÍA PARA LAS FUERZAS ARMADAS",
+      "titulo": "REFORMA CONSTITUCIONAL RELATIVO A LA SUPERVIGILANCIA Y CONTROL DE ARMAS"
+    },
+    {
+      "norma": "Ley 20414",
+      "idNorma": "1009826",
+      "fecha_publicacion": "04-ENE-2010",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA;SUBSECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "REFORMA CONSTITUCIONAL EN MATERIA DE TRANSPARENCIA, MODERNIZACIÓN DEL ESTADO Y CALIDAD DE LA POLÍTICA"
+    },
+    {
+      "norma": "Ley 20390",
+      "idNorma": "1007453",
+      "fecha_publicacion": "28-OCT-2009",
+      "organismo": "MINISTERIO DEL INTERIOR;SUBSECRETARÍA DE DESARROLLO REGIONAL Y ADMINISTRATIVO",
+      "titulo": "REFORMA CONSTITUCIONAL EN MATERIA DE GOBIERNO Y ADMINISTRACIÓN REGIONAL"
+    },
+    {
+      "norma": "Ley 20354",
+      "idNorma": "1003292",
+      "fecha_publicacion": "12-JUN-2009",
+      "organismo": "MINISTERIO DEL INTERIOR;SUBSECRETARÍA DEL INTERIOR",
+      "titulo": "REFORMA CONSTITUCIONAL QUE MODIFICA LA FECHA DE ELECCIÓN DE PRESIDENTE DE LA REPÚBLICA"
+    },
+    {
+      "norma": "Ley 20352",
+      "idNorma": "1002776",
+      "fecha_publicacion": "30-MAY-2009",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "REFORMA CONSTITUCIONAL QUE AUTORIZA AL ESTADO DE CHILE PARA RECONOCER EL ESTATUTO DE ROMA, QUE CREA LA CORTE PENAL INTERNACIONAL"
+    },
+    {
+      "norma": "Ley 20346",
+      "idNorma": "1002169",
+      "fecha_publicacion": "14-MAY-2009",
+      "organismo": "MINISTERIO DEL INTERIOR;SUBSECRETARÍA DEL INTERIOR",
+      "titulo": "REFORMA CONSTITUCIONAL EN MATERIA DE ASOCIACIONISMO MUNICIPAL"
+    },
+    {
+      "norma": "Ley 20337",
+      "idNorma": "1000965",
+      "fecha_publicacion": "04-ABR-2009",
+      "organismo": "MINISTERIO DEL INTERIOR;SUBSECRETARÍA DEL INTERIOR",
+      "titulo": "REFORMA CONSTITUCIONAL QUE MODIFICA LOS ARTÍCULOS 15 Y 18 DE LA CARTA FUNDAMENTAL CON EL OBJETO DE CONSAGRAR EL SUFRAGIO COMO UN DERECHO DE LOS CIUDADANOS Y SU INSCRIPCIÓN AUTOMÁTICA EN LOS REGISTROS ELECTORALES"
+    },
+    {
+      "norma": "Ley 20245",
+      "idNorma": "268255",
+      "fecha_publicacion": "10-ENE-2008",
+      "organismo": "MINISTERIO DE JUSTICIA",
+      "titulo": "REFORMA CONSTITUCIONAL QUE REGULA LA ENTRADA EN VIGENCIA DE LAS LEYES PROCESALES QUE INDICA"
+    },
+    {
+      "norma": "Ley 20193",
+      "idNorma": "263040",
+      "fecha_publicacion": "30-JUL-2007",
+      "organismo": "MINISTERIO DEL INTERIOR;SUBSECRETARIA DEL INTERIOR",
+      "titulo": "REFORMA CONSTITUCIONAL QUE ESTABLECE LOS TERRITORIOS ESPECIALES DE ISLA DE PASCUA Y ARCHIPIELAGO JUAN FERNANDEZ"
+    },
+    {
+      "norma": "Ley 20162",
+      "idNorma": "258379",
+      "fecha_publicacion": "16-FEB-2007",
+      "organismo": "MINISTERIO DE EDUCACION",
+      "titulo": "REFORMA CONSTITUCIONAL QUE ESTABLECE LA OBLIGATORIEDAD DE LA EDUCACION PARVULARIA EN SU SEGUNDO NIVEL DE TRANSICION"
+    },
+    {
+      "norma": "Ley 20050",
+      "idNorma": "241331",
+      "fecha_publicacion": "26-AGO-2005",
+      "organismo": "MINISTERIO SECRETARIA GENERAL;DE LA PRESIDENCIA",
+      "titulo": "REFORMA CONSTITUCIONAL QUE INTRODUCE DIVERSAS MODIFICACIONES A LA CONSTITUCION POLITICA DE LA REPUBLICA"
+    },
+    {
+      "norma": "Ley 19876",
+      "idNorma": "210495",
+      "fecha_publicacion": "22-MAY-2003",
+      "organismo": "MINISTERIO DE EDUCACIÓN",
+      "titulo": "REFORMA CONSTITUCIONAL QUE ESTABLECE LA OBLIGATORIEDAD Y GRATUIDAD DE LA EDUCACION MEDIA"
+    },
+    {
+      "norma": "Ley 19742",
+      "idNorma": "188827",
+      "fecha_publicacion": "25-AGO-2001",
+      "organismo": "MINISTERIO SECRETARIA GENERAL DE GOBIERNO",
+      "titulo": "REFORMA CONSTITUCIONAL QUE ELIMINA LA CENSURA CINEMATOGRAFICA SUSTITUYENDOLA POR UN SISTEMA DE CALIFICACION Y QUE CONSAGRA EL DERECHO A LA LIBRE CREACION ARTISTICA"
+    },
+    {
+      "norma": "Ley 19671",
+      "idNorma": "167310",
+      "fecha_publicacion": "29-ABR-2000",
+      "organismo": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
+      "titulo": "REFORMA CONSTITUCIONAL QUE MODIFICA EL ARTICULO 117 DE LA CARTA FUNDAMENTAL, EN LO RELATIVO A LA OPORTUNIDAD EN QUE HAN DE REUNIRSE LAS DOS CAMARAS PARA APROBAR UNA REFORMA CONSTITUCIONAL"
+    },
+    {
+      "norma": "Ley 19672",
+      "idNorma": "167168",
+      "fecha_publicacion": "28-ABR-2000",
+      "organismo": "MINISTERIO SECRETARIA GENERAL DE LA PRESIDENCIA",
+      "titulo": "REFORMA CONSTITUCIONAL QUE MODIFICA EL ARTICULO 30 DE LA CARTA FUNDAMENTAL, CON EL FIN DE ESTABLECER EL ESTATUTO DE LOS EX PRESIDENTES DE LA REPUBLICA"
+    },
+    {
+      "norma": "Ley 19643",
+      "idNorma": "146611",
+      "fecha_publicacion": "05-NOV-1999",
+      "organismo": "MINISTERIO DEL INTERIOR;SUBSECRETARIA DEL INTERIOR",
+      "titulo": "INTRODUCE MODIFICACIONES A LOS ARTICULOS 26, 27 Y 84 DE LA CONSTITUCION POLITICA DE LA REPUBLICA, SOBRE CALIFICACION DE LA ELECCION DE PRESIDENTE DE LA REPUBLICA Y TRIBUNAL CALIFICADOR DE ELECCIONES"
+    },
+    {
+      "norma": "Ley 19634",
+      "idNorma": "144589",
+      "fecha_publicacion": "02-OCT-1999",
+      "organismo": "MINISTERIO DE EDUCACION",
+      "titulo": "REFORMA LA CONSTITUCION POLITICA DE LA REPUBLICA, ESTABLECIENDO EL RECONOCIMIENTO DE LA EDUCACION PARVULARIA"
+    },
+    {
+      "norma": "Ley 19611",
+      "idNorma": "137783",
+      "fecha_publicacion": "16-JUN-1999",
+      "organismo": "MINISTERIO DE JUSTICIA",
+      "titulo": "ESTABLECE IGUALDAD JURIDICA ENTRE HOMBRES Y MUJERES"
+    },
+    {
+      "norma": "Ley 19597",
+      "idNorma": "129735",
+      "fecha_publicacion": "14-ENE-1999",
+      "organismo": "MINISTERIO DE JUSTICIA",
+      "titulo": "MODIFICA EL ARTICULO 74 DE LA CONSTITUCION POLITICA DE LA REPUBLICA"
+    },
+    {
+      "norma": "Ley 19541",
+      "idNorma": "81905",
+      "fecha_publicacion": "22-DIC-1997",
+      "organismo": "MINISTERIO DE JUSTICIA",
+      "titulo": "REFORMA CONSTITUCIONAL RELATIVA AL PODER JUDICIAL"
+    },
+    {
+      "norma": "Ley 19526",
+      "idNorma": "76752",
+      "fecha_publicacion": "17-NOV-1997",
+      "organismo": "MINISTERIO DEL INTERIOR",
+      "titulo": "REFORMA CONSTITUCIONAL SOBRE ADMINISTRACION COMUNAL"
+    },
+    {
+      "norma": "Ley 19519",
+      "idNorma": "75674",
+      "fecha_publicacion": "16-SEP-1997",
+      "organismo": "MINISTERIO DE JUSTICIA",
+      "titulo": "CREA EL MINISTERIO PUBLICO"
+    },
+    {
+      "norma": "Ley 19448",
+      "idNorma": "30815",
+      "fecha_publicacion": "20-FEB-1996",
+      "organismo": "MINISTERIO DEL INTERIOR",
+      "titulo": "INCORPORA DISPOSICION TRANSITORIA QUE INDICA A LA CONSTITUCION POLITICA DE LA REPUBLICA"
+    },
+    {
+      "norma": "Ley 19295",
+      "idNorma": "30662",
+      "fecha_publicacion": "04-MAR-1994",
+      "organismo": "MINISTERIO DEL INTERIOR",
+      "titulo": "MODIFICA ARTICULO 25 DE LA CONSTITUCION POLITICA DE LA REPUBLICA"
+    },
+    {
+      "norma": "Ley 19174",
+      "idNorma": "30541",
+      "fecha_publicacion": "12-NOV-1992",
+      "organismo": "MINISTERIO DEL INTERIOR",
+      "titulo": "INTERPRETA INCISO SEGUNDO DE LA DISPOSICION TRIGESIMA TERCERA TRANSITORIA DE LA CONSTITUCION POLITICA DE LA REPUBLICA"
+    },
+    {
+      "norma": "Ley 19097",
+      "idNorma": "30464",
+      "fecha_publicacion": "12-NOV-1991",
+      "organismo": "MINISTERIO DEL INTERIOR",
+      "titulo": "MODIFICA LA CONSTITUCION POLITICA DE LA REPUBLICA EN MATERIA DE GOBIERNOS REGIONALES Y ADMINISTRACION COMUNAL"
+    },
+    {
+      "norma": "Ley 19055",
+      "idNorma": "30422",
+      "fecha_publicacion": "01-ABR-1991",
+      "organismo": "MINISTERIO DE JUSTICIA",
+      "titulo": "MODIFICA LA CONSTITUCION POLITICA DE LA REPUBLICA"
+    },
+    {
+      "norma": "Ley 18825",
+      "idNorma": "30201",
+      "fecha_publicacion": "17-AGO-1989",
+      "organismo": "MINISTERIO DEL INTERIOR",
+      "titulo": "MODIFICA LA CONSTITUCION POLITICA DE LA REPUBLICA DE CHILE"
+    }
+  ]
+}

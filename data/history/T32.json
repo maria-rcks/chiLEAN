@@ -1,0 +1,105 @@
+{
+ "id": "T32",
+ "title": "Disposición Transitoria 32ª",
+ "chapter_key": "Transitorias",
+ "chapter_title": "Disposiciones Transitorias",
+ "sub_title": "",
+ "is_trans": true,
+ "in_242302": true,
+ "pre2005_key": null,
+ "adopted": null,
+ "today": "TRIGÉSIMA SEGUNDA. Hasta por el plazo de dos años a contar de la publicación de la presente reforma, y por la actual pandemia de COVID-19, la Cámara de Diputados, el Senado y el Congreso Pleno, este último para efectos de lo dispuesto en los artículos 24 y 56 bis, podrán funcionar por medios telemáticos una vez declarada una cuarentena sanitaria o un estado de excepción constitucional por calamidad pública que signifique grave riesgo para la salud o vida de los habitantes del país o de una o más regiones, que les impida sesionar, total o parcialmente, y mientras este impedimento subsista.\nPara las sesiones de las cámaras se requerirá el acuerdo de los Comités que representen a los dos tercios de los integrantes de la respectiva cámara. Ellas podrán sesionar, votar proyectos de ley y de reforma constitucional y ejercer sus facultades exclusivas.\nEl procedimiento telemático deberá asegurar que el voto de los parlamentarios sea personal, fundado e indelegable.\nEn los casos del Congreso Pleno, a que se refiere el inciso primero, los Presidentes de ambas Corporaciones acordarán la dependencia del Congreso Nacional en la que se cumplirán estas obligaciones, quiénes podrán concurrir presencialmente a esas sesiones y si éstas deben realizarse de manera total o parcialmente telemática.\nLa cuenta del estado administrativo y político de la Nación ante el Congreso Pleno a que se refiere el inciso tercero del artículo 24, el año 2020 se realizará el día 31 de julio.",
+ "edit_count": 6,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21219,
+    "label": "Ley 21219",
+    "sec": ""
+   },
+   "date": "2020-03-26",
+   "day": 20200326,
+   "op": "create",
+   "new": "TRIGÉSIMA SEGUNDA. por el plazo de un año a contar de la publicación de la presente reforma, la Cámara de Diputados y el Senado podrán funcionar por medios telemáticos una vez declarada una cuarentena sanitaria o un estado de excepción constitucional por calamidad pública que signifique grave riesgo para la salud o vida de los habitantes del país o de una o más regiones, que les impida sesionar, total o parcialmente, y mientras este impedimento subsista.\nPara ello se requerirá el acuerdo de los Comités que representen a los dos tercios de los integrantes de la respectiva cámara. Ellas podrán sesionar, votar proyectos de ley y de reforma constitucional y ejercer sus facultades exclusivas.\nEl procedimiento telemático deberá asegurar que el voto de los parlamentarios sea personal, fundado e indelegable.\n"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21237,
+    "label": "Ley 21237",
+    "sec": ""
+   },
+   "date": "2020-05-30",
+   "day": 20200530,
+   "op": "splice",
+   "pos": 119,
+   "old": " y el Senado",
+   "new": ", el Senado y el Congreso Pleno, este último para efectos de lo dispuesto en los artículos 24 y 56 bis,"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21237,
+    "label": "Ley 21237",
+    "sec": ""
+   },
+   "date": "2020-05-30",
+   "day": 20200530,
+   "op": "splice",
+   "pos": 567,
+   "old": "ello",
+   "new": "las sesiones de las cámaras"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21237,
+    "label": "Ley 21237",
+    "sec": ""
+   },
+   "date": "2020-05-30",
+   "day": 20200530,
+   "op": "splice",
+   "pos": 945,
+   "old": "",
+   "new": "En los casos del Congreso Pleno, a que se refiere el inciso primero, los Presidentes de ambas Corporaciones acordarán la dependencia del Congreso Nacional en la que se cumplirán estas obligaciones, quiénes podrán concurrir presencialmente a esas sesiones y si éstas deben realizarse de manera total o parcialmente telemática.\nLa cuenta del estado administrativo y político de la Nación ante el Congreso Pleno a que se refiere el inciso tercero del artículo 24, el año 2020 se realizará el día 31 de julio."
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21318,
+    "label": "Ley 21318",
+    "sec": ""
+   },
+   "date": "2021-03-27",
+   "day": 20210327,
+   "op": "splice",
+   "pos": 20,
+   "old": "por el plazo de un año",
+   "new": "Hasta por el plazo de dos años"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21318,
+    "label": "Ley 21318",
+    "sec": ""
+   },
+   "date": "2021-03-27",
+   "day": 20210327,
+   "op": "splice",
+   "pos": 104,
+   "old": "",
+   "new": "y por la actual pandemia de COVID-19, "
+  }
+ ],
+ "notes_today": [
+  "Ley 21219 | Art. ÚNICO | D.O. 26.03.2020",
+  "Ley 21318 | Art. ÚNICO | D.O. 27.03.2021",
+  "Ley 21237 | Art. único N° 1 | D.O. 30.05.2020",
+  "Ley 21237 | Art. único N° 2 | D.O. 30.05.2020",
+  "Ley 21237 | Art. único N° 3 | D.O. 30.05.2020"
+ ],
+ "footnotes_today": []
+}

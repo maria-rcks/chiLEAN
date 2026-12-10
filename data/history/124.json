@@ -1,0 +1,229 @@
+{
+ "id": "124",
+ "title": "Artículo 124",
+ "chapter_key": "CapXIV",
+ "chapter_title": "Capítulo XIV — GOBIERNO Y ADMINISTRACIÓN INTERIOR DEL ESTADO",
+ "sub_title": "Disposiciones Generales",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "113",
+ "adopted": "Artículo 113.- Para ser designado intendente, gobernador o alcalde, se requerirá ser ciudadano con derecho a sufragio y tener los demás requisitos de idoneidad que la ley señale.\nLos cargos de intendente, gobernador y alcalde son incompatibles entre sí.\nSe exceptúan de esta norma los intendentes regionales, en cuanto podran ser gobernadores de la provincia que sea cabecera de la región.\nLa incompatibilidad referida no regira respecto de los alcaldes designados por el Presidente de la República. Ningún Tribunal procederá criminalmente contra un intendente o gobernador sin que la Corte de Apelaciones respectiva haya declarado que ha lugar la formación de causa. ",
+ "today": "Artículo 124.- Para ser elegido gobernador regional, consejero regional, alcalde o concejal y para ser designado delegado presidencial regional o delegado presidencial provincial, se requerirá ser ciudadano con derecho a sufragio, tener los demás requisitos de idoneidad que la ley señale, en su caso, y residir en la región a lo menos en los últimos dos años anteriores a su designación o elección.\nLos cargos de gobernador regional, consejero regional, alcalde, concejal, delegado presidencial regional y delegado presidencial provincial serán incompatibles entre sí.\nEl cargo de gobernador regional es incompatible con todo otro empleo o comisión retribuidos con fondos del Fisco, de las municipalidades, de las entidades fiscales autónomas, semifiscales o de las empresas del Estado o en las que el Fisco tenga intervención por aportes de capital, y con toda otra función o comisión de la misma naturaleza. Se exceptúan los empleos docentes y las funciones o comisiones de igual carácter de la enseñanza superior, media y especial, dentro de los límites que fije la ley. Asimismo, el cargo de gobernador regional es incompatible con las funciones de directores o consejeros, aun cuando sean ad honorem, en las entidades fiscales autónomas, semifiscales o en las empresas estatales, o en las que el Estado tenga participación por aporte de capital.\nPor el solo hecho de su proclamación por el Tribunal Calificador de Elecciones, el gobernador regional electo cesará en todo otro cargo, empleo o comisión que desempeñe.\nNingún gobernador regional, desde el momento de su proclamación por el Tribunal Calificador de Elecciones, puede ser nombrado para un empleo, función o comisión de los referidos en los incisos precedentes. Sin perjuicio de lo anterior, esta disposición no rige en caso de guerra exterior; pero sólo los cargos conferidos en estado de guerra son compatibles con las funciones de gobernador regional.\nNingún gobernador regional, delegado presidencial regional o delegado presidencial provincial, desde el día de su elección o designación, según el caso, puede ser acusado o privado de su libertad, salvo el caso de delito flagrante, si el Tribunal de Alzada de la jurisdicción respectiva, en pleno, no autoriza previamente la acusación declarando haber lugar a la formación de causa. De esta resolución podrá apelarse ante la Corte Suprema.\nEn caso de ser arrestado algún gobernador regional, delegado presidencial regional o delegado presidencial provincial por delito flagrante, será puesto inmediatamente a disposición del Tribunal de Alzada respectivo, con la información sumaria correspondiente. El Tribunal procederá, entonces, conforme a lo dispuesto en el inciso anterior.\nDesde el momento en que se declare, por resolución firme, haber lugar a formación de causa, queda el gobernador regional, delegado presidencial regional o delegado presidencial provincial imputado suspendido de su cargo y sujeto al juez competente.",
+ "edit_count": 15,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 45,
+   "old": ", gobernador o alcalde",
+   "new": " o gobernador y para ser elegido miembro del consejo regional o concejal"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 169,
+   "old": " y",
+   "new": ","
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 230,
+   "old": "",
+   "new": " y residir en la región a lo menos en los últimos dos años anteriores a su designación o elección"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 370,
+   "old": " y alcalde so",
+   "new": ", miembro del consejo regional y concejal será"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 444,
+   "old": "Se exceptúan de esta norma los intendentes regionales, en cuanto podran ser gobernadores de la provincia que sea cabecera de la región.\nLa incompatibilidad referida no regira respecto de los alcaldes designados por el Presidente de la República. ",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 11,
+   "old": "13",
+   "new": "24"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20390,
+    "label": "Ley 20390",
+    "sec": ""
+   },
+   "date": "2009-10-28",
+   "day": 20091028,
+   "op": "splice",
+   "pos": 78,
+   "old": "miembro del consejo regional o concejal, se requerirá ser ciudadano con derecho a sufragio, tener los demás requisitos de idoneidad que la ley señale y residir en la región a lo menos en los últimos dos años anteriores a su designación o elección.\nLos cargos de intendente, gobernador, miembro del consejo regional y concejal serán incompatibles entre sí.\nNingún Tribunal procederá criminalmente contra un intendente o gobernador sin que la Corte de Apelaciones respectiva haya declarado que ha lugar la formación de causa. ",
+   "new": "consejero regional, alcalde o concejal, se requerirá ser ciudadano con derecho a sufragio, tener los demás requisitos de idoneidad que la ley señale y residir en la región a lo menos en los últimos dos años anteriores a su designación o elección.\nLos cargos de intendente, gobernador, consejero regional, alcalde y concejal serán incompatibles entre sí.\nNingún intendente, gobernador o presidente del consejo regional, desde el día de su designación o elección, según el caso, puede ser acusado o privado de su libertad, salvo el caso de delito flagrante, si el Tribunal de Alzada de la jurisdicción respectiva, en pleno, no autoriza previamente la acusación declarando haber lugar a la formación de causa. De esta resolución podrá apelarse ante la Corte Suprema.\nEn caso de ser arrestado algún intendente, gobernador o presidente de consejo regional por delito flagrante, será puesto inmediatamente a disposición del Tribunal de Alzada respectivo, con la información sumaria correspondiente. El Tribunal procederá, entonces, conforme a lo dispuesto en el inciso anterior.\nDesde el momento en que se declare, por resolución firme, haber lugar a formación de causa, queda el intendente, gobernador o presidente del consejo regional imputado suspendido de su cargo y sujeto al juez competente."
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20990,
+    "label": "Ley 20990",
+    "sec": ""
+   },
+   "date": "2017-01-05",
+   "day": 20170105,
+   "op": "splice",
+   "pos": 25,
+   "old": "designado intendente o gobernador y para ser elegido",
+   "new": "elegido gobernador regional,"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20990,
+    "label": "Ley 20990",
+    "sec": ""
+   },
+   "date": "2017-01-05",
+   "day": 20170105,
+   "op": "splice",
+   "pos": 92,
+   "old": "",
+   "new": " y para ser designado delegado presidencial regional o delegado presidencial provincial"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20990,
+    "label": "Ley 20990",
+    "sec": ""
+   },
+   "date": "2017-01-05",
+   "day": 20170105,
+   "op": "splice",
+   "pos": 292,
+   "old": "",
+   "new": ", en su caso,"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20990,
+    "label": "Ley 20990",
+    "sec": ""
+   },
+   "date": "2017-01-05",
+   "day": 20170105,
+   "op": "splice",
+   "pos": 423,
+   "old": "intendente, gobernador",
+   "new": "gobernador regional"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20990,
+    "label": "Ley 20990",
+    "sec": ""
+   },
+   "date": "2017-01-05",
+   "day": 20170105,
+   "op": "splice",
+   "pos": 471,
+   "old": " y concej",
+   "new": ", concejal, delegado presidencial regional y delegado presidencial provinci"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20990,
+    "label": "Ley 20990",
+    "sec": ""
+   },
+   "date": "2017-01-05",
+   "day": 20170105,
+   "op": "splice",
+   "pos": 581,
+   "old": "Ningún intendente, gobernador o presidente del consejo regional, desde el día de su designación o elec",
+   "new": "El cargo de gobernador regional es incompatible con todo otro empleo o comisión retribuidos con fondos del Fisco, de las municipalidades, de las entidades fiscales autónomas, semifiscales o de las empresas del Estado o en las que el Fisco tenga intervención por aportes de capital, y con toda otra función o comisión de la misma naturaleza. Se exceptúan los empleos docentes y las funciones o comisiones de igual carácter de la enseñanza superior, media y especial, dentro de los límites que fije la ley. Asimismo, el cargo de gobernador regional es incompatible con las funciones de directores o consejeros, aun cuando sean ad honorem, en las entidades fiscales autónomas, semifiscales o en las empresas estatales, o en las que el Estado tenga participación por aporte de capital.\nPor el solo hecho de su proclamación por el Tribunal Calificador de Elecciones, el gobernador regional electo cesará en todo otro cargo, empleo o comisión que desempeñe.\nNingún gobernador regional, desde el momento de su proclamación por el Tribunal Calificador de Elecciones, puede ser nombrado para un empleo, función o comisión de los referidos en los incisos precedentes. Sin perjuicio de lo anterior, esta disposición no rige en caso de guerra exterior; pero sólo los cargos conferidos en estado de guerra son compatibles con las funciones de gobernador regional.\nNingún gobernador regional, delegado presidencial regional o delegado presidencial provincial, desde el día de su elección o designa"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20990,
+    "label": "Ley 20990",
+    "sec": ""
+   },
+   "date": "2017-01-05",
+   "day": 20170105,
+   "op": "splice",
+   "pos": 2435,
+   "old": "intendente, gobernador o presidente de consejo region",
+   "new": "gobernador regional, delegado presidencial regional o delegado presidencial provinci"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20990,
+    "label": "Ley 20990",
+    "sec": ""
+   },
+   "date": "2017-01-05",
+   "day": 20170105,
+   "op": "splice",
+   "pos": 2851,
+   "old": "intendente, gobernador o presidente del consejo region",
+   "new": "gobernador regional, delegado presidencial regional o delegado presidencial provinci"
+  }
+ ],
+ "notes_today": [
+  "Ley 20990 | Art. ÚNICO N° 12 | D.O. 05.01.2017"
+ ],
+ "footnotes_today": []
+}

@@ -1,0 +1,204 @@
+{
+ "id": "51",
+ "title": "Artículo 51",
+ "chapter_key": "CapV",
+ "chapter_title": "Capítulo V — CONGRESO NACIONAL",
+ "sub_title": "Composición y generación de la Cámara de Diputados y del Senado",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "47",
+ "adopted": "Artículo 47.- Se entenderá que los diputados y senadores tienen, por el solo ministerio de la ley, su residencia en la región correspondiente, mientras se encuentren en ejercicio de su cargo.\nLas elecciones de diputados y de los senadores que corresponda elegir por votación directa se efectuarán conjuntamente.\nLos parlamentarios podrán ser reelegidos en sus cargos.\nLas vacantes de diputados y de senadores elegidos por votación directa, que se produzcan en cualquier tiempo, se proveerán mediante elección que realizara la Cámara de Diputados o el Senado, según el caso, por mayoría absoluta de sus miembros en ejercicio, de concurrir, simultáneamente, varias vacantes, ellas se proveeran en votación separada y sucesiva. Si la vacante tuviere lugar respecto de alguno de los senadores a que se refieren las letras b), c), d), e) y f) del artículo 45, ella se proveera en la forma que corresponda, de acuerdo con lo establecido en dicho artículo. El nuevo diputado o senador durará en sus funciones el término que le faltaba al que originó la vacante. ",
+ "today": "Artículo 51.- Se entenderá que los diputados tienen, por el solo ministerio de la ley, su residencia en la región correspondiente, mientras se encuentren en ejercicio de su cargo.\nLas elecciones de diputados y de senadores se efectuarán conjuntamente.\nLos diputados podrán ser reelegidos sucesivamente en el cargo hasta por dos períodos; los senadores podrán ser reelegidos sucesivamente en el cargo hasta por un período. Para estos efectos se entenderá que los diputados y senadores han ejercido su cargo durante un período cuando han cumplido más de la mitad de su mandato.\nLas vacantes de diputados y las de senadores se proveerán con el ciudadano que señale el partido político al que pertenecía el parlamentario que produjo la vacante al momento de ser elegido.\nLos parlamentarios elegidos como independientes no serán reemplazados.\nLos parlamentarios elegidos como independientes que hubieren postulado integrando lista en conjunto con uno o más partidos políticos, serán reemplazados por el ciudadano que señale el partido indicado por el respectivo parlamentario al momento de presentar su declaración de candidatura.\nEl reemplazante deberá reunir los requisitos para ser elegido diputado o senador, según el caso. Con todo, un diputado podrá ser nominado para ocupar el puesto de un senador, debiendo aplicarse, en ese caso, las normas de los incisos anteriores para llenar la vacante que deja el diputado, quien al asumir su nuevo cargo cesará en el que ejercía.\nEl nuevo diputado o senador ejercerá sus funciones por el término que faltaba a quien originó la vacante.\nEn ningún caso procederán elecciones complementarias.",
+ "edit_count": 13,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 402,
+   "old": "",
+   "new": "las "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 503,
+   "old": "mediante elección que realizara la Cámara de Diputados o el Senado, según el caso",
+   "new": "con el ciudadano que, habiendo integrado la lista electoral del parlamentario que cesó en el cargo, habría resultado elegido si a esa lista hubiere correspondido otro cargo. En caso de no ser aplicable la regla anterior y faltar más de dos años para el término del período del que hubiere cesado en el cargo, la vacante será proveída por la Cámara que corresponda"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 932,
+   "old": "concurrir, simultáneamente, varias vacantes, ellas se proveeran en votación separada y sucesiva. Si la vacante tuviere lugar respecto de alguno de los senadores a que se refieren las letras b), c), d), e) y f) del artículo 45, ella se proveera en la forma que corresponda, de acuerdo con lo establecido en dicho artículo. ",
+   "new": "entre Los incluidos en una terna propuesta por el partido a que perteneciere quien hubiere motivado la vacante.\n"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 1152,
+   "old": "",
+   "new": "Los parlamentarios elegidos como independientes que mantuvieren tal calidad a la fecha de producirse la vacante, no serán reemplazados, a menos que hubieren postulado integrando listas en conjunto con un partido político. en este último caso, se aplicará lo dispuesto en el inciso anterior.\nEn ningún caso procederán elecciones complementarias."
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 47,
+   "old": "y senadores ",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 216,
+   "old": "los senadores que corresponda elegir por votación directa ",
+   "new": "senadores "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 358,
+   "old": "elegidos por votación directa, que se produzcan en cualquier tiempo, ",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 392,
+   "old": ", habiendo integrado la lista electoral del parlamentario que cesó en el cargo, habría resultado elegido si a esa lista hubiere correspondido otro cargo. En caso de no ser aplicable la regla anterior y faltar más de dos años para el término del período del que hubiere cesado en el cargo, la vacante será proveída por la Cámara que corresponda, por mayoría absoluta de sus miembros en ejercicio, de entre Los incluidos en una terna propuesta por el partido a que perteneciere quien hubiere motivado la vacante.\nEl nuevo diputado o senador durará en sus funciones el término que le faltaba al que originó la vacante. ",
+   "new": " señale el partido político al que pertenecía el parlamentario que produjo la vacante al momento de ser elegido.\nLos parlamentarios elegidos como independientes no serán reemplazados.\n"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 632,
+   "old": "mantuvieren tal calidad a la fecha de producirse la vacante, no serán reemplazados, a menos que ",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 667,
+   "old": "s en conjunto con un partido político. en este último caso, se aplicará lo dispuesto en el inciso anterior",
+   "new": " en conjunto con uno o más partidos políticos, serán reemplazados por el ciudadano que señale el partido indicado por el respectivo parlamentario al momento de presentar su declaración de candidatura.\nEl reemplazante deberá reunir los requisitos para ser elegido diputado o senador, según el caso. Con todo, un diputado podrá ser nominado para ocupar el puesto de un senador, debiendo aplicarse, en ese caso, las normas de los incisos anteriores para llenar la vacante que deja el diputado, quien al asumir su nuevo cargo cesará en el que ejercía.\nEl nuevo diputado o senador ejercerá sus funciones por el término que faltaba a quien originó la vacante"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 10,
+   "old": "47",
+   "new": "51"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21238,
+    "label": "Ley 21238",
+    "sec": ""
+   },
+   "date": "2020-07-08",
+   "day": 20200708,
+   "op": "splice",
+   "pos": 260,
+   "old": "parlamentari",
+   "new": "diputad"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21238,
+    "label": "Ley 21238",
+    "sec": ""
+   },
+   "date": "2020-07-08",
+   "day": 20200708,
+   "op": "splice",
+   "pos": 293,
+   "old": "en sus cargos",
+   "new": "sucesivamente en el cargo hasta por dos períodos; los senadores podrán ser reelegidos sucesivamente en el cargo hasta por un período. Para estos efectos se entenderá que los diputados y senadores han ejercido su cargo durante un período cuando han cumplido más de la mitad de su mandato"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 47° | D.O. 24.10.1980 | LEY N° 20.050 | Art 1° N° 23 letra a) | D.O. 26.08.2005",
+  "Ley 21238 | Art. ÚNICO N° 1 | D.O. 08.07.2020",
+  "LEY N° 18.825 Art. | único Nº28 D.O. | 17.08.1989 | LEY N° 20.050 Art. | 1° N° 23 letra c) | D.O. 26.08.2005",
+  "LEY N° 18.825 Art. | único Nº28 D.O. | 17.08.1989"
+ ],
+ "footnotes_today": []
+}

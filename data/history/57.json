@@ -1,0 +1,272 @@
+{
+ "id": "57",
+ "title": "Artículo 57",
+ "chapter_key": "CapV",
+ "chapter_title": "Capítulo V — CONGRESO NACIONAL",
+ "sub_title": "Normas comunes para los diputados y senadores",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "54",
+ "adopted": "Artículo 54.- No pueden ser candidatos a diputados ni a senadores:\n1) Los Ministros de Estado;\n2) Los intendentes, los gobernadores, los alcaldes y los miembros de los consejos regionales y comunales;\n3) Los miembros del Consejo del Banco Central;\n4) Los magistrados de los tribunales superiores de justicia, los jueces de letras y los funcionarios que ejerzan el ministerio público;\n5) Los miembros del Tribunal Constitucional, del Tribunal Calificador de Elecciones y de los tribunales electorales regionales;\n6) El Contralor General de la República;\n7) Las personas que desempeñan un cargo directivo de naturaleza gremial o vecinal, y\n8) Las personas naturales y los gerentes o administradores de personas jurídicas que celebren o caucionen contratos con el Estado.\nLas inhabilidades establecidas en este artículo serán aplicables a quienes hubieren tenido las calidades o cargos antes mencionados dentro de los dos años inmediatamente anteriores a la elección; Si no fueren elegidos en ella, no podrán volver al mismo cargo ni ser designados para cargos análogos a los que desempeñaron hasta dos años después del acto electoral.",
+ "today": "Artículo 57.- No pueden ser candidatos a diputados ni a senadores:\n1) Los Ministros de Estado;\n2) Los gobernadores regionales, los delegados presidenciales regionales, los delegados presidenciales provinciales, los alcaldes, los consejeros regionales, los concejales y los subsecretarios;\n3) Los miembros del Consejo del Banco Central;\n4) Los magistrados de los tribunales superiores de justicia y los jueces de letras;\n5) Los miembros del Tribunal Constitucional, del Tribunal Calificador de Elecciones y de los tribunales electorales regionales;\n6) El Contralor General de la República;\n7) Las personas que desempeñan un cargo directivo de naturaleza gremial o vecinal;\n8) Las personas naturales y los gerentes o administradores de personas jurídicas que celebren o caucionen contratos con el Estado;\n9) El Fiscal Nacional, los fiscales regionales, el Fiscal Jefe de la Fiscalía Supraterritorial, especializada en crimen organizado y delitos de alta complejidad, y los fiscales adjuntos del Ministerio Público, y\n10) Los Comandantes en Jefe del Ejército, de la Armada y de la Fuerza Aérea, el General Director de Carabineros, el Director General de la Policía de Investigaciones, el Director Nacional de Gendarmería de Chile y los oficiales pertenecientes a las Fuerzas Armadas y a las Fuerzas de Orden y Seguridad Pública.\nLas inhabilidades establecidas en este artículo serán aplicables a quienes hubieren tenido las calidades o cargos antes mencionados dentro del año inmediatamente anterior a la elección; excepto respecto de las personas mencionadas en los números 7) y 8), las que no deberán reunir esas condiciones al momento de inscribir su candidatura y de las indicadas en el número 9), respecto de las cuales el plazo de la inhabilidad será de los dos años inmediatamente anteriores a la elección. Si no fueren elegidos en una elección no podrán volver al mismo cargo ni ser designados para cargos análogos a los que desempeñaron hasta un año después del acto electoral.",
+ "edit_count": 17,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 917,
+   "old": " los dos años inmediatamente anteriores a la elección; ",
+   "new": "l año inmediatamente anterior a la elección; excepto respecto de las personas mencionadas en los números 7) y 8), las que no deberán reunir esas condiciones al momento de inscribir su candidatura. "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 1143,
+   "old": "ella,",
+   "new": "una elección"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 1260,
+   "old": "dos años",
+   "new": "un año"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 146,
+   "old": " y",
+   "new": ","
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 190,
+   "old": "comun",
+   "new": "los concej"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19519,
+    "label": "Ley 19519",
+    "sec": ""
+   },
+   "date": "1997-09-16",
+   "day": 19970916,
+   "op": "splice",
+   "pos": 312,
+   "old": ", los jueces de letras y los funcionarios que ejerzan el ministerio público",
+   "new": " y los jueces de letras"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19519,
+    "label": "Ley 19519",
+    "sec": ""
+   },
+   "date": "1997-09-16",
+   "day": 19970916,
+   "op": "splice",
+   "pos": 589,
+   "old": ", y",
+   "new": ";"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19519,
+    "label": "Ley 19519",
+    "sec": ""
+   },
+   "date": "1997-09-16",
+   "day": 19970916,
+   "op": "splice",
+   "pos": 721,
+   "old": "",
+   "new": ", y\n9) El Fiscal Nacional, los fiscales regionales y los fiscales adjuntos del Ministerio Público"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19519,
+    "label": "Ley 19519",
+    "sec": ""
+   },
+   "date": "1997-09-16",
+   "day": 19970916,
+   "op": "splice",
+   "pos": 1163,
+   "old": "",
+   "new": " y de las indicadas en el número 9), respecto de las cuales el plazo de la inhabilidad será de los dos años inmediatamente anteriores a la elección"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 187,
+   "old": " y los concejale",
+   "new": ", los concejales y los subsecretario"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 741,
+   "old": ", y",
+   "new": ";"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 837,
+   "old": "",
+   "new": ", y\n10) Los Comandantes en Jefe del Ejército, de la Armada y de la Fuerza Aérea, el General Director de Carabineros, el Director General de la Policía de Investigaciones y los oficiales pertenecientes a las Fuerzas Armadas y a las Fuerzas de Orden y Seguridad Pública"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 11,
+   "old": "4",
+   "new": "7"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20390,
+    "label": "Ley 20390",
+    "sec": ""
+   },
+   "date": "2009-10-28",
+   "day": 20091028,
+   "op": "splice",
+   "pos": 152,
+   "old": "miembros de los consej",
+   "new": "consejer"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20990,
+    "label": "Ley 20990",
+    "sec": ""
+   },
+   "date": "2017-01-05",
+   "day": 20170105,
+   "op": "splice",
+   "pos": 103,
+   "old": "intendentes, los gobernador",
+   "new": "gobernadores regionales, los delegados presidenciales regionales, los delegados presidenciales provincial"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21644,
+    "label": "Ley 21644",
+    "sec": ""
+   },
+   "date": "2026-04-01",
+   "day": 20260401,
+   "op": "splice",
+   "pos": 853,
+   "old": "",
+   "new": ", el Fiscal Jefe de la Fiscalía Supraterritorial, especializada en crimen organizado y delitos de alta complejidad,"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21810,
+    "label": "Ley 21810",
+    "sec": ""
+   },
+   "date": "2026-04-16",
+   "day": 20260416,
+   "op": "splice",
+   "pos": 1189,
+   "old": "",
+   "new": ", el Director Nacional de Gendarmería de Chile"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 54° D.O. | 24.10.1980",
+  "CPR Art. 54º Nº 1) | D.O. 24.10.1980",
+  "Ley 20990 | Art. ÚNICO N° 4 | D.O. 05.01.2017",
+  "Ley 20390 | Art. UNICO Nº 3 | D.O. 28.10.2009",
+  "CPR Art. 54º Nº 2) | D.O. 24.10.1980 | LEY N° 19.097 Art. 4º | D.O. 12.11.1991 | LEY N° 20.050 Art. 1° | N° 29 letra a) | D.O. 26.08.2005",
+  "CPR Art. 54° N° 3) | D.O. 24.10.1980",
+  "Ley 21644 | Art. único N° 1 | D.O. 02.02.2024",
+  "CPR Art. 54º Nº 4) | D.O. 24.10.1980 | LEY N° 19.519 Art. único | Nº 4 letra a) D.O.16.09.1997",
+  "Ley 21810 | Art. único N° 1 | D.O. 16.04.2026",
+  "CPR Art. 54° N° 5) | D.O. 24.10.1980",
+  "CPR Art. 54° N° 6) | D.O. 24.10.1980",
+  "CPR Art. 54º Nº 7) | D.O. 24.10.1980 | LEY N° 19.519 Art. único | Nº 4 letra b) D.O.16.09.1997",
+  "CPR Art. 54º Nº 8) | D.O. 24.10.1980 | LEY N° 19.519 Art. único | Nº 4 letra c) D.O. | 16.09.1997 | LEY N° 20.050 Art. 1° N° | 29 letra b) D.O. 26.08.2005",
+  "LEY N° 19.519 Art. único | Nº 4 letra d) D.O. | 16.09.1997 | LEY N° 20.050 Art. 1° N° 29 | letra c) D.O. 26.08.2005",
+  "LEY N° 20.050 Art. 1° | N° 29 letra d) D.O. | 26.08.2005",
+  "LEY N° 18.825 Art. único | Nº31 D.O. 17.08.1989 | LEY N° 19.519 Art. único | Nº 4 letra e) D.O.16.09.1997"
+ ],
+ "footnotes_today": []
+}

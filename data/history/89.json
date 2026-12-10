@@ -1,0 +1,47 @@
+{
+ "id": "89",
+ "title": "Artículo 89",
+ "chapter_key": "CapVII",
+ "chapter_title": "Capítulo VII — MINISTERIO PÚBLICO",
+ "sub_title": "",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "80",
+ "adopted": null,
+ "today": "Artículo 89.- El Fiscal Nacional y los fiscales regionales sólo podrán ser removidos por la Corte Suprema, a requerimiento del Presidente de la República, de la Cámara de Diputados, o de diez de sus miembros, por incapacidad, mal comportamiento o negligencia manifiesta en el ejercicio de sus funciones. La Corte conocerá del asunto en pleno especialmente convocado al efecto y para acordar la remoción deberá reunir el voto conforme de la mayoría de sus miembros en ejercicio.\nLa remoción de los fiscales regionales también podrá ser solicitada por el Fiscal Nacional.\nAl Fiscal Jefe de la Fiscalía Supraterritorial, especializada en crimen organizado y delitos de alta complejidad, le será aplicable lo dispuesto en el inciso primero, además de la remoción por parte del Fiscal Nacional.\nTratándose de la remoción de los fiscales regionales, el Fiscal Nacional podrá solicitarla, además de las causales de este artículo, por el incumplimiento, de manera grave y reiterada, de las instrucciones generales que hubiere dictado dicho Fiscal Nacional para la debida tramitación de las causas.",
+ "edit_count": 2,
+ "edits": [
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "create",
+   "new": "Artículo 89.- El Fiscal Nacional y los fiscales regionales sólo podrán ser removidos por la Corte Suprema, a requerimiento del Presidente de la República, de la Cámara de Diputados, o de diez de sus miembros, por incapacidad, mal comportamiento o negligencia manifiesta en el ejercicio de sus funciones. La Corte conocerá del asunto en pleno especialmente convocado al efecto y para acordar la remoción deberá reunir el voto conforme de la mayoría de sus miembros en ejercicio.\nLa remoción de los fiscales regionales también podrá ser solicitada por el Fiscal Nacional.\n"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 21644,
+    "label": "Ley 21644",
+    "sec": ""
+   },
+   "date": "2026-04-01",
+   "day": 20260401,
+   "op": "splice",
+   "pos": 582,
+   "old": "",
+   "new": "Al Fiscal Jefe de la Fiscalía Supraterritorial, especializada en crimen organizado y delitos de alta complejidad, le será aplicable lo dispuesto en el inciso primero, además de la remoción por parte del Fiscal Nacional.\nTratándose de la remoción de los fiscales regionales, el Fiscal Nacional podrá solicitarla, además de las causales de este artículo, por el incumplimiento, de manera grave y reiterada, de las instrucciones generales que hubiere dictado dicho Fiscal Nacional para la debida tramitación de las causas."
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 80º G | D.O. 24.10.1980 | LEY N° 19.519 Art. único | Nº7 D.O. 16.09.1997 | LEY N° 20.050 Art. 1° N° | 40 D.O. 26.08.2005",
+  "CPR 80º G | D.O. 24.10.1980 | LEY N° 19.519 | Art. único Nº7 | D.O. 16.09.1997",
+  "Ley 21644 | Art. único N° 5 | D.O. 02.02.2024"
+ ],
+ "footnotes_today": []
+}

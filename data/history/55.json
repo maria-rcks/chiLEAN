@@ -1,0 +1,61 @@
+{
+ "id": "55",
+ "title": "Artículo 55",
+ "chapter_key": "CapV",
+ "chapter_title": "Capítulo V — CONGRESO NACIONAL",
+ "sub_title": "Funcionamiento del Congreso",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "52",
+ "adopted": "Artículo 52. El Congreso podrá ser convocado por el Presidente de la República a legislatura extraordinaria dentro de los diez últimos días de una legislación ordinaria o durante el receso parlamentario.\nSi no estuviere convocado por el Presidente de la República, el Congreso podrá autoconvocarse a legislatura extraordinaria a través del Presidente del Senado y a solicitud escrita de la mayoría de los miembros en ejercicio de cada una de sus ramas. La autoconvocatoria del Congreso sólo procederá durante el receso parlamentario y siempre que no hubiera sido convocado por el Presidente de la República.\nConvocado por el Presidente de la República, el Congreso sólo podrá ocuparse de los asuntos legislativos o de los tratados internacionales que aquél incluyere en la convocatoria, sin perjuicio del despacho de la ley de Presupuestos y de la facultad de ambas Cámaras para ejercer sus atribuciones exclusivas.\nConvocado por el Presidente del Senado podrá ocuparse de cualquier materia de su incumbencia.\nEl Congreso se entenderá siempre convocado de pleno derecho para conocer de la declaración de estado de sitio.",
+ "today": "Artículo 55.- El Congreso Nacional se instalará e iniciará su período de sesiones en la forma que determine su ley orgánica constitucional.\nEn todo caso, se entenderá siempre convocado de pleno derecho para conocer de la declaración de estados de excepción constitucional.\nLa ley orgánica constitucional señalada en el inciso primero, regulará la tramitación de las acusaciones constitucionales, la calificación de las urgencias conforme lo señalado en el artículo 74 y todo lo relacionado con la tramitación interna de la ley.",
+ "edit_count": 3,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 26,
+   "old": "podrá ser convocado por el Presidente de la República a legislatura extraordinaria dentro de los diez últimos días de una legislación ordinaria o durante el receso parlamentario.\nSi no estuviere convocado por el Presidente de la República, el Congreso podrá autoconvocarse a legislatura extraordinaria a través del Presidente del Senado y a solicitud escrita de la mayoría de los miembros en ejercicio de cada una de sus ramas. La autoconvocatoria del Congreso sólo procederá durante el receso parlamentario y siempre que no hubiera sido convocado por el Presidente de la República.\nConvocado por el Presidente de la República, el Congreso sólo podrá ocuparse de los asuntos legislativos o de los tratados internacionales que aquél incluyere en la convocatoria, sin perjuicio del despacho de la ley de Presupuestos y de la facultad de ambas Cámaras para ejercer sus atribuciones exclusivas.\nConvocado por el Presidente del Senado podrá ocuparse de cualquier materia de su incumbencia.\nEl Congreso se entenderá siempre convocado de pleno derecho para conocer de la declaración de estado de sitio",
+   "new": "Nacional se instalará e iniciará su período de sesiones en la forma que determine su ley orgánica constitucional.\nEn todo caso, se entenderá siempre convocado de pleno derecho para conocer de la declaración de estados de excepción constitucional.\nLa ley orgánica constitucional señalada en el inciso primero, regulará la tramitación de las acusaciones constitucionales, la calificación de las urgencias conforme lo señalado en el artículo 71 y todo lo relacionado con la tramitación interna de la ley"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 11,
+   "old": "2.",
+   "new": "5.-"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 481,
+   "old": "1",
+   "new": "4"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 52° D.O. | 24.10.1980 | LEY N° 20.050 Art. 1° | N° 27 y 28 D.O. | 26.08.2005"
+ ],
+ "footnotes_today": []
+}

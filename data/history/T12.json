@@ -1,0 +1,45 @@
+{
+ "id": "T12",
+ "title": "Disposición Transitoria 12ª",
+ "chapter_key": "Transitorias",
+ "chapter_title": "Disposiciones Transitorias",
+ "sub_title": "",
+ "is_trans": true,
+ "in_242302": true,
+ "pre2005_key": "T41",
+ "adopted": null,
+ "today": "DECIMOSEGUNDA.- El mandato del Presidente de la República en ejercicio será de seis años, no pudiendo ser reelegido para el período siguiente.",
+ "edit_count": 2,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "create",
+   "new": "Cuadragésimaprimera. El mandato del Presidente de la República en ejercicio será de seis años, no pudiendo ser reelegido para el período siguiente."
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 0,
+   "old": "Cuadragésimaprimera.",
+   "new": "DECIMOSEGUNDA.-"
+  }
+ ],
+ "notes_today": [
+  "CPR CUADRAGESIMA PRIMERA | DISPOSICION TRANSITORIA. | LEY N° 20.050 Art. 1º N° | 54 D.O. 26.08.2005"
+ ],
+ "footnotes_today": []
+}

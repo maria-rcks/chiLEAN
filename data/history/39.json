@@ -1,0 +1,75 @@
+{
+ "id": "39",
+ "title": "Artículo 39",
+ "chapter_key": "CapIV",
+ "chapter_title": "Capítulo IV — GOBIERNO",
+ "sub_title": "Estados de excepción constitucional",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "39",
+ "adopted": "Artículo 39.- los derechos y garantías que la Constitución asegura a todas las personas sólo pueden ser afectados en las siguientes situaciones de excepción: guerra externa o interna, conmoción interior, emergencia y calamidad pública.",
+ "today": "Artículo 39.- El ejercicio de los derechos y garantías que la Constitución asegura a todas las personas sólo puede ser afectado bajo las siguientes situaciones de excepción: guerra externa o interna, conmoción interior, emergencia y calamidad pública, cuando afecten gravemente el normal desenvolvimiento de las instituciones del Estado.",
+ "edit_count": 4,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 15,
+   "old": "",
+   "new": "El ejercicio de "
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 118,
+   "old": "n ser afectados",
+   "new": " ser afectado"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 132,
+   "old": "en",
+   "new": "bajo"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 257,
+   "old": "",
+   "new": ", cuando afecten gravemente el normal desenvolvimiento de las instituciones del Estado"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 39° D.O. | 24.10.1980 | LEY N° 18.825 | Art. único Nº18 D.O. | 26.08.2005"
+ ],
+ "footnotes_today": []
+}

@@ -1,0 +1,47 @@
+{
+ "id": "81",
+ "title": "Artículo 81",
+ "chapter_key": "CapVI",
+ "chapter_title": "Capítulo VI — PODER JUDICIAL",
+ "sub_title": "",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "78",
+ "adopted": "Artículo 78.- Los magistrados de los tribunales superiores de justicia, los fiscales y los jueces letrados que integran el Poder Judicial, no podrán ser aprehendidos sin orden del tribunal competente, salvo el caso de crimen o simple delito flagrante y sólo para ponerlos inmediatamente a disposición del tribunal que debe conocer del asunto en conformidad a la ley.",
+ "today": "Artículo 81.- Los magistrados de los tribunales superiores de justicia, los fiscales judiciales y los jueces letrados que integran el Poder Judicial, no podrán ser aprehendidos sin orden del tribunal competente, salvo el caso de crimen o simple delito flagrante y sólo para ponerlos inmediatamente a disposición del tribunal que debe conocer del asunto en conformidad a la ley.",
+ "edit_count": 2,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19519,
+    "label": "Ley 19519",
+    "sec": ""
+   },
+   "date": "1997-09-16",
+   "day": 19970916,
+   "op": "splice",
+   "pos": 86,
+   "old": "",
+   "new": "judiciales "
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 10,
+   "old": "78",
+   "new": "81"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 78° D.O. 24.10.1980 | LEY N° 19.519 Art. único | Nº6 D.O. 16.09.1997"
+ ],
+ "footnotes_today": []
+}

@@ -1,0 +1,1696 @@
+{
+  "actors": [
+    {
+      "id": "Presidente",
+      "label": "Presidente de la República"
+    },
+    {
+      "id": "Congreso",
+      "label": "Congreso Nacional"
+    },
+    {
+      "id": "Senado",
+      "label": "Senado"
+    },
+    {
+      "id": "Diputados",
+      "label": "Cámara de Diputados"
+    },
+    {
+      "id": "TC",
+      "label": "Tribunal Constitucional"
+    },
+    {
+      "id": "CorteSuprema",
+      "label": "Corte Suprema"
+    },
+    {
+      "id": "Contraloria",
+      "label": "Contraloría General"
+    },
+    {
+      "id": "BancoCentral",
+      "label": "Banco Central"
+    },
+    {
+      "id": "MinPublico",
+      "label": "Ministerio Público"
+    },
+    {
+      "id": "FFAA",
+      "label": "Fuerzas Armadas"
+    },
+    {
+      "id": "COSENA",
+      "label": "Consejo de Seguridad Nacional"
+    },
+    {
+      "id": "GobRegional",
+      "label": "Gobierno Regional"
+    },
+    {
+      "id": "SERVEL",
+      "label": "Servicio Electoral / TRICEL"
+    }
+  ],
+  "series": [
+    {
+      "day": 19800811,
+      "date": "1980-08-11",
+      "words": 25120,
+      "articles": 149,
+      "actors": {
+        "Presidente": 155,
+        "Congreso": 13,
+        "Senado": 42,
+        "Diputados": 22,
+        "TC": 22,
+        "CorteSuprema": 30,
+        "Contraloria": 6,
+        "BancoCentral": 8,
+        "MinPublico": 2,
+        "FFAA": 15,
+        "COSENA": 16,
+        "GobRegional": 0,
+        "SERVEL": 10
+      }
+    },
+    {
+      "day": 19890817,
+      "date": "1989-08-17",
+      "words": 25151,
+      "articles": 148,
+      "actors": {
+        "Presidente": 154,
+        "Congreso": 14,
+        "Senado": 38,
+        "Diputados": 19,
+        "TC": 22,
+        "CorteSuprema": 30,
+        "Contraloria": 6,
+        "BancoCentral": 8,
+        "MinPublico": 2,
+        "FFAA": 16,
+        "COSENA": 16,
+        "GobRegional": 0,
+        "SERVEL": 11
+      }
+    },
+    {
+      "day": 19910401,
+      "date": "1991-04-01",
+      "words": 25322,
+      "articles": 149,
+      "actors": {
+        "Presidente": 154,
+        "Congreso": 14,
+        "Senado": 39,
+        "Diputados": 19,
+        "TC": 22,
+        "CorteSuprema": 30,
+        "Contraloria": 6,
+        "BancoCentral": 8,
+        "MinPublico": 2,
+        "FFAA": 16,
+        "COSENA": 16,
+        "GobRegional": 0,
+        "SERVEL": 11
+      }
+    },
+    {
+      "day": 19911112,
+      "date": "1991-11-12",
+      "words": 25833,
+      "articles": 152,
+      "actors": {
+        "Presidente": 152,
+        "Congreso": 14,
+        "Senado": 39,
+        "Diputados": 19,
+        "TC": 22,
+        "CorteSuprema": 30,
+        "Contraloria": 5,
+        "BancoCentral": 8,
+        "MinPublico": 2,
+        "FFAA": 15,
+        "COSENA": 16,
+        "GobRegional": 6,
+        "SERVEL": 12
+      }
+    },
+    {
+      "day": 19940304,
+      "date": "1994-03-04",
+      "words": 25833,
+      "articles": 152,
+      "actors": {
+        "Presidente": 152,
+        "Congreso": 14,
+        "Senado": 39,
+        "Diputados": 19,
+        "TC": 22,
+        "CorteSuprema": 30,
+        "Contraloria": 5,
+        "BancoCentral": 8,
+        "MinPublico": 2,
+        "FFAA": 15,
+        "COSENA": 16,
+        "GobRegional": 6,
+        "SERVEL": 12
+      }
+    },
+    {
+      "day": 19960220,
+      "date": "1996-02-20",
+      "words": 25929,
+      "articles": 153,
+      "actors": {
+        "Presidente": 152,
+        "Congreso": 14,
+        "Senado": 39,
+        "Diputados": 19,
+        "TC": 22,
+        "CorteSuprema": 30,
+        "Contraloria": 5,
+        "BancoCentral": 8,
+        "MinPublico": 2,
+        "FFAA": 15,
+        "COSENA": 16,
+        "GobRegional": 6,
+        "SERVEL": 12
+      }
+    },
+    {
+      "day": 19970916,
+      "date": "1997-09-16",
+      "words": 26119,
+      "articles": 155,
+      "actors": {
+        "Presidente": 152,
+        "Congreso": 14,
+        "Senado": 40,
+        "Diputados": 19,
+        "TC": 22,
+        "CorteSuprema": 31,
+        "Contraloria": 5,
+        "BancoCentral": 8,
+        "MinPublico": 7,
+        "FFAA": 15,
+        "COSENA": 16,
+        "GobRegional": 6,
+        "SERVEL": 12
+      }
+    },
+    {
+      "day": 19971117,
+      "date": "1997-11-17",
+      "words": 26361,
+      "articles": 156,
+      "actors": {
+        "Presidente": 153,
+        "Congreso": 14,
+        "Senado": 40,
+        "Diputados": 19,
+        "TC": 22,
+        "CorteSuprema": 31,
+        "Contraloria": 5,
+        "BancoCentral": 8,
+        "MinPublico": 7,
+        "FFAA": 15,
+        "COSENA": 16,
+        "GobRegional": 6,
+        "SERVEL": 12
+      }
+    },
+    {
+      "day": 19971222,
+      "date": "1997-12-22",
+      "words": 27447,
+      "articles": 157,
+      "actors": {
+        "Presidente": 158,
+        "Congreso": 14,
+        "Senado": 46,
+        "Diputados": 19,
+        "TC": 22,
+        "CorteSuprema": 47,
+        "Contraloria": 5,
+        "BancoCentral": 8,
+        "MinPublico": 7,
+        "FFAA": 15,
+        "COSENA": 16,
+        "GobRegional": 6,
+        "SERVEL": 12
+      }
+    },
+    {
+      "day": 19990114,
+      "date": "1999-01-14",
+      "words": 27540,
+      "articles": 157,
+      "actors": {
+        "Presidente": 159,
+        "Congreso": 14,
+        "Senado": 46,
+        "Diputados": 19,
+        "TC": 22,
+        "CorteSuprema": 49,
+        "Contraloria": 5,
+        "BancoCentral": 8,
+        "MinPublico": 7,
+        "FFAA": 15,
+        "COSENA": 16,
+        "GobRegional": 6,
+        "SERVEL": 12
+      }
+    },
+    {
+      "day": 19990616,
+      "date": "1999-06-16",
+      "words": 27548,
+      "articles": 157,
+      "actors": {
+        "Presidente": 159,
+        "Congreso": 14,
+        "Senado": 46,
+        "Diputados": 19,
+        "TC": 22,
+        "CorteSuprema": 49,
+        "Contraloria": 5,
+        "BancoCentral": 8,
+        "MinPublico": 7,
+        "FFAA": 15,
+        "COSENA": 16,
+        "GobRegional": 6,
+        "SERVEL": 12
+      }
+    },
+    {
+      "day": 19991002,
+      "date": "1999-10-02",
+      "words": 27554,
+      "articles": 157,
+      "actors": {
+        "Presidente": 159,
+        "Congreso": 14,
+        "Senado": 46,
+        "Diputados": 19,
+        "TC": 22,
+        "CorteSuprema": 49,
+        "Contraloria": 5,
+        "BancoCentral": 8,
+        "MinPublico": 7,
+        "FFAA": 15,
+        "COSENA": 16,
+        "GobRegional": 6,
+        "SERVEL": 12
+      }
+    },
+    {
+      "day": 19991104,
+      "date": "1999-11-04",
+      "words": 27587,
+      "articles": 157,
+      "actors": {
+        "Presidente": 161,
+        "Congreso": 14,
+        "Senado": 46,
+        "Diputados": 19,
+        "TC": 22,
+        "CorteSuprema": 49,
+        "Contraloria": 5,
+        "BancoCentral": 8,
+        "MinPublico": 7,
+        "FFAA": 15,
+        "COSENA": 16,
+        "GobRegional": 6,
+        "SERVEL": 12
+      }
+    },
+    {
+      "day": 19991105,
+      "date": "1999-11-05",
+      "words": 27575,
+      "articles": 157,
+      "actors": {
+        "Presidente": 161,
+        "Congreso": 14,
+        "Senado": 46,
+        "Diputados": 19,
+        "TC": 22,
+        "CorteSuprema": 49,
+        "Contraloria": 5,
+        "BancoCentral": 8,
+        "MinPublico": 7,
+        "FFAA": 15,
+        "COSENA": 16,
+        "GobRegional": 6,
+        "SERVEL": 12
+      }
+    },
+    {
+      "day": 20000428,
+      "date": "2000-04-28",
+      "words": 27734,
+      "articles": 157,
+      "actors": {
+        "Presidente": 165,
+        "Congreso": 14,
+        "Senado": 46,
+        "Diputados": 19,
+        "TC": 22,
+        "CorteSuprema": 49,
+        "Contraloria": 5,
+        "BancoCentral": 8,
+        "MinPublico": 7,
+        "FFAA": 15,
+        "COSENA": 16,
+        "GobRegional": 6,
+        "SERVEL": 12
+      }
+    },
+    {
+      "day": 20000429,
+      "date": "2000-04-29",
+      "words": 27771,
+      "articles": 157,
+      "actors": {
+        "Presidente": 165,
+        "Congreso": 14,
+        "Senado": 48,
+        "Diputados": 19,
+        "TC": 22,
+        "CorteSuprema": 49,
+        "Contraloria": 5,
+        "BancoCentral": 8,
+        "MinPublico": 7,
+        "FFAA": 15,
+        "COSENA": 16,
+        "GobRegional": 6,
+        "SERVEL": 12
+      }
+    },
+    {
+      "day": 20010825,
+      "date": "2001-08-25",
+      "words": 27816,
+      "articles": 158,
+      "actors": {
+        "Presidente": 165,
+        "Congreso": 14,
+        "Senado": 48,
+        "Diputados": 19,
+        "TC": 22,
+        "CorteSuprema": 49,
+        "Contraloria": 5,
+        "BancoCentral": 8,
+        "MinPublico": 7,
+        "FFAA": 15,
+        "COSENA": 16,
+        "GobRegional": 6,
+        "SERVEL": 12
+      }
+    },
+    {
+      "day": 20030106,
+      "date": "2003-01-06",
+      "words": 27816,
+      "articles": 158,
+      "actors": {
+        "Presidente": 165,
+        "Congreso": 14,
+        "Senado": 48,
+        "Diputados": 19,
+        "TC": 22,
+        "CorteSuprema": 49,
+        "Contraloria": 5,
+        "BancoCentral": 8,
+        "MinPublico": 7,
+        "FFAA": 15,
+        "COSENA": 16,
+        "GobRegional": 6,
+        "SERVEL": 12
+      }
+    },
+    {
+      "day": 20030522,
+      "date": "2003-05-22",
+      "words": 27843,
+      "articles": 158,
+      "actors": {
+        "Presidente": 165,
+        "Congreso": 14,
+        "Senado": 48,
+        "Diputados": 19,
+        "TC": 22,
+        "CorteSuprema": 49,
+        "Contraloria": 5,
+        "BancoCentral": 8,
+        "MinPublico": 7,
+        "FFAA": 15,
+        "COSENA": 16,
+        "GobRegional": 6,
+        "SERVEL": 12
+      }
+    },
+    {
+      "day": 20050826,
+      "date": "2005-08-26",
+      "words": 24091,
+      "articles": 137,
+      "actors": {
+        "Presidente": 120,
+        "Congreso": 20,
+        "Senado": 42,
+        "Diputados": 22,
+        "TC": 22,
+        "CorteSuprema": 38,
+        "Contraloria": 6,
+        "BancoCentral": 8,
+        "MinPublico": 7,
+        "FFAA": 10,
+        "COSENA": 6,
+        "GobRegional": 6,
+        "SERVEL": 11
+      }
+    },
+    {
+      "day": 20050922,
+      "date": "2005-09-22",
+      "words": 25667,
+      "articles": 149,
+      "actors": {
+        "Presidente": 135,
+        "Congreso": 25,
+        "Senado": 44,
+        "Diputados": 23,
+        "TC": 22,
+        "CorteSuprema": 42,
+        "Contraloria": 6,
+        "BancoCentral": 8,
+        "MinPublico": 11,
+        "FFAA": 11,
+        "COSENA": 6,
+        "GobRegional": 6,
+        "SERVEL": 11
+      }
+    },
+    {
+      "day": 20070216,
+      "date": "2007-02-16",
+      "words": 25728,
+      "articles": 150,
+      "actors": {
+        "Presidente": 135,
+        "Congreso": 25,
+        "Senado": 44,
+        "Diputados": 23,
+        "TC": 22,
+        "CorteSuprema": 42,
+        "Contraloria": 6,
+        "BancoCentral": 8,
+        "MinPublico": 11,
+        "FFAA": 11,
+        "COSENA": 6,
+        "GobRegional": 6,
+        "SERVEL": 11
+      }
+    },
+    {
+      "day": 20070730,
+      "date": "2007-07-30",
+      "words": 25812,
+      "articles": 152,
+      "actors": {
+        "Presidente": 135,
+        "Congreso": 25,
+        "Senado": 44,
+        "Diputados": 23,
+        "TC": 22,
+        "CorteSuprema": 42,
+        "Contraloria": 6,
+        "BancoCentral": 8,
+        "MinPublico": 11,
+        "FFAA": 11,
+        "COSENA": 6,
+        "GobRegional": 6,
+        "SERVEL": 11
+      }
+    },
+    {
+      "day": 20080110,
+      "date": "2008-01-10",
+      "words": 25878,
+      "articles": 152,
+      "actors": {
+        "Presidente": 135,
+        "Congreso": 25,
+        "Senado": 44,
+        "Diputados": 23,
+        "TC": 22,
+        "CorteSuprema": 42,
+        "Contraloria": 6,
+        "BancoCentral": 8,
+        "MinPublico": 11,
+        "FFAA": 11,
+        "COSENA": 6,
+        "GobRegional": 6,
+        "SERVEL": 11
+      }
+    },
+    {
+      "day": 20090404,
+      "date": "2009-04-04",
+      "words": 25982,
+      "articles": 153,
+      "actors": {
+        "Presidente": 135,
+        "Congreso": 25,
+        "Senado": 44,
+        "Diputados": 23,
+        "TC": 22,
+        "CorteSuprema": 42,
+        "Contraloria": 6,
+        "BancoCentral": 8,
+        "MinPublico": 11,
+        "FFAA": 11,
+        "COSENA": 6,
+        "GobRegional": 6,
+        "SERVEL": 12
+      }
+    },
+    {
+      "day": 20090514,
+      "date": "2009-05-14",
+      "words": 26003,
+      "articles": 153,
+      "actors": {
+        "Presidente": 135,
+        "Congreso": 25,
+        "Senado": 44,
+        "Diputados": 23,
+        "TC": 22,
+        "CorteSuprema": 42,
+        "Contraloria": 6,
+        "BancoCentral": 8,
+        "MinPublico": 11,
+        "FFAA": 11,
+        "COSENA": 6,
+        "GobRegional": 6,
+        "SERVEL": 12
+      }
+    },
+    {
+      "day": 20090530,
+      "date": "2009-05-30",
+      "words": 26172,
+      "articles": 154,
+      "actors": {
+        "Presidente": 135,
+        "Congreso": 25,
+        "Senado": 44,
+        "Diputados": 23,
+        "TC": 22,
+        "CorteSuprema": 42,
+        "Contraloria": 6,
+        "BancoCentral": 8,
+        "MinPublico": 11,
+        "FFAA": 11,
+        "COSENA": 6,
+        "GobRegional": 6,
+        "SERVEL": 12
+      }
+    },
+    {
+      "day": 20090612,
+      "date": "2009-06-12",
+      "words": 26222,
+      "articles": 154,
+      "actors": {
+        "Presidente": 135,
+        "Congreso": 25,
+        "Senado": 44,
+        "Diputados": 23,
+        "TC": 22,
+        "CorteSuprema": 42,
+        "Contraloria": 6,
+        "BancoCentral": 8,
+        "MinPublico": 11,
+        "FFAA": 11,
+        "COSENA": 6,
+        "GobRegional": 6,
+        "SERVEL": 13
+      }
+    },
+    {
+      "day": 20091028,
+      "date": "2009-10-28",
+      "words": 26580,
+      "articles": 154,
+      "actors": {
+        "Presidente": 136,
+        "Congreso": 25,
+        "Senado": 44,
+        "Diputados": 23,
+        "TC": 22,
+        "CorteSuprema": 43,
+        "Contraloria": 6,
+        "BancoCentral": 8,
+        "MinPublico": 11,
+        "FFAA": 11,
+        "COSENA": 6,
+        "GobRegional": 5,
+        "SERVEL": 13
+      }
+    },
+    {
+      "day": 20100104,
+      "date": "2010-01-04",
+      "words": 26860,
+      "articles": 156,
+      "actors": {
+        "Presidente": 137,
+        "Congreso": 25,
+        "Senado": 44,
+        "Diputados": 23,
+        "TC": 22,
+        "CorteSuprema": 43,
+        "Contraloria": 6,
+        "BancoCentral": 8,
+        "MinPublico": 11,
+        "FFAA": 11,
+        "COSENA": 6,
+        "GobRegional": 5,
+        "SERVEL": 13
+      }
+    },
+    {
+      "day": 20100107,
+      "date": "2010-01-07",
+      "words": 26860,
+      "articles": 156,
+      "actors": {
+        "Presidente": 137,
+        "Congreso": 25,
+        "Senado": 44,
+        "Diputados": 23,
+        "TC": 22,
+        "CorteSuprema": 43,
+        "Contraloria": 6,
+        "BancoCentral": 8,
+        "MinPublico": 11,
+        "FFAA": 11,
+        "COSENA": 6,
+        "GobRegional": 5,
+        "SERVEL": 13
+      }
+    },
+    {
+      "day": 20110427,
+      "date": "2011-04-27",
+      "words": 26870,
+      "articles": 156,
+      "actors": {
+        "Presidente": 137,
+        "Congreso": 25,
+        "Senado": 44,
+        "Diputados": 23,
+        "TC": 22,
+        "CorteSuprema": 43,
+        "Contraloria": 6,
+        "BancoCentral": 8,
+        "MinPublico": 11,
+        "FFAA": 11,
+        "COSENA": 6,
+        "GobRegional": 5,
+        "SERVEL": 13
+      }
+    },
+    {
+      "day": 20110704,
+      "date": "2011-07-04",
+      "words": 26873,
+      "articles": 156,
+      "actors": {
+        "Presidente": 137,
+        "Congreso": 25,
+        "Senado": 44,
+        "Diputados": 23,
+        "TC": 22,
+        "CorteSuprema": 43,
+        "Contraloria": 6,
+        "BancoCentral": 8,
+        "MinPublico": 11,
+        "FFAA": 11,
+        "COSENA": 6,
+        "GobRegional": 5,
+        "SERVEL": 13
+      }
+    },
+    {
+      "day": 20110711,
+      "date": "2011-07-11",
+      "words": 26941,
+      "articles": 156,
+      "actors": {
+        "Presidente": 137,
+        "Congreso": 25,
+        "Senado": 44,
+        "Diputados": 23,
+        "TC": 22,
+        "CorteSuprema": 43,
+        "Contraloria": 6,
+        "BancoCentral": 8,
+        "MinPublico": 11,
+        "FFAA": 11,
+        "COSENA": 6,
+        "GobRegional": 5,
+        "SERVEL": 13
+      }
+    },
+    {
+      "day": 20120306,
+      "date": "2012-03-06",
+      "words": 26988,
+      "articles": 156,
+      "actors": {
+        "Presidente": 137,
+        "Congreso": 25,
+        "Senado": 44,
+        "Diputados": 23,
+        "TC": 22,
+        "CorteSuprema": 43,
+        "Contraloria": 6,
+        "BancoCentral": 8,
+        "MinPublico": 11,
+        "FFAA": 11,
+        "COSENA": 6,
+        "GobRegional": 5,
+        "SERVEL": 13
+      }
+    },
+    {
+      "day": 20121215,
+      "date": "2012-12-15",
+      "words": 27090,
+      "articles": 157,
+      "actors": {
+        "Presidente": 138,
+        "Congreso": 25,
+        "Senado": 44,
+        "Diputados": 23,
+        "TC": 22,
+        "CorteSuprema": 43,
+        "Contraloria": 6,
+        "BancoCentral": 8,
+        "MinPublico": 11,
+        "FFAA": 11,
+        "COSENA": 6,
+        "GobRegional": 5,
+        "SERVEL": 13
+      }
+    },
+    {
+      "day": 20131211,
+      "date": "2013-12-11",
+      "words": 27130,
+      "articles": 157,
+      "actors": {
+        "Presidente": 138,
+        "Congreso": 25,
+        "Senado": 44,
+        "Diputados": 23,
+        "TC": 22,
+        "CorteSuprema": 43,
+        "Contraloria": 6,
+        "BancoCentral": 8,
+        "MinPublico": 11,
+        "FFAA": 11,
+        "COSENA": 6,
+        "GobRegional": 5,
+        "SERVEL": 13
+      }
+    },
+    {
+      "day": 20140215,
+      "date": "2014-02-15",
+      "words": 27108,
+      "articles": 157,
+      "actors": {
+        "Presidente": 138,
+        "Congreso": 25,
+        "Senado": 44,
+        "Diputados": 23,
+        "TC": 22,
+        "CorteSuprema": 43,
+        "Contraloria": 6,
+        "BancoCentral": 8,
+        "MinPublico": 11,
+        "FFAA": 11,
+        "COSENA": 6,
+        "GobRegional": 5,
+        "SERVEL": 13
+      }
+    },
+    {
+      "day": 20140503,
+      "date": "2014-05-03",
+      "words": 27188,
+      "articles": 157,
+      "actors": {
+        "Presidente": 139,
+        "Congreso": 25,
+        "Senado": 44,
+        "Diputados": 23,
+        "TC": 22,
+        "CorteSuprema": 43,
+        "Contraloria": 6,
+        "BancoCentral": 8,
+        "MinPublico": 11,
+        "FFAA": 11,
+        "COSENA": 6,
+        "GobRegional": 5,
+        "SERVEL": 13
+      }
+    },
+    {
+      "day": 20150721,
+      "date": "2015-07-21",
+      "words": 27249,
+      "articles": 158,
+      "actors": {
+        "Presidente": 139,
+        "Congreso": 25,
+        "Senado": 45,
+        "Diputados": 24,
+        "TC": 22,
+        "CorteSuprema": 43,
+        "Contraloria": 6,
+        "BancoCentral": 8,
+        "MinPublico": 11,
+        "FFAA": 11,
+        "COSENA": 6,
+        "GobRegional": 5,
+        "SERVEL": 13
+      }
+    },
+    {
+      "day": 20151020,
+      "date": "2015-10-20",
+      "words": 27648,
+      "articles": 160,
+      "actors": {
+        "Presidente": 143,
+        "Congreso": 25,
+        "Senado": 47,
+        "Diputados": 25,
+        "TC": 22,
+        "CorteSuprema": 44,
+        "Contraloria": 6,
+        "BancoCentral": 8,
+        "MinPublico": 11,
+        "FFAA": 11,
+        "COSENA": 6,
+        "GobRegional": 5,
+        "SERVEL": 17
+      }
+    },
+    {
+      "day": 20151116,
+      "date": "2015-11-16",
+      "words": 27860,
+      "articles": 160,
+      "actors": {
+        "Presidente": 143,
+        "Congreso": 25,
+        "Senado": 47,
+        "Diputados": 25,
+        "TC": 22,
+        "CorteSuprema": 44,
+        "Contraloria": 6,
+        "BancoCentral": 8,
+        "MinPublico": 11,
+        "FFAA": 11,
+        "COSENA": 6,
+        "GobRegional": 5,
+        "SERVEL": 21
+      }
+    },
+    {
+      "day": 20170105,
+      "date": "2017-01-05",
+      "words": 28749,
+      "articles": 161,
+      "actors": {
+        "Presidente": 146,
+        "Congreso": 25,
+        "Senado": 47,
+        "Diputados": 25,
+        "TC": 22,
+        "CorteSuprema": 44,
+        "Contraloria": 6,
+        "BancoCentral": 8,
+        "MinPublico": 11,
+        "FFAA": 11,
+        "COSENA": 6,
+        "GobRegional": 33,
+        "SERVEL": 23
+      }
+    },
+    {
+      "day": 20170504,
+      "date": "2017-05-04",
+      "words": 28749,
+      "articles": 161,
+      "actors": {
+        "Presidente": 146,
+        "Congreso": 25,
+        "Senado": 47,
+        "Diputados": 25,
+        "TC": 22,
+        "CorteSuprema": 44,
+        "Contraloria": 6,
+        "BancoCentral": 8,
+        "MinPublico": 11,
+        "FFAA": 11,
+        "COSENA": 6,
+        "GobRegional": 33,
+        "SERVEL": 23
+      }
+    },
+    {
+      "day": 20180616,
+      "date": "2018-06-16",
+      "words": 28775,
+      "articles": 161,
+      "actors": {
+        "Presidente": 146,
+        "Congreso": 25,
+        "Senado": 47,
+        "Diputados": 25,
+        "TC": 22,
+        "CorteSuprema": 44,
+        "Contraloria": 6,
+        "BancoCentral": 8,
+        "MinPublico": 11,
+        "FFAA": 11,
+        "COSENA": 6,
+        "GobRegional": 33,
+        "SERVEL": 23
+      }
+    },
+    {
+      "day": 20191224,
+      "date": "2019-12-24",
+      "words": 32583,
+      "articles": 175,
+      "actors": {
+        "Presidente": 155,
+        "Congreso": 30,
+        "Senado": 47,
+        "Diputados": 25,
+        "TC": 23,
+        "CorteSuprema": 47,
+        "Contraloria": 7,
+        "BancoCentral": 9,
+        "MinPublico": 12,
+        "FFAA": 12,
+        "COSENA": 6,
+        "GobRegional": 33,
+        "SERVEL": 31
+      }
+    },
+    {
+      "day": 20200324,
+      "date": "2020-03-24",
+      "words": 33707,
+      "articles": 178,
+      "actors": {
+        "Presidente": 155,
+        "Congreso": 30,
+        "Senado": 47,
+        "Diputados": 25,
+        "TC": 23,
+        "CorteSuprema": 47,
+        "Contraloria": 7,
+        "BancoCentral": 9,
+        "MinPublico": 12,
+        "FFAA": 12,
+        "COSENA": 6,
+        "GobRegional": 33,
+        "SERVEL": 32
+      }
+    },
+    {
+      "day": 20200326,
+      "date": "2020-03-26",
+      "words": 34779,
+      "articles": 184,
+      "actors": {
+        "Presidente": 158,
+        "Congreso": 30,
+        "Senado": 48,
+        "Diputados": 26,
+        "TC": 23,
+        "CorteSuprema": 47,
+        "Contraloria": 7,
+        "BancoCentral": 9,
+        "MinPublico": 12,
+        "FFAA": 12,
+        "COSENA": 6,
+        "GobRegional": 38,
+        "SERVEL": 34
+      }
+    },
+    {
+      "day": 20200528,
+      "date": "2020-05-28",
+      "words": 35205,
+      "articles": 186,
+      "actors": {
+        "Presidente": 160,
+        "Congreso": 31,
+        "Senado": 48,
+        "Diputados": 26,
+        "TC": 23,
+        "CorteSuprema": 47,
+        "Contraloria": 8,
+        "BancoCentral": 10,
+        "MinPublico": 12,
+        "FFAA": 12,
+        "COSENA": 6,
+        "GobRegional": 38,
+        "SERVEL": 34
+      }
+    },
+    {
+      "day": 20200530,
+      "date": "2020-05-30",
+      "words": 35309,
+      "articles": 186,
+      "actors": {
+        "Presidente": 160,
+        "Congreso": 32,
+        "Senado": 48,
+        "Diputados": 26,
+        "TC": 23,
+        "CorteSuprema": 47,
+        "Contraloria": 8,
+        "BancoCentral": 10,
+        "MinPublico": 12,
+        "FFAA": 12,
+        "COSENA": 6,
+        "GobRegional": 38,
+        "SERVEL": 34
+      }
+    },
+    {
+      "day": 20200708,
+      "date": "2020-07-08",
+      "words": 35446,
+      "articles": 187,
+      "actors": {
+        "Presidente": 160,
+        "Congreso": 32,
+        "Senado": 48,
+        "Diputados": 26,
+        "TC": 23,
+        "CorteSuprema": 47,
+        "Contraloria": 8,
+        "BancoCentral": 10,
+        "MinPublico": 12,
+        "FFAA": 12,
+        "COSENA": 6,
+        "GobRegional": 38,
+        "SERVEL": 34
+      }
+    },
+    {
+      "day": 20200730,
+      "date": "2020-07-30",
+      "words": 36088,
+      "articles": 188,
+      "actors": {
+        "Presidente": 160,
+        "Congreso": 32,
+        "Senado": 48,
+        "Diputados": 26,
+        "TC": 23,
+        "CorteSuprema": 47,
+        "Contraloria": 8,
+        "BancoCentral": 11,
+        "MinPublico": 12,
+        "FFAA": 12,
+        "COSENA": 6,
+        "GobRegional": 38,
+        "SERVEL": 34
+      }
+    },
+    {
+      "day": 20200820,
+      "date": "2020-08-20",
+      "words": 36196,
+      "articles": 189,
+      "actors": {
+        "Presidente": 160,
+        "Congreso": 32,
+        "Senado": 48,
+        "Diputados": 26,
+        "TC": 23,
+        "CorteSuprema": 47,
+        "Contraloria": 8,
+        "BancoCentral": 14,
+        "MinPublico": 12,
+        "FFAA": 12,
+        "COSENA": 6,
+        "GobRegional": 38,
+        "SERVEL": 34
+      }
+    },
+    {
+      "day": 20200826,
+      "date": "2020-08-26",
+      "words": 37530,
+      "articles": 190,
+      "actors": {
+        "Presidente": 160,
+        "Congreso": 32,
+        "Senado": 48,
+        "Diputados": 26,
+        "TC": 23,
+        "CorteSuprema": 47,
+        "Contraloria": 8,
+        "BancoCentral": 14,
+        "MinPublico": 12,
+        "FFAA": 12,
+        "COSENA": 6,
+        "GobRegional": 38,
+        "SERVEL": 50
+      }
+    },
+    {
+      "day": 20200827,
+      "date": "2020-08-27",
+      "words": 38394,
+      "articles": 191,
+      "actors": {
+        "Presidente": 160,
+        "Congreso": 32,
+        "Senado": 48,
+        "Diputados": 26,
+        "TC": 23,
+        "CorteSuprema": 47,
+        "Contraloria": 8,
+        "BancoCentral": 14,
+        "MinPublico": 12,
+        "FFAA": 13,
+        "COSENA": 6,
+        "GobRegional": 38,
+        "SERVEL": 55
+      }
+    },
+    {
+      "day": 20201210,
+      "date": "2020-12-10",
+      "words": 38563,
+      "articles": 191,
+      "actors": {
+        "Presidente": 160,
+        "Congreso": 32,
+        "Senado": 48,
+        "Diputados": 26,
+        "TC": 23,
+        "CorteSuprema": 47,
+        "Contraloria": 8,
+        "BancoCentral": 14,
+        "MinPublico": 12,
+        "FFAA": 13,
+        "COSENA": 6,
+        "GobRegional": 38,
+        "SERVEL": 58
+      }
+    },
+    {
+      "day": 20201223,
+      "date": "2020-12-23",
+      "words": 41394,
+      "articles": 196,
+      "actors": {
+        "Presidente": 160,
+        "Congreso": 32,
+        "Senado": 48,
+        "Diputados": 26,
+        "TC": 23,
+        "CorteSuprema": 47,
+        "Contraloria": 8,
+        "BancoCentral": 14,
+        "MinPublico": 12,
+        "FFAA": 13,
+        "COSENA": 6,
+        "GobRegional": 38,
+        "SERVEL": 78
+      }
+    },
+    {
+      "day": 20210306,
+      "date": "2021-03-06",
+      "words": 41716,
+      "articles": 196,
+      "actors": {
+        "Presidente": 160,
+        "Congreso": 32,
+        "Senado": 48,
+        "Diputados": 26,
+        "TC": 23,
+        "CorteSuprema": 47,
+        "Contraloria": 8,
+        "BancoCentral": 14,
+        "MinPublico": 12,
+        "FFAA": 13,
+        "COSENA": 6,
+        "GobRegional": 38,
+        "SERVEL": 78
+      }
+    },
+    {
+      "day": 20210317,
+      "date": "2021-03-17",
+      "words": 42892,
+      "articles": 197,
+      "actors": {
+        "Presidente": 161,
+        "Congreso": 32,
+        "Senado": 48,
+        "Diputados": 26,
+        "TC": 23,
+        "CorteSuprema": 47,
+        "Contraloria": 8,
+        "BancoCentral": 14,
+        "MinPublico": 12,
+        "FFAA": 14,
+        "COSENA": 6,
+        "GobRegional": 39,
+        "SERVEL": 85
+      }
+    },
+    {
+      "day": 20210327,
+      "date": "2021-03-27",
+      "words": 42900,
+      "articles": 197,
+      "actors": {
+        "Presidente": 161,
+        "Congreso": 32,
+        "Senado": 48,
+        "Diputados": 26,
+        "TC": 23,
+        "CorteSuprema": 47,
+        "Contraloria": 8,
+        "BancoCentral": 14,
+        "MinPublico": 12,
+        "FFAA": 14,
+        "COSENA": 6,
+        "GobRegional": 39,
+        "SERVEL": 85
+      }
+    },
+    {
+      "day": 20210407,
+      "date": "2021-04-07",
+      "words": 44305,
+      "articles": 198,
+      "actors": {
+        "Presidente": 162,
+        "Congreso": 32,
+        "Senado": 48,
+        "Diputados": 26,
+        "TC": 23,
+        "CorteSuprema": 47,
+        "Contraloria": 9,
+        "BancoCentral": 14,
+        "MinPublico": 12,
+        "FFAA": 14,
+        "COSENA": 6,
+        "GobRegional": 39,
+        "SERVEL": 90
+      }
+    },
+    {
+      "day": 20210428,
+      "date": "2021-04-28",
+      "words": 46404,
+      "articles": 199,
+      "actors": {
+        "Presidente": 162,
+        "Congreso": 32,
+        "Senado": 48,
+        "Diputados": 26,
+        "TC": 23,
+        "CorteSuprema": 47,
+        "Contraloria": 9,
+        "BancoCentral": 15,
+        "MinPublico": 12,
+        "FFAA": 14,
+        "COSENA": 6,
+        "GobRegional": 39,
+        "SERVEL": 90
+      }
+    },
+    {
+      "day": 20211025,
+      "date": "2021-10-25",
+      "words": 46459,
+      "articles": 199,
+      "actors": {
+        "Presidente": 162,
+        "Congreso": 32,
+        "Senado": 48,
+        "Diputados": 26,
+        "TC": 23,
+        "CorteSuprema": 47,
+        "Contraloria": 9,
+        "BancoCentral": 15,
+        "MinPublico": 12,
+        "FFAA": 14,
+        "COSENA": 6,
+        "GobRegional": 39,
+        "SERVEL": 90
+      }
+    },
+    {
+      "day": 20220311,
+      "date": "2022-03-11",
+      "words": 46502,
+      "articles": 199,
+      "actors": {
+        "Presidente": 162,
+        "Congreso": 32,
+        "Senado": 48,
+        "Diputados": 26,
+        "TC": 23,
+        "CorteSuprema": 47,
+        "Contraloria": 9,
+        "BancoCentral": 15,
+        "MinPublico": 12,
+        "FFAA": 14,
+        "COSENA": 6,
+        "GobRegional": 39,
+        "SERVEL": 91
+      }
+    },
+    {
+      "day": 20220429,
+      "date": "2022-04-29",
+      "words": 46773,
+      "articles": 200,
+      "actors": {
+        "Presidente": 163,
+        "Congreso": 32,
+        "Senado": 48,
+        "Diputados": 26,
+        "TC": 23,
+        "CorteSuprema": 47,
+        "Contraloria": 9,
+        "BancoCentral": 15,
+        "MinPublico": 12,
+        "FFAA": 14,
+        "COSENA": 6,
+        "GobRegional": 39,
+        "SERVEL": 94
+      }
+    },
+    {
+      "day": 20220823,
+      "date": "2022-08-23",
+      "words": 46730,
+      "articles": 200,
+      "actors": {
+        "Presidente": 163,
+        "Congreso": 32,
+        "Senado": 48,
+        "Diputados": 26,
+        "TC": 23,
+        "CorteSuprema": 47,
+        "Contraloria": 9,
+        "BancoCentral": 15,
+        "MinPublico": 12,
+        "FFAA": 14,
+        "COSENA": 6,
+        "GobRegional": 39,
+        "SERVEL": 94
+      }
+    },
+    {
+      "day": 20230104,
+      "date": "2023-01-04",
+      "words": 46778,
+      "articles": 200,
+      "actors": {
+        "Presidente": 163,
+        "Congreso": 32,
+        "Senado": 48,
+        "Diputados": 26,
+        "TC": 23,
+        "CorteSuprema": 47,
+        "Contraloria": 9,
+        "BancoCentral": 15,
+        "MinPublico": 12,
+        "FFAA": 14,
+        "COSENA": 6,
+        "GobRegional": 39,
+        "SERVEL": 94
+      }
+    },
+    {
+      "day": 20230117,
+      "date": "2023-01-17",
+      "words": 54081,
+      "articles": 219,
+      "actors": {
+        "Presidente": 172,
+        "Congreso": 43,
+        "Senado": 61,
+        "Diputados": 37,
+        "TC": 24,
+        "CorteSuprema": 50,
+        "Contraloria": 11,
+        "BancoCentral": 17,
+        "MinPublico": 14,
+        "FFAA": 16,
+        "COSENA": 6,
+        "GobRegional": 40,
+        "SERVEL": 112
+      }
+    },
+    {
+      "day": 20230127,
+      "date": "2023-01-27",
+      "words": 54062,
+      "articles": 219,
+      "actors": {
+        "Presidente": 172,
+        "Congreso": 43,
+        "Senado": 61,
+        "Diputados": 37,
+        "TC": 24,
+        "CorteSuprema": 50,
+        "Contraloria": 11,
+        "BancoCentral": 17,
+        "MinPublico": 14,
+        "FFAA": 16,
+        "COSENA": 6,
+        "GobRegional": 40,
+        "SERVEL": 112
+      }
+    },
+    {
+      "day": 20230203,
+      "date": "2023-02-03",
+      "words": 54818,
+      "articles": 220,
+      "actors": {
+        "Presidente": 176,
+        "Congreso": 46,
+        "Senado": 61,
+        "Diputados": 37,
+        "TC": 24,
+        "CorteSuprema": 50,
+        "Contraloria": 11,
+        "BancoCentral": 17,
+        "MinPublico": 14,
+        "FFAA": 21,
+        "COSENA": 6,
+        "GobRegional": 40,
+        "SERVEL": 112
+      }
+    },
+    {
+      "day": 20230503,
+      "date": "2023-05-03",
+      "words": 54859,
+      "articles": 220,
+      "actors": {
+        "Presidente": 176,
+        "Congreso": 46,
+        "Senado": 61,
+        "Diputados": 37,
+        "TC": 24,
+        "CorteSuprema": 50,
+        "Contraloria": 11,
+        "BancoCentral": 17,
+        "MinPublico": 14,
+        "FFAA": 21,
+        "COSENA": 6,
+        "GobRegional": 40,
+        "SERVEL": 112
+      }
+    },
+    {
+      "day": 20230504,
+      "date": "2023-05-04",
+      "words": 54972,
+      "articles": 220,
+      "actors": {
+        "Presidente": 176,
+        "Congreso": 46,
+        "Senado": 61,
+        "Diputados": 37,
+        "TC": 24,
+        "CorteSuprema": 50,
+        "Contraloria": 11,
+        "BancoCentral": 17,
+        "MinPublico": 14,
+        "FFAA": 21,
+        "COSENA": 6,
+        "GobRegional": 40,
+        "SERVEL": 112
+      }
+    },
+    {
+      "day": 20231107,
+      "date": "2023-11-07",
+      "words": 54993,
+      "articles": 220,
+      "actors": {
+        "Presidente": 176,
+        "Congreso": 46,
+        "Senado": 61,
+        "Diputados": 37,
+        "TC": 24,
+        "CorteSuprema": 50,
+        "Contraloria": 11,
+        "BancoCentral": 17,
+        "MinPublico": 14,
+        "FFAA": 21,
+        "COSENA": 6,
+        "GobRegional": 40,
+        "SERVEL": 112
+      }
+    },
+    {
+      "day": 20240119,
+      "date": "2024-01-19",
+      "words": 55122,
+      "articles": 220,
+      "actors": {
+        "Presidente": 177,
+        "Congreso": 48,
+        "Senado": 61,
+        "Diputados": 37,
+        "TC": 24,
+        "CorteSuprema": 50,
+        "Contraloria": 11,
+        "BancoCentral": 17,
+        "MinPublico": 14,
+        "FFAA": 21,
+        "COSENA": 6,
+        "GobRegional": 40,
+        "SERVEL": 112
+      }
+    },
+    {
+      "day": 20251007,
+      "date": "2025-10-07",
+      "words": 55180,
+      "articles": 221,
+      "actors": {
+        "Presidente": 177,
+        "Congreso": 48,
+        "Senado": 61,
+        "Diputados": 37,
+        "TC": 24,
+        "CorteSuprema": 50,
+        "Contraloria": 11,
+        "BancoCentral": 17,
+        "MinPublico": 14,
+        "FFAA": 21,
+        "COSENA": 6,
+        "GobRegional": 40,
+        "SERVEL": 112
+      }
+    },
+    {
+      "day": 20260101,
+      "date": "2026-01-01",
+      "words": 55222,
+      "articles": 221,
+      "actors": {
+        "Presidente": 177,
+        "Congreso": 48,
+        "Senado": 61,
+        "Diputados": 37,
+        "TC": 24,
+        "CorteSuprema": 50,
+        "Contraloria": 11,
+        "BancoCentral": 17,
+        "MinPublico": 14,
+        "FFAA": 21,
+        "COSENA": 6,
+        "GobRegional": 40,
+        "SERVEL": 112
+      }
+    },
+    {
+      "day": 20260401,
+      "date": "2026-04-01",
+      "words": 55584,
+      "articles": 222,
+      "actors": {
+        "Presidente": 177,
+        "Congreso": 48,
+        "Senado": 61,
+        "Diputados": 37,
+        "TC": 24,
+        "CorteSuprema": 50,
+        "Contraloria": 11,
+        "BancoCentral": 17,
+        "MinPublico": 15,
+        "FFAA": 21,
+        "COSENA": 6,
+        "GobRegional": 40,
+        "SERVEL": 112
+      }
+    },
+    {
+      "day": 20260416,
+      "date": "2026-04-16",
+      "words": 55985,
+      "articles": 224,
+      "actors": {
+        "Presidente": 178,
+        "Congreso": 49,
+        "Senado": 61,
+        "Diputados": 37,
+        "TC": 24,
+        "CorteSuprema": 50,
+        "Contraloria": 11,
+        "BancoCentral": 17,
+        "MinPublico": 15,
+        "FFAA": 21,
+        "COSENA": 6,
+        "GobRegional": 40,
+        "SERVEL": 112
+      }
+    }
+  ]
+}

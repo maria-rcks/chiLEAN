@@ -1,0 +1,90 @@
+{
+ "id": "123",
+ "title": "Artículo 123",
+ "chapter_key": "CapXIV",
+ "chapter_title": "Capítulo XIV — GOBIERNO Y ADMINISTRACIÓN INTERIOR DEL ESTADO",
+ "sub_title": "Disposiciones Generales",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "112",
+ "adopted": "Artículo 112.- La ley podra establecer fórmulas de coordinación para la administración de todos o algunos de los municipios que integren las regiones con respecto a los problemas que les sean comunes, como, asimismo, en relación a los servicios públicos existentes en la correspondiente región.",
+ "today": "Artículo 123.- La ley establecerá fórmulas de coordinación para la administración de todos o algunos de los municipios, con respecto a los problemas que les sean comunes, así como entre los municipios y los demás servicios públicos.\nSin perjuicio de lo dispuesto en el inciso anterior, la ley orgánica constitucional respectiva regulará la administración de las áreas metropolitanas, y establecerá las condiciones y formalidades que permitan conferir dicha calidad a determinados territorios",
+ "edit_count": 5,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 23,
+   "old": "podra establecer",
+   "new": "establecerá"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 123,
+   "old": " que integren las regiones",
+   "new": ","
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 19097,
+    "label": "Ley 19097",
+    "sec": ""
+   },
+   "date": "1991-11-12",
+   "day": 19911112,
+   "op": "splice",
+   "pos": 176,
+   "old": "como, asimismo, en relación a los servicios públicos existentes en la correspondiente región.",
+   "new": "así como entre los municipios y los demás servicios públicos.\n"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 11,
+   "old": "12",
+   "new": "23"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20390,
+    "label": "Ley 20390",
+    "sec": ""
+   },
+   "date": "2009-10-28",
+   "day": 20091028,
+   "op": "splice",
+   "pos": 241,
+   "old": "",
+   "new": "Sin perjuicio de lo dispuesto en el inciso anterior, la ley orgánica constitucional respectiva regulará la administración de las áreas metropolitanas, y establecerá las condiciones y formalidades que permitan conferir dicha calidad a determinados territorios"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 112° D.O. | 24.10.1980 | LEY N° 19.097 Art. | 12º D.O. 12.11.1991",
+  "Ley 20390 | Art. UNICO Nº 9 | D.O. 28.10.2009"
+ ],
+ "footnotes_today": []
+}

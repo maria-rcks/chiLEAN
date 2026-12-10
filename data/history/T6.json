@@ -1,0 +1,34 @@
+{
+ "id": "T6",
+ "title": "Disposición Transitoria 6ª",
+ "chapter_key": "Transitorias",
+ "chapter_title": "Disposiciones Transitorias",
+ "sub_title": "",
+ "is_trans": true,
+ "in_242302": true,
+ "pre2005_key": "T7",
+ "adopted": "SEPTIMA.- Sin perjuicio de lo dispuesto en el inciso tercero del número 20º del artículo 19, mantendrán su vigencia las disposiciones legales que hayan establecido tributos de afectación a un destino determinado, mientras no sean expresamente derogadas.",
+ "today": "SEXTA.- Sin perjuicio de lo dispuesto en el inciso tercero del número 20º del artículo 19, mantendrán su vigencia las disposiciones legales que hayan establecido tributos de afectación a un destino determinado, mientras no sean expresamente derogadas.",
+ "edit_count": 1,
+ "edits": [
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 2,
+   "old": "PTIM",
+   "new": "XT"
+  }
+ ],
+ "notes_today": [
+  "CPR SEPTIMA DISPOSICION | TRANSITORIA D.O. 24.10.1980",
+  "CPR DISPOSICIONES | TRANSITORIAS OCTAVA A | TRIGESIMA D.O. 24.10.1980 | LEY N° 18.825 Art. único | Nº53 y 54 D.O. 17.08.1989 | LEY N° 19.541 Art. único | Nº7 D.O. 22.12.1997 | LEY N° 20.050 Art. 1° N° | 53 D.O. 26.08.2005"
+ ],
+ "footnotes_today": []
+}

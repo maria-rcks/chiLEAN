@@ -1,0 +1,33 @@
+{
+ "id": "108",
+ "title": "Artículo 108",
+ "chapter_key": "CapXIII",
+ "chapter_title": "Capítulo XIII — BANCO CENTRAL",
+ "sub_title": "",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "97",
+ "adopted": "Artículo 97.- Existirá un organismo autónomo, con patrimonio propio, de carácter técnico, denominado Banco Central, cuya composición, organización, funciones y atribuciones determinará una ley orgánica constitucional.",
+ "today": "Artículo 108.- Existirá un organismo autónomo, con patrimonio propio, de carácter técnico, denominado Banco Central, cuya composición, organización, funciones y atribuciones determinará una ley orgánica constitucional.",
+ "edit_count": 1,
+ "edits": [
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 10,
+   "old": "97",
+   "new": "108"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 97° D.O. 24.10.1980"
+ ],
+ "footnotes_today": []
+}

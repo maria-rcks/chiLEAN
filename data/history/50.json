@@ -1,0 +1,75 @@
+{
+ "id": "50",
+ "title": "Artículo 50",
+ "chapter_key": "CapV",
+ "chapter_title": "Capítulo V — CONGRESO NACIONAL",
+ "sub_title": "Composición y generación de la Cámara de Diputados y del Senado",
+ "is_trans": false,
+ "in_242302": true,
+ "pre2005_key": "46",
+ "adopted": "Artículo 46. Para ser elegido senador se requiere ser ciudadano con derecho a sufragio, tres años de residencia en la respectiva región contados hacia atrás desde el día de la elección, haber cursado la enseñanza media o equivalente y tener cumplidos 40 años de edad el día de la elección.",
+ "today": "Artículo 50.- Para ser elegido senador se requiere ser ciudadano con derecho a sufragio, haber cursado la enseñanza media o equivalente y tener cumplidos treinta y cinco años de edad el día de la elección.",
+ "edit_count": 4,
+ "edits": [
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 18825,
+    "label": "Ley 18825",
+    "sec": ""
+   },
+   "date": "1989-08-17",
+   "day": 19890817,
+   "op": "splice",
+   "pos": 89,
+   "old": "tre",
+   "new": "do"
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 89,
+   "old": "dos años de residencia en la respectiva región contados hacia atrás desde el día de la elección, ",
+   "new": ""
+  },
+  {
+   "source": {
+    "kind": "reforma",
+    "ley": 20050,
+    "label": "Ley 20050",
+    "sec": ""
+   },
+   "date": "2005-08-26",
+   "day": 20050826,
+   "op": "splice",
+   "pos": 155,
+   "old": "40",
+   "new": "treinta y cinco"
+  },
+  {
+   "source": {
+    "kind": "decreto",
+    "num": 100,
+    "label": "Decreto 100 (Texto Refundido)",
+    "sec": "refundido"
+   },
+   "date": "2005-09-22",
+   "day": 20050922,
+   "op": "splice",
+   "pos": 10,
+   "old": "46.",
+   "new": "50.-"
+  }
+ ],
+ "notes_today": [
+  "CPR Art. 46º D.O. | 24.10.1980 | LEY N° 18.825 Art. | único Nº27 D.O. | 17.08.1989 | LEY N° 20.050 Art. 1° | N° 22 D.O. | 26.08.2005"
+ ],
+ "footnotes_today": []
+}
