@@ -1,0 +1,9 @@
+.lake/
+build/
+__pycache__/
+*.olean
+*.ilean
+*.trace
+.cache/
+site/dist/
+.firecrawl/

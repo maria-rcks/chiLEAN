@@ -1,0 +1,5 @@
+name = "LeanCarta"
+defaultTargets = ["LeanCarta"]
+
+[[lean_lib]]
+name = "LeanCarta"
